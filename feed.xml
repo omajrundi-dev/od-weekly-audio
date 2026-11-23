@@ -10,7 +10,7 @@
     <description>A private weekly audio briefing on new intensive care medicine and anaesthesia research. Not for public listing.</description>
     <language>en-gb</language>
     <copyright>Personal use only</copyright>
-    <lastBuildDate>Mon, 23 Nov 2026 09:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 23 Nov 2026 18:45:00 +0000</lastBuildDate>
     <image>
       <url>https://omajrundi-dev.github.io/od-weekly-audio/cover.png</url>
       <title>ICM &amp; Anaesthesia Digest</title>
@@ -26,6 +26,24 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <!-- EPISODES: newest first, no cap. New <item> elements are inserted directly below this line. -->
+    <item>
+      <title>23 November 2026 (CCR supplement): AID-ICU one-year cognition; cough predicts extubation failure after brain injury</title>
+      <guid isPermaLink="false">od-digest-2026-11-23-2</guid>
+      <pubDate>Mon, 23 Nov 2026 18:45:00 +0000</pubDate>
+      <enclosure url="https://omajrundi-dev.github.io/od-weekly-audio/episodes/2026-11-23-2.mp3" length="6701408" type="audio/mpeg"/>
+      <itunes:duration>1117</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <description><![CDATA[<p><strong>Bonus companion to this morning's episode. Window: 16 to 23 November 2026.</strong> About 19 minutes. Critical Care Reviews newsletter 780 arrived this afternoon, after the main episode had gone out. This edition covers CCR's picks that the morning episode didn't. Figures are from the published abstracts, checked on PubMed.</p>
+<ul>
+<li><strong>AID-ICU one-year cognition</strong> (Crit Care Med, 20 Nov; pre-planned follow-up from 3 Danish ICUs). Of 343 one-year survivors, only 134 had RBANS data. Deaths were scored at the scale floor. The mean difference was 2 points (95% CI −3 to 7, p=0.48), and the best/worst sensitivity analyses pointed in opposite directions. The result is imprecise rather than reassuring or alarming, so there's no change to haloperidol practice. <a href="https://doi.org/10.1097/CCM.0000000000007418">doi</a></li>
+<li><strong>Extubation after acute brain injury</strong> (ACCPM, 18 Nov; SR and Bayesian MA). 98 studies, but only 6 could be pooled. An absent or weak cough had an OR of 2.47 (1.46 to 4.19), moderate certainty: about 30% vs 15% failure at a 19% baseline. The low motor GCS signal is very low certainty. Test the cough and document it before extubation. <a href="https://doi.org/10.1016/j.accpm.2026.102005">doi</a></li>
+<li><strong>Global vs Berlin ARDS</strong> (AnnalsATS, 16 Nov; single-system cohort, 2021 to 22). 1,220 met the Global criteria. 44% met Berlin at some point, and 56% never did. Many of the Global-only deaths on HFNC occurred under DNI/DNR decisions (76% of deaths in that group). This matters for trial populations and for comparing papers. <a href="https://doi.org/10.1093/annalsats/aaoag346">doi</a></li>
+<li><strong>OTEMACS: MMA embolisation for chronic SDH</strong> (Lancet Neurol, Dec issue; open-label RCT, 6 French centres). The composite was 32.7% vs 49.0% and reoperation 7.3% vs 18.3%. The trial stopped early without crossing its efficacy boundary, the analysis was modified ITT (214 of 247), and it was Medtronic-funded. Treat it as an encouraging signal, not a mandate. <a href="https://doi.org/10.1016/S1474-4422(26)00360-1">doi</a></li>
+<li><strong>SDD discourse</strong> (J Antimicrob Chemother commentary, Hurley, 3 Nov; recent context). Argues that the new conditional SSC 2026 suggestion for SDD ignores unit-level safety and spillover effects. <a href="https://doi.org/10.1093/jac/dkag373">doi</a></li>
+<li>Recent context: <strong>CRT in ANDROMEDA-SHOCK 1 and 2</strong> (J Crit Care, 13 Nov; post hoc). 37% had a normal baseline CRT, with 28-day mortality of 21.1% vs 34.3% (HR 0.61). Many still had abnormal haemodynamics <a href="https://doi.org/10.1016/j.jcrc.2026.155827">doi</a>. <strong>FRAGILE</strong> (Circulation, 10 Nov; off- vs on-pump CABG in frail or prefrail patients, 508 analysed). RR 1.47 (0.94 to 2.31), not significant <a href="https://doi.org/10.1161/CIRCULATIONAHA.125.078842">doi</a>. Guanfacine delirium pilot (Crit Care Med, 11 Nov): feasible, no adjusted signal <a href="https://doi.org/10.1097/CCM.0000000000007448">doi</a>.</li>
+</ul>
+<p><strong>Unchecked:</strong> full texts (abstracts only). CCR Journal Watch and the Quick Take pages themselves were not opened (403).</p>]]></description>
+    </item>
     <item>
       <title>23 November 2026: stop dates on ICU antimicrobials (UK national audit); RFA, DNACPR and the Court of Protection</title>
       <guid isPermaLink="false">od-digest-2026-11-23</guid>
