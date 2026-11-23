@@ -10,7 +10,7 @@
     <description>A private weekly audio briefing on new intensive care medicine and anaesthesia research. Not for public listing.</description>
     <language>en-gb</language>
     <copyright>Personal use only</copyright>
-    <lastBuildDate>Mon, 16 Nov 2026 19:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 23 Nov 2026 09:30:00 +0000</lastBuildDate>
     <image>
       <url>https://omajrundi-dev.github.io/od-weekly-audio/cover.png</url>
       <title>ICM &amp; Anaesthesia Digest</title>
@@ -26,6 +26,31 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <!-- EPISODES: newest first, no cap. New <item> elements are inserted directly below this line. -->
+    <item>
+      <title>23 November 2026: stop dates on ICU antimicrobials (UK national audit); RFA, DNACPR and the Court of Protection</title>
+      <guid isPermaLink="false">od-digest-2026-11-23</guid>
+      <pubDate>Mon, 23 Nov 2026 09:30:00 +0000</pubDate>
+      <enclosure url="https://omajrundi-dev.github.io/od-weekly-audio/episodes/2026-11-23.mp3" length="14506979" type="audio/mpeg"/>
+      <itunes:duration>2418</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <description><![CDATA[<p><strong>Window: 16 to 23 November 2026.</strong> About 40 minutes. This week the Critical Care Reviews newsletter (780) never reached Gmail, so the episode is built from journal feeds, PubMed abstracts and primary sources. Most journal figures are from published abstracts. The RFA judgment (6 Nov) falls just before the window and is covered because last week's episode missed it.</p>
+<ul>
+<li><strong>Act on: antimicrobial stewardship in UK ICUs</strong> (Anaesthesia, 21 Nov; TRIC-MAN prospective national audit). 2,626 patients in 154 of 292 units. 60.6% were on antimicrobials. 75.2% of empiric orders followed unit guidance, and 9.5% were off-guidance with no justification or infection-specialist discussion. 92.7% were reviewed within 72 h. A pre-specified stop or review date had an adjusted OR of 9.3 (5.4 to 16.2) for timely review. This is observational, but the fix is free: make a review date mandatory. <a href="https://doi.org/10.1111/anae.70460">doi</a></li>
+<li><strong>PFD, Somerset (2026-0450, published 20 Nov):</strong> omeprazole was started in hospital and continued long term with no duration guidance to the GP. The cause of death given is electrolyte disturbance, then seizure, then aspiration, in a patient with established epilepsy. If you start a PPI on the unit, write down when it should stop. <a href="https://www.judiciary.uk/?s=2026-0450">judiciary.uk</a></li>
+<li><strong>GI bleeding and ICU mortality</strong> (Crit Care Med, 18 Nov; secondary multistate analysis of the REVISE pantoprazole vs placebo dataset, 4,821 ventilated adults). 2.2% had a clinically important bleed. The time-dependent HR for ICU death was 1.56 (1.13 to 2.15). Bleeding is a bad sign, so target prophylaxis to patients at real risk. <a href="https://doi.org/10.1097/CCM.0000000000007452">doi</a></li>
+<li><strong>Steroids in sepsis: why the reviews disagree</strong> (Crit Care, 19 Nov; meta-research). Of 42 systematic reviews covering 121 RCTs, more than half of review pairs shared no trials. 15 of 38 found a mortality benefit. The disagreement was confined to broad "any steroid" questions. Hydrocortisone plus fludrocortisone consistently showed benefit, and HAT consistently showed none. Ask which trials are in a meta-analysis. <a href="https://doi.org/10.1186/s13054-026-06471-2">doi</a></li>
+<li><strong>HFNC vs conventional oxygen in de novo AHRF</strong> (Crit Care Med, 18 Nov; SR/MA with TSA, 13 RCTs, 4,294 patients). Intubation RR 0.88 (0.78 to 0.99, low certainty). Mortality RR 0.96 (0.83 to 1.10). The TSA says the evidence is not yet conclusive. No change. <a href="https://doi.org/10.1097/CCM.0000000000007451">doi</a></li>
+<li>Also mentioned: the NEJM ARDS review (19 Nov) <a href="https://doi.org/10.1056/NEJMra2601172">doi</a>. Liberate VV-ECLS (Chest, 19 Nov) is an ELSO survey run in 2022; only 42% of centres had a liberation protocol <a href="https://doi.org/10.1016/j.chest.2026.11.009">doi</a>. The CCR blog of 16 Nov puts ON-SCENE in context.</li>
+<li><strong>Anaesthesia: opioid-free vs opioid-inclusive anaesthesia for lap chole</strong> (Anaesthesia, 20 Nov; multicentre RCT, 315 patients). The OBAS at 24 h improved by 1.3 points, short of the pre-specified 3-point threshold. No difference in chronic pain. Less hypotension (19.6% vs 35.7%) and less PONV (23.4% vs 33.8%). Doesn't support routine use. <a href="https://doi.org/10.1111/anae.70462">doi</a></li>
+<li><strong>POPPY</strong> (Anaesthesia, 21 Nov; UK RAFT observational study). 11.8% were taking opioids daily at day 97 after day-case surgery. Only 44.5% gave day-97 data. Opioid use at day 7 is a red flag, so keep discharge supplies small and plan the stop. <a href="https://doi.org/10.1111/anae.70447">doi</a></li>
+<li><strong>Preoperative roxadustat</strong> (BJA, 20 Nov; phase 2a pilot, 150 patients). Feasible, with similar adverse events and complications (31% vs 30%). Efficacy unknown. <a href="https://doi.org/10.1016/j.bja.2026.10.007">doi</a></li>
+<li><strong>2025 UK neurological death criteria</strong> (BJA, 19 Nov; editorial). Calls for prospective patient-level evaluation. Testing rates were already falling before the new Code. <a href="https://doi.org/10.1016/j.bja.2026.10.013">doi</a></li>
+<li><strong>Medicolegal: NHS South West London ICB v RFA [2026] EWCOP 59</strong> (McKendrick J, 6 Nov). MCS plus, five years after injury. Continuing CANH is in her best interests "by a fine margin", with the sanctity of life filling "residual evidential doubts". The court refused orders on the TEP, PEG plan and DNACPR: "the DNACPR is a clinical matter for doctors… It is not a best interests matter for the court" (para 58). The RCP PDOC review intervals are "guidance from clinicians for clinicians. It is not a rule" (para 62). The court wants the decision-making clinician's view, not neutrality. <a href="https://caselaw.nationalarchives.gov.uk/ewcop/t3/2026/59">Judgment</a> · <a href="https://www.mentalcapacitylawandpolicy.org.uk/the-court-of-protection-medical-treatment-and-challenges-to-received-wisdom/">MCLP commentary</a></li>
+<li><strong>PFD, Cornwall (2026-0449, published 20 Nov):</strong> no ambulance pathway gives a Category 1 response to infants under 3 months with suspected sepsis. Category 2 responses were averaging 4 hours at the time. <a href="https://www.judiciary.uk/?s=2026-0449">judiciary.uk</a></li>
+<li><strong>Devices:</strong> the MHRA FSN list for 9 to 13 Nov (published 17 Nov) has nothing on ventilators, anaesthetic machines, infusion devices, airway kit or feeding-tube confirmation. It does include Sterisets Steriflush water syringes (contents not read). No new NatPSA or Drug Safety Update in the window. <a href="https://www.gov.uk/drug-device-alerts/field-safety-notices-9-to-13-november-2026">MHRA</a></li>
+</ul>
+<p><strong>Unchecked this week:</strong> CCR newsletter 780 (not received) and CCR Journal Watch, 39 Essex Mental Capacity Report (403), full texts of the papers (abstracts only), and the Intensive Care Medicine journal beyond a PubMed sweep. HSSIB, RCoA, FICM, ICS, NICE and NCEPOD were not checked.</p>]]></description>
+    </item>
     <item>
       <title>16 November 2026: RACE-CARS community cardiac arrest programme fails to improve survival; VILARE videolaryngoscopy in trainees</title>
       <guid isPermaLink="false">od-digest-2026-11-16</guid>
