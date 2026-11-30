@@ -10,7 +10,7 @@
     <description>A private weekly audio briefing on new intensive care medicine and anaesthesia research. Not for public listing.</description>
     <language>en-gb</language>
     <copyright>Personal use only</copyright>
-    <lastBuildDate>Mon, 23 Nov 2026 18:45:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 19:30:00 +0000</lastBuildDate>
     <image>
       <url>https://omajrundi-dev.github.io/od-weekly-audio/cover.png</url>
       <title>ICM &amp; Anaesthesia Digest</title>
@@ -26,6 +26,37 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <!-- EPISODES: newest first, no cap. New <item> elements are inserted directly below this line. -->
+    <item>
+      <title>30 November 2026: FISSH and PITSTOP, three neutral sepsis trials; testing for brain-stem death without consent (UCLH v KD)</title>
+      <guid isPermaLink="false">od-digest-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 19:30:00 +0000</pubDate>
+      <enclosure url="https://omajrundi-dev.github.io/od-weekly-audio/episodes/2026-11-30.mp3" length="13335231" type="audio/mpeg"/>
+      <itunes:duration>2222</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <description><![CDATA[<p><strong>Window: 23 to 30 November 2026.</strong> About 37 minutes. Built from Critical Care Reviews newsletter 781, journal feeds, PubMed abstracts and primary judgments. Trial figures are from published abstracts. Secondary outcomes are attributed to CCR's Quick Takes or to St Emlyn's.</p>
+<ul>
+<li><strong>Flu, recent context</strong> (CMO/UKHSA CAS letter 2 Nov; antiviral guidance updated 23 Oct). Flu activity is above baseline. Oseltamivir stays first line, but the guidance now cites REMAP-CAP's late-oseltamivir signal and RECOVERY eligibility. Don't reduce the treatment dose at eGFR 31 to 60 (keep 75 mg BD). The CVVHDF dose in the table is 75 mg 12-hourly; agree it with your pharmacist. Never nebulise zanamivir powder. <a href="https://www.gov.uk/government/publications/influenza-treatment-and-prophylaxis-using-anti-viral-agents">UKHSA</a></li>
+<li><strong>MHRA</strong>. The Toradol (ketorolac) injection leaflet omits the warning about anastomotic leak after gut surgery (Class 4, 24 Nov), so ask patients about recent or planned bowel surgery. FSNs were issued for the Hamilton C6, Löwenstein LEONI 4 and Warrior Lite warmer; the issues were unchecked, so ask EBME. There were no NatPSAs this week. <a href="https://www.gov.uk/drug-device-alerts/class-4-medicines-defect-notification-atnahs-pharma-uk-limited-toradol-30-mg-slash-ml-solution-for-injection-el-26-a-slash-50">Toradol notice</a> · <a href="https://www.gov.uk/drug-device-alerts/field-safety-notices-16-to-20-november-2026">FSNs 16 to 20 Nov</a></li>
+<li><strong>FISSH</strong> (Lancet Respir Med, 24 Nov; blinded RCT, 30 sites, 1,103 analysed). 30-day in-hospital mortality was 33.6% with Ringer's lactate vs 33.0% with saline, RR 1.02 (0.86 to 1.21). Per CCR, there was less hyperchloraemia and acidosis with RL and no AKI difference. The trial was powered for an 8-point absolute reduction. No change to balanced-crystalloid practice. <a href="https://doi.org/10.1016/S2213-2600(26)00347-4">doi</a></li>
+<li><strong>PITSTOP-Antibiotics</strong> (JAMA, 24 Nov; 2,020 with outcome). IM ceftriaxone 1 g in the ambulance vs placebo: hospital mortality 18.0% vs 18.4%, RR 0.97 (0.81 to 1.17), despite giving antibiotics about 3.5 h earlier. Cultures were less often positive after ceftriaxone (CCR). <a href="https://doi.org/10.1001/jama.2026.25627">doi</a></li>
+<li><strong>PITSTOP-Fluids</strong> (JAMA, 24 Nov; 1,646 analysed). Up to 2 L saline vs usual care (median 1,500 vs 500 mL): mortality 18.0% vs 18.3%, RR 0.98 (0.80 to 1.20). Prehospital pulmonary oedema was 2.2% vs 1.0% (St Emlyn's). <a href="https://doi.org/10.1001/jama.2026.25614">doi</a> · <a href="https://www.stemlynsblog.org/jc-prehospital-sepsis-should-we-be-giving-more-fluids-and-earlier-antibiotics-the-pitstop-trials-st-emlyns/">St Emlyn's JC</a></li>
+<li><strong>TEACH</strong> (JAMA, 25 Nov; cluster RCT, 12 hospitals). Adding telehealth to audit and feedback raised paired SAT/SBT adherence to 90.3% vs 77.6% (from a 43.9% baseline), an absolute gain of 11.4% (8.8 to 14.3). Ventilator-free days rose by 1.02 (0.05 to 1.96). Audit and feedback alone did most of the work. <a href="https://doi.org/10.1001/jama.2026.25197">doi</a> · <a href="https://doi.org/10.1001/jama.2026.24548">Pronovost editorial</a></li>
+<li><strong>PRILOCC</strong> (Anaesthesia, 26 Nov; double-blind RCT, 134 analysed). For cerclage spinals, prilocaine vs bupivacaine gave full leg movement 40 min sooner (21 to 60) and discharge criteria met about 74 min sooner. Block failure is not reported in the abstract. <a href="https://doi.org/10.1111/anae.70459">doi</a></li>
+<li><strong>Airway correspondence</strong> (BJA, 26 Nov). Gouldson, Gold and Cook propose that in certain areas the difficult airway trolley "is no longer necessary" after DAS 2025. This is a letter, not DAS policy; the full text was unchecked. <a href="https://doi.org/10.1016/j.bja.2026.11.002">doi</a>. Three BJA letters also critique the June FiO2-at-extubation EIT trial (n=48; sequential randomisation and pooled 70%/40% arms) <a href="https://doi.org/10.1016/j.bja.2026.04.056">trial</a>.</li>
+<li><strong>UCLH v KD [2026] EWCOP 62</strong> (McKendrick J, 24 Nov). Where a patient is more likely than not dead, testing for death by neurological criteria needs no consent, family agreement or s.16 order. The Court of Protection has no jurisdiction; a High Court declaration was made instead. This departs from other first-instance approaches, so it is not settled. <a href="https://caselaw.nationalarchives.gov.uk/ewcop/t3/2026/62">judgment</a></li>
+<li><strong>King's v GF [2026] EWCOP 67</strong> (Hayden J, decided 28 Aug, published this week). Withdrawal of ventilation and CANH was lawful about 2 to 3 months after an OHCA with vegetative state, based on rising NSE and 4 of 6 ERC/ESICM 2025 criteria. The application was not "too prompt". <a href="https://caselaw.nationalarchives.gov.uk/ewcop/t3/2026/67">judgment</a>. Also: Whittington v LB [2026] EWCOP 61 (Theis J, 19 Nov), stopping antibiotics and suctioning <a href="https://caselaw.nationalarchives.gov.uk/ewcop/t3/2026/61">judgment</a>.</li>
+<li><strong>Sheffield v AB [2026] EWCOP 66</strong> (Butler-Cole KC, 27 Nov). The first detailed post-AGNI ruling on deprivation of liberty in an acute hospital: sedation and contingent restraint for agreed treatment was not a DoL. Alex Ruck Keene comments that DoL in acute hospitals is now "largely the exception rather than the rule". <a href="https://caselaw.nationalarchives.gov.uk/ewcop/t3/2026/66">judgment</a> · <a href="https://www.mentalcapacitylawandpolicy.org.uk/deprivation-of-liberty-in-hospital-after-agni-the-first-detailed-judicial-consideration/">MCLP</a></li>
+<li><strong>PFD reports</strong> (published 30 Nov, dated Aug to Sep). Cambridgeshire: a disconnected VAD circuit tube was discarded as a "consumable"; the coroner's concern is under-reporting of devices to the MHRA. Keep and report failed circuit parts. Also County Durham (ED triage could not see results) and North London (sickle cell with meningitis left at home). (PFD refs 2026-0468, 2026-0467 and 2026-0462 on <a href="https://www.judiciary.uk/prevention-of-future-death-reports/">judiciary.uk</a>)</li>
+</ul>
+<p><strong>Unchecked this week:</strong></p>
+<ul>
+<li>Full texts of FISSH, PITSTOP, TEACH and the BJA letters (403). CCR critiques on criticalcarereviews.com (403).</li>
+<li>39 Essex Mental Capacity Report.</li>
+<li>MHRA FSN documents.</li>
+<li>BJA CGM-in-pancreatoduodenectomy RCT (no abstract yet).</li>
+<li>ICM, Critical Care, AJRCCM, RCoA and HSSIB were not swept beyond CCR's listing.</li>
+</ul>]]></description>
+    </item>
     <item>
       <title>23 November 2026 (CCR supplement): AID-ICU one-year cognition; cough predicts extubation failure after brain injury</title>
       <guid isPermaLink="false">od-digest-2026-11-23-2</guid>
