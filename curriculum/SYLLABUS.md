@@ -13,12 +13,12 @@
 - Gaps: Prescribing renal replacement therapy (dose, modality, citrate and heparin anticoagulation); Vascular access and its complications; Chest drains and pleural procedures on ICU; Bronchoscopy on ICU
 
 ## C. Recognises, assesses, and initiates management for acutely ill adults across the spectrum of single or multiple organ failure
-- Published: about 50 organ-system topics already, including cardiogenic shock, ARDS phenotypes, AKI and RRT timing, acute liver failure, status epilepticus, TBI, SAH, GBS and myasthenia, pancreatitis and the ward-round round-ups
-- Gaps: Lung-protective ventilation, PEEP and proning; Haemodynamic monitoring and cardiac output; New-onset atrial fibrillation in the critically ill; Acute ischaemic stroke and post-thrombectomy care; Meningitis and encephalitis on ICU
+- Published: about 50 organ-system topics already, including lung-protective ventilation, PEEP and proning (7 Dec 2026), cardiogenic shock, ARDS phenotypes, AKI and RRT timing, acute liver failure, status epilepticus, TBI, SAH, GBS and myasthenia, pancreatitis and the ward-round round-ups
+- Gaps: Haemodynamic monitoring and cardiac output; New-onset atrial fibrillation in the critically ill; Acute ischaemic stroke and post-thrombectomy care; Meningitis and encephalitis on ICU
 
 ## D. Recognises the acutely ill child and initiates management of paediatric emergencies
-- Published: none
-- Gaps: Stabilising the critically ill child before PICU retrieval (sepsis, DKA, status epilepticus, airway)
+- Published: Stabilising the critically ill child before PICU retrieval (7 Dec 2026)
+- Gaps: Paediatric trauma and head injury before transfer; the child with bronchiolitis or croup needing escalation
 
 ## E. Recognises and manages the patient with sepsis and employs local infection control policies
 - Published: Sepsis and septic shock; Fluids in sepsis; Vasopressors in septic shock; Corticosteroids; Procalcitonin; Antimicrobial stewardship; VAP; CRBSI; Invasive fungal infection; Necrotising soft tissue infections; Neutropenic sepsis
@@ -49,25 +49,23 @@
 - Gaps: Outreach, NEWS2 and Martha's rule; In-hospital cardiac arrest and post-arrest care on the ward
 
 ## Queue (top first)
-1. Lung-protective ventilation, PEEP and proning (C)
-2. Stabilising the critically ill child before PICU retrieval (D)
-3. Prescribing renal replacement therapy: dose, modality and anticoagulation (B)
-4. Outreach, NEWS2 and Martha's rule (K)
-5. Point-of-care ultrasound on ICU (F)
-6. Withdrawing life-sustaining treatment in practice (I)
-7. Physiological support of the brainstem-dead donor (J)
-8. Haemodynamic monitoring and cardiac output (C)
-9. ICU referral and admission decisions (A)
-10. Multidrug-resistant organisms and infection control on ICU (E)
-11. New-onset atrial fibrillation in the critically ill (C)
-12. Discharge from ICU (H)
-13. Analgesia on ICU, including regional techniques (G)
-14. Communicating with families and handling disagreement (I)
-15. Acute ischaemic stroke and post-thrombectomy care (C)
-16. Vascular access and its complications (B)
-17. Routine prophylaxis on ICU: VTE, stress ulcer, glycaemic control (G)
-18. Meningitis and encephalitis on ICU (C)
-19. In-hospital cardiac arrest and post-arrest care on the ward (K)
-20. Chest drains and pleural procedures on ICU (B)
-21. CT interpretation for the intensivist (F)
-22. Bronchoscopy on ICU (B)
+1. Prescribing renal replacement therapy: dose, modality and anticoagulation (B)
+2. Outreach, NEWS2 and Martha's rule (K)
+3. Point-of-care ultrasound on ICU (F)
+4. Withdrawing life-sustaining treatment in practice (I)
+5. Physiological support of the brainstem-dead donor (J)
+6. Haemodynamic monitoring and cardiac output (C)
+7. ICU referral and admission decisions (A)
+8. Multidrug-resistant organisms and infection control on ICU (E)
+9. New-onset atrial fibrillation in the critically ill (C)
+10. Discharge from ICU (H)
+11. Analgesia on ICU, including regional techniques (G)
+12. Communicating with families and handling disagreement (I)
+13. Acute ischaemic stroke and post-thrombectomy care (C)
+14. Vascular access and its complications (B)
+15. Routine prophylaxis on ICU: VTE, stress ulcer, glycaemic control (G)
+16. Meningitis and encephalitis on ICU (C)
+17. In-hospital cardiac arrest and post-arrest care on the ward (K)
+18. Chest drains and pleural procedures on ICU (B)
+19. CT interpretation for the intensivist (F)
+20. Bronchoscopy on ICU (B)

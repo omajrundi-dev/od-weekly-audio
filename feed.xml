@@ -10,7 +10,7 @@
     <description>A private weekly audio briefing on new intensive care medicine and anaesthesia research. Not for public listing.</description>
     <language>en-gb</language>
     <copyright>Personal use only</copyright>
-    <lastBuildDate>Mon, 30 Nov 2026 19:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 18:31:12 +0000</lastBuildDate>
     <image>
       <url>https://omajrundi-dev.github.io/od-weekly-audio/cover.png</url>
       <title>ICM &amp; Anaesthesia Digest</title>
@@ -26,6 +26,168 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <!-- EPISODES: newest first, no cap. New <item> elements are inserted directly below this line. -->
+    <item>
+      <title>Deep dive: Stabilising the critically ill child before PICU retrieval</title>
+      <guid isPermaLink="false">od-deepdive-2026-12-07-stabilising-critically-ill-child</guid>
+      <pubDate>Mon, 07 Dec 2026 18:31:11 +0000</pubDate>
+      <enclosure url="https://omajrundi-dev.github.io/od-weekly-audio/episodes/deep-dive-2026-12-07-stabilising-critically-ill-child.mp3" length="3430519" type="audio/mpeg"/>
+      <itunes:duration>572</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <description><![CDATA[<p>For an adult ICU consultant or anaesthetist holding a sick child until the regional transport team (Embrace in Yorkshire and the Humber) arrives. Sepsis: the 2024 Phoenix criteria define sepsis as suspected infection with a Phoenix Sepsis Score of 2 or more, and septic shock as at least one cardiovascular point (in-hospital mortality 7.1% and 10.8% in higher-resource settings). FEAST (NEJM 2011, 3,141 children in stratum A) found more deaths with boluses (48-hour mortality 10.5-10.6% vs 7.3%; RR 1.45 for any bolus), which is why UK practice moved to 10 mL/kg aliquots with reassessment. NICE NG254 (November 2025) replaced NG51 for under-16s: 10 mL/kg glucose-free crystalloid over less than 10 minutes (max 250 mL), with a consultant attending if there is no improvement after a second bolus. The 2026 Surviving Sepsis Campaign paediatric guidelines (March 2026) allow 40-60 mL/kg in 10-20 mL/kg boluses in the first hour where ICU is available, recommend measuring lactate early, and newly suggest starting adrenaline or noradrenaline peripherally rather than delaying for central access (conditional, very low certainty). They make no recommendation on adrenaline vs noradrenaline, on starting before or after 40 mL/kg, or on hydrocortisone in refractory shock. A 2024 meta-analysis of peripheral vasoactive infusion in children found local adverse events in 2.1%. PRoMPT BOLUS (NEJM 2026, 8,482 analysed) found no difference between balanced fluid and 0.9% saline in 30-day major adverse kidney events (3.4% vs 3.0%). DKA: PECARN FLUID (NEJM 2018, 1,389 episodes) found that neither fluid rate nor sodium content changed neurological outcomes. The BSPED guideline (2021, algorithm v2 July 2024) gives 10 mL/kg boluses for shock and says to consider inotropes by 40 mL/kg. It starts insulin at 0.05-0.1 units/kg/h 1-2 hours after fluids, treats suspected cerebral oedema at once with 2.7% or 3% saline 2.5-5 mL/kg or mannitol 0.5-1 g/kg, and says not to intubate until an experienced doctor is available. Status epilepticus: NICE NG217 lists levetiracetam, phenytoin or valproate as second line after two benzodiazepine doses. EcLiPSE (70% vs 64%) and ConSEPT (50% vs 60%) found levetiracetam no better than phenytoin, and ESETT&#x27;s paediatric cohort found each drug worked in about half. Airway: cuffed tubes cut tube exchanges (2.1% vs 30.8%) with no extra stridor. In Kids THRIVE (Lancet Respir Med 2025), apnoeic nasal high flow did not significantly reduce hypoxaemia (12.8% vs 16.2%). A 2026 NEAR4KIDS registry analysis found cardiac arrest in 1.2% of PICU intubations, with higher odds with shock and each extra attempt, and lower odds with ketamine and video laryngoscopy (observational). PCCS Quality Standards (2021) keep responsibility with the referring team until handover, require 24/7 consultant anaesthetist cover with paediatric airway competences within 30 minutes, and set transport KPIs of departure within 30 minutes and arrival within 3 hours. A March 2026 prevention of future deaths report to Mid Yorkshire Teaching Hospital NHS Trust raised concerns about overridden junior concerns, adult-only outsourced radiology reporting, and delayed intubation because the lone on-call anaesthetist had no ODP or trained support. The NCEPOD study on stabilising the critically ill child is due in December 2026.</p>
+<p><strong>Take-home points</strong></p>
+<ul>
+<li>Give fluid in 10 mL/kg aliquots and reassess after each one. FEAST is the reason to stop and look; NICE NG254 asks for a consultant in person if there&#x27;s no improvement after two boluses.</li>
+<li>Don&#x27;t wait for a central line: the 2026 Surviving Sepsis Campaign paediatric guidelines support starting adrenaline or noradrenaline peripherally or by IO (conditional, very low certainty). After PRoMPT BOLUS, either balanced fluid or saline is acceptable.</li>
+<li>In DKA, headache, irritability or a falling heart rate may mean cerebral oedema. Give hypertonic saline or mannitol before any CT, halve the fluids, and intubate only with an experienced operator.</li>
+<li>For second-line treatment in status epilepticus, give levetiracetam 40 mg/kg over 5 minutes. It isn&#x27;t more effective than phenytoin (EcLiPSE, ConSEPT, ESETT), but it&#x27;s quicker to give and has fewer adverse effects.</li>
+<li>Use a cuffed tube and keep attempts to a minimum, with an ODP or other trained assistant beside you. Refer to Embrace early; the child stays your responsibility until handover.</li>
+</ul>
+<p><strong>Key sources</strong></p>
+<ul>
+<li><a href="https://doi.org/10.1001/jama.2024.0179">Phoenix criteria: Schlapbach et al, JAMA 2024</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa1101549">FEAST: Maitland et al, NEJM 2011</a></li>
+<li><a href="https://www.nice.org.uk/guidance/ng254">NICE NG254: Suspected sepsis in under 16s (Nov 2025; replaced NG51)</a></li>
+<li><a href="https://www.nice.org.uk/guidance/ng51">NICE NG51 (withdrawn and replaced, last updated March 2024)</a></li>
+<li><a href="https://doi.org/10.1097/PCC.0000000000003927">Surviving Sepsis Campaign paediatric guidelines 2026: Weiss et al, Pediatr Crit Care Med 2026</a></li>
+<li><a href="https://doi.org/10.1097/PCC.0000000000003928">Surviving Sepsis Campaign paediatric guidelines 2026, executive summary, Pediatr Crit Care Med 2026</a></li>
+<li><a href="https://doi.org/10.1007/s00134-026-08360-2">Surviving Sepsis Campaign paediatric guidelines 2026, Intensive Care Med 2026</a></li>
+<li><a href="https://doi.org/10.1007/s13312-026-00370-z">Summary of SSC 2026 changes: Tripathy et al, Indian Pediatr 2026 (secondary source used for recommendation details)</a></li>
+<li><a href="https://doi.org/10.1053/j.jvca.2024.08.020">Peripheral vasoactive infusion in children, systematic review and meta-analysis, J Cardiothorac Vasc Anesth 2024</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa2601969">PRoMPT BOLUS: balanced fluid vs 0.9% saline in paediatric septic shock, NEJM 2026</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa1716816">PECARN FLUID: Kuppermann et al, NEJM 2018</a></li>
+<li><a href="https://bsped.org.uk/media/v2ydcuv0/bsped-dka-guideline-v3.pdf">BSPED DKA guideline 2021 (v3)</a></li>
+<li><a href="https://bsped.org.uk/media/zcwhmkei/dka-overview-algorithm-v2.pdf">BSPED DKA overview algorithm v2 (July 2024)</a></li>
+<li><a href="https://www.nice.org.uk/guidance/ng217/chapter/7-Treating-status-epilepticus-repeated-or-cluster-seizures-and-prolonged-seizures">NICE NG217: Epilepsies, section 7 status epilepticus (2022)</a></li>
+<li><a href="https://doi.org/10.1016/S0140-6736(19)30724-X">EcLiPSE: Lyttle et al, Lancet 2019</a></li>
+<li><a href="https://doi.org/10.1016/S0140-6736(19)30722-6">ConSEPT: Dalziel et al, Lancet 2019</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa1905795">ESETT: Kapur et al, NEJM 2019</a></li>
+<li><a href="https://doi.org/10.1016/S0140-6736(20)30611-5">ESETT by age group: Chamberlain et al, Lancet 2020</a></li>
+<li><a href="https://doi.org/10.1093/bja/aep290">Cuffed vs uncuffed tubes in small children: Weiss et al, BJA 2009</a></li>
+<li><a href="https://doi.org/10.1016/S2213-2600(25)00074-8">Kids THRIVE: nasal high flow during paediatric emergency intubation, Lancet Respir Med 2025</a></li>
+<li><a href="https://doi.org/10.1097/CCM.0000000000007390">NEAR4KIDS tracheal intubation-associated cardiac arrest 2015-2023, Crit Care Med 2026</a></li>
+<li><a href="https://doi.org/10.1111/pan.12615">APA/DAS paediatric unanticipated difficult airway guideline: Black et al, Paediatr Anaesth 2015</a></li>
+<li><a href="https://pccsociety.uk/s/PCCS-Standards-2021.pdf">Paediatric Critical Care Society Quality Standards, 6th edition (2021)</a></li>
+<li><a href="https://www.sheffieldchildrens.nhs.uk/services/embrace/">Embrace Yorkshire and Humber infant and children&#x27;s transport service</a></li>
+<li><a href="https://www.judiciary.uk/prevention-of-future-death-reports/">Prevention of future deaths report 2026-0190 to Mid Yorkshire Teaching Hospitals NHS Trust (31 March 2026), search by reference on judiciary.uk</a></li>
+<li><a href="https://www.ncepod.org.uk/Stabilisation.html">NCEPOD: Stabilisation of the critically ill child (publication due December 2026)</a></li>
+</ul>
+<p><em>AI-generated summary of the sources listed; check the primary sources before changing practice.</em></p>
+<p><strong>CPD.</strong> Listening time: about 10 minutes. Learning points:</p>
+<ol>
+<li>Give fluid in 10 mL/kg aliquots and reassess after each one. FEAST is the reason to stop and look; NICE NG254 asks for a consultant in person if there&#x27;s no improvement after two boluses.</li>
+<li>Don&#x27;t wait for a central line: the 2026 Surviving Sepsis Campaign paediatric guidelines support starting adrenaline or noradrenaline peripherally or by IO (conditional, very low certainty). After PRoMPT BOLUS, either balanced fluid or saline is acceptable.</li>
+<li>In DKA, headache, irritability or a falling heart rate may mean cerebral oedema. Give hypertonic saline or mannitol before any CT, halve the fluids, and intubate only with an experienced operator.</li>
+</ol>
+<p>Reflection prompts:</p>
+<ol>
+<li>Who in your hospital would intubate a sick child at 3 a.m., and do they have a trained assistant?</li>
+<li>Could your team start peripheral adrenaline for a child in septic shock tonight: is the dilution and the pump ready?</li>
+</ol>]]></description>
+    </item>
+    <item>
+      <title>Deep dive: Lung-protective ventilation, PEEP and proning</title>
+      <guid isPermaLink="false">od-deepdive-2026-12-07-lung-protective-ventilation-peep-proning</guid>
+      <pubDate>Mon, 07 Dec 2026 18:31:10 +0000</pubDate>
+      <enclosure url="https://omajrundi-dev.github.io/od-weekly-audio/episodes/deep-dive-2026-12-07-lung-protective-ventilation-peep-proning.mp3" length="3371730" type="audio/mpeg"/>
+      <itunes:duration>562</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <description><![CDATA[<p>A consultant-level tour of ventilating ARDS. The ARDS Network trial (2000) established 6 ml/kg predicted body weight and plateau of 30 cmH2O or less (mortality 31.0% vs 39.8%). Driving pressure is the ventilator variable most strongly associated with survival in Amato&#x27;s 2015 post hoc mediation analysis of 3,562 patients, but a 2026 meta-analysis of four small RCTs (431 patients) found driving-pressure-limiting strategies barely lowered it and did not change mortality. Higher PEEP helped only in the ARDS subgroup of the Briel 2010 individual-patient meta-analysis; ART (2017) showed that recruitment manoeuvres with compliance-titrated PEEP increased 28-day mortality; EPVent-2 (2019) found oesophageal-pressure-guided PEEP no better than a high PEEP/FiO2 table; and EITVent (AJRCCM 2026) found EIT-guided PEEP no better than the lower table, although PEEP did not differ between arms. PROSEVA (2013) remains the strongest mortality signal (28-day mortality 16.0% vs 32.8% with sessions of at least 16 hours); a 2026 post hoc analysis found benefit did not depend on baseline elastance or on the driving-pressure response to the first session. Evidence on prone sessions longer than 24 hours is conflicting and low certainty, and RCTs (PROSECO, ePRONE) are recruiting. Neuromuscular blockade benefit in ACURASYS (2010) was not reproduced in ROSE (2019), whose control arm used lighter sedation. Guidelines diverge: FICM/ICS (2018, published 2019, no update found) suggests high PEEP and 48 hours of cisatracurium; ESICM 2023 makes no recommendation on higher vs lower PEEP and recommends against routine continuous NMBA infusion; ATS 2024 conditionally suggests higher PEEP without recruitment manoeuvres and NMBA in early severe ARDS. ESICM and ATS both recommend strongly against prolonged recruitment manoeuvres. Personalisation by mechanics is being tested in CAVIARDS, PREVENT VILI and PEPER; biological phenotypes are covered in the ARDS phenotypes deep dive.</p>
+<p><strong>Take-home points</strong></p>
+<ul>
+<li>Six ml/kg predicted body weight and plateau under 30 cmH2O is the floor; driving pressure is a strong warning sign but not yet a proven target.</li>
+<li>Higher PEEP is reasonable in moderate to severe ARDS, but never with prolonged recruitment manoeuvres: ART showed harm.</li>
+<li>Proning has the biggest mortality signal: start early in P/F under 150 after stabilisation, sessions of 16 hours or more, and don&#x27;t stop because the first session was unimpressive.</li>
+<li>Oesophageal-pressure- and EIT-guided PEEP have not beaten a PEEP/FiO2 table in a randomised trial yet.</li>
+<li>Neuromuscular blockade is a judgement call: UK (FICM/ICS 2018), ESICM 2023 and ATS 2024 disagree, so use it for a reason such as dyssynchrony or refractory hypoxaemia.</li>
+</ul>
+<p><strong>Key sources</strong></p>
+<ul>
+<li><a href="https://doi.org/10.1056/NEJM200005043421801">ARDS Network. Lower vs traditional tidal volumes. NEJM 2000</a></li>
+<li><a href="https://doi.org/10.1056/NEJMsa1410639">Amato et al. Driving pressure and survival in ARDS (post hoc mediation analysis). NEJM 2015</a></li>
+<li><a href="https://doi.org/10.1186/s13054-026-05876-3">Agrafiotis et al. Driving pressure-limiting strategies in ARDS: meta-analysis of RCTs. Crit Care 2026</a></li>
+<li><a href="https://doi.org/10.1001/jama.2010.218">Briel et al. Higher vs lower PEEP: individual patient data meta-analysis. JAMA 2010</a></li>
+<li><a href="https://doi.org/10.1001/jama.2017.14171">ART Investigators (Cavalcanti et al.). Lung recruitment and titrated PEEP vs low PEEP. JAMA 2017</a></li>
+<li><a href="https://doi.org/10.1001/jama.2019.0555">Beitler et al. EPVent-2: oesophageal pressure-guided PEEP. JAMA 2019</a></li>
+<li><a href="https://doi.org/10.1093/ajrccm/aamaf125">Yuan et al. EITVent: EIT-guided PEEP vs lower PEEP/FiO2 table. Am J Respir Crit Care Med 2026</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa1214103">Guerin et al. PROSEVA: prone positioning in severe ARDS. NEJM 2013</a></li>
+<li><a href="https://doi.org/10.1186/s13054-026-06060-3">Zalucky et al. Elastance and prone positioning: post hoc analysis of PROSEVA. Crit Care 2026</a></li>
+<li><a href="https://doi.org/10.1186/s13054-025-05712-0">Jung et al. Prolonged prone positioning in ARDS: systematic review and meta-analysis. Crit Care 2025</a></li>
+<li><a href="https://doi.org/10.1177/19433654251405270">Berger do Rosario et al. Extended prone positioning in ARDS: systematic review and meta-analysis. Respir Care 2026</a></li>
+<li><a href="https://clinicaltrials.gov/study/NCT07126964">PROSECO: extended (40-hour) vs 16-hour prone sessions, NCT07126964 (recruiting)</a></li>
+<li><a href="https://clinicaltrials.gov/study/NCT06854627">ePRONE: continuous prolonged vs intermittent prone, NCT06854627 (recruiting)</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa1005372">Papazian et al. ACURASYS: neuromuscular blockers in early ARDS. NEJM 2010</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa1901686">NHLBI PETAL Network. ROSE: early neuromuscular blockade in ARDS. NEJM 2019</a></li>
+<li><a href="https://doi.org/10.1136/bmjresp-2019-000420">Griffiths et al. FICM/ICS guidelines on the management of ARDS. BMJ Open Respir Res 2019</a></li>
+<li><a href="https://doi.org/10.1007/s00134-023-07050-7">Grasselli et al. ESICM guidelines on ARDS: definition, phenotyping and respiratory support. Intensive Care Med 2023</a></li>
+<li><a href="https://doi.org/10.1164/rccm.202311-2011ST">Qadir et al. ATS clinical practice guideline update on adult ARDS. Am J Respir Crit Care Med 2024</a></li>
+<li><a href="https://clinicaltrials.gov/study/NCT03963622">CAVIARDS: individualised ventilation by respiratory mechanics, NCT03963622 (recruiting)</a></li>
+<li><a href="https://clinicaltrials.gov/study/NCT06066502">PREVENT VILI: precision ventilation vs standard care, NCT06066502 (recruiting)</a></li>
+<li><a href="https://clinicaltrials.gov/study/NCT06849570">PEPER: PEEP responsiveness test and NMBA during proning, NCT06849570 (recruiting)</a></li>
+</ul>
+<p><em>AI-generated summary of the sources listed; check the primary sources before changing practice.</em></p>
+<p><strong>CPD.</strong> Listening time: about 9 minutes. Learning points:</p>
+<ol>
+<li>Six ml/kg predicted body weight and plateau under 30 cmH2O is the floor; driving pressure is a strong warning sign but not yet a proven target.</li>
+<li>Higher PEEP is reasonable in moderate to severe ARDS, but never with prolonged recruitment manoeuvres: ART showed harm.</li>
+<li>Proning has the biggest mortality signal: start early in P/F under 150 after stabilisation, sessions of 16 hours or more, and don&#x27;t stop because the first session was unimpressive.</li>
+</ol>
+<p>Reflection prompts:</p>
+<ol>
+<li>How does your unit set PEEP in moderate to severe ARDS, and is it written down?</li>
+<li>When did a patient on your unit last meet PROSEVA criteria without being proned, and why?</li>
+</ol>]]></description>
+    </item>
+    <item>
+      <title>7 December 2026: ROCKet, ketamine and chronic post-surgical pain; withdrawing CANH in PDOC (Kent and Medway v DE); KD death declared</title>
+      <guid isPermaLink="false">od-digest-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 18:31:10 +0000</pubDate>
+      <enclosure url="https://omajrundi-dev.github.io/od-weekly-audio/episodes/2026-12-07.mp3" length="12682272" type="audio/mpeg"/>
+      <itunes:duration>2114</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <description><![CDATA[<p><strong>Window: 30 November to 7 December 2026.</strong> About 35 minutes. Built from Critical Care Reviews newsletter 782, journal feeds, PubMed abstracts, trial protocols, MHRA alerts and primary judgments and PFD reports.</p>
+<ul>
+<li><strong>MHRA DSI/2026/015, Steriflush prefilled syringes</strong> (3 Dec). Saline and water flush syringes made by Sterisets are inside Unisurge and NHS Supply Chain procedure packs. Check the pack codes in the appendix, stop using the packs, quarantine them, and report incidents on Yellow Card. No harm has been reported. <a href="https://www.gov.uk/drug-device-alerts/steriflush-prefilled-syringes-supplied-in-procedure-packs-stop-using-affected-products-and-quarantine-all-remaining-stock">alert</a>. FSN roundup (2 Dec): Intersurgical breathing systems, Baxter PrisMax, BD Connecta stopcock and Datascope Cardiosave IABP. Check your stock with EBME. <a href="https://www.gov.uk/drug-device-alerts/field-safety-notices-23-to-27-november-2026">FSNs 23 to 27 Nov</a></li>
+<li><strong>ROCKet</strong> (Lancet, 3 Dec; double-blind RCT, 36 hospitals, 4,884 randomised). Ketamine 0.5 mg/kg, then 0.125 mg/kg/h for 72 h. Chronic post-surgical pain or death at 3 months was 22.6% with ketamine vs 24.6% with placebo, RR 0.91 (95.1% CI 0.83 to 1.01). Psychomimetic effects were 28.0% vs 13.0%. The endpoint moved from 12 to 3 months while the trial was blinded; it was then powered for RR 0.85. A routine 72-hour infusion just to prevent chronic pain isn't supported. <a href="https://doi.org/10.1016/S0140-6736(26)01764-2">doi</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/43132082/">PubMed</a></li>
+<li><strong>Post-extubation support in trauma ICU</strong> (Chest, 4 Dec; single-centre RCT, 453 patients). Re-intubation at 72 h was 6.7% with facemask, 6.5% with CPAP and 9.9% with HFNO (p=0.46). There were only 35 events, so the trial is underpowered. This doesn't change the weaning or non-invasive support deep dives. <a href="https://doi.org/10.1016/j.chest.2026.11.036">doi</a></li>
+<li><strong>CHARTER MT</strong> (Crit Care, 3 Dec; prospective meta-trial, 103 patients). Nebulised heparin in ventilated COVID-19 made no difference to ventilator-free days (MD 1.1, −3.1 to 5.3). The mortality signal (secondary outcome, HR 0.52) attenuated to 0.74 (0.49 to 1.11) after post hoc adjustment for steroids and anticoagulants. <a href="https://doi.org/10.1186/s13054-026-06486-9">doi</a></li>
+<li><strong>Footnotes.</strong>
+<ul>
+<li>CLOVERS secondary analysis (Crit Care, 6 Dec): no heterogeneity of treatment effect, and the fluids deep dive is unchanged. <a href="https://doi.org/10.1186/s13054-026-06498-5">doi</a></li>
+<li>Abrupt vs gradual steroid withdrawal in septic shock (J Clin Anesth): 4 retrospective cohorts, so hypothesis only. <a href="https://doi.org/10.1016/j.jclinane.2026.112394">doi</a></li>
+<li>IHCA hospital-level resuscitation duration (Resuscitation, 4 Dec; GWTG, 308,517 arrests): no association overall, but longer duration went with better survival in non-shockable rhythms. <a href="https://doi.org/10.1016/j.resuscitation.2026.111410">doi</a></li>
+</ul></li>
+<li><strong>Anaesthesia.</strong>
+<ul>
+<li>Induction in patients aged 80 and over (Anaesthesia, 6 Dec; single-centre RCT, 209 patients). Post-induction hypotension: propofol 39%, remimazolam 13%, etomidate 19%. This is a surrogate outcome. <a href="https://doi.org/10.1111/anae.70470">doi</a></li>
+<li>EURO-relax (Anaesthesia, 3 Dec; 723 patients). Deep vs standard neuromuscular block made no difference to intra-operative adverse events (14.9% vs 18.3%). Suboptimal surgical conditions were 6.6% vs 43.5%. <a href="https://doi.org/10.1111/anae.70464">doi</a></li>
+<li>PQIP extended failure to rescue (BJA, 30 Nov): 4.6% at a 4-month horizon vs 3.1% traditional. <a href="https://doi.org/10.1016/j.bja.2026.09.027">doi</a></li>
+<li>Benzodiazepine premedication meta-analysis (Anesth Analg, 30 Nov): routine use isn't supported. <a href="https://doi.org/10.1213/ANE.0000000000008425">doi</a></li>
+</ul></li>
+<li><strong>NHS Kent and Medway ICB v DE [2026] EWCOP 68</strong> (Henke J, 2 Dec). In a man in MCS-plus five years after TBI, CANH is not in his best interests, and withdrawal with palliative care is lawful. The judge said "Further assessments would not be neutral." The application came a year after the unit asked for a referral. <a href="https://caselaw.nationalarchives.gov.uk/ewcop/t3/2026/68">judgment</a></li>
+<li><strong>UCLH v KD [2026] EWHC 3197 (Fam)</strong> (McKendrick J, 2 Dec). After DNC testing under the AoMRC 2025 Code, death was declared "no later than" 14.19 on 30 Nov. The court refused to wait for the Court of Appeal, which hears the jurisdiction point on 8 Dec. The judgment includes evidence of moral distress among ICU staff. <a href="https://caselaw.nationalarchives.gov.uk/ewhc/fam/2026/3197">judgment</a></li>
+<li><strong>Newcastle v BE [2026] EWCOP 70</strong> (Ewins J, 4 Dec). The court authorised a planned caesarean under GA rather than spinal, in line with the patient's wishes. It set a graded restraint hierarchy and limited restraint during preparation: "Authority to perform the operation is not a general authority to use force." <a href="https://caselaw.nationalarchives.gov.uk/ewcop/t3/2026/70">judgment</a> · <a href="https://www.mentalcapacitylawandpolicy.org.uk/">MCLP</a></li>
+<li><strong>PFD reports</strong>.
+<ul>
+<li>Gloucestershire 2026-0488/0489 (published 4 Dec): the inter-hospital handover omitted a recent bacteraemia and the plan to repeat cultures. The coroner says there's no national transfer handover guidance and that a NEWS ≥5 audit threshold is too late.</li>
+<li>Birmingham 2026-0480 (7 Dec): the third death from peripheral cannula infection at the trust.</li>
+<li>Cambridgeshire 2026-0476 (7 Dec): imaging held at another trust couldn't be accessed before an aortic rupture.</li>
+</ul>
+<a href="https://www.judiciary.uk/prevention-of-future-death-reports/">judiciary.uk</a></li>
+</ul>
+<p><strong>CPD.</strong> Listening time: about 35 minutes. Learning points:</p>
+<ol>
+<li>Perioperative ketamine infusions give at most a small reduction in chronic post-surgical pain, at the cost of twice the psychomimetic effects.</li>
+<li>In PDOC best-interests decisions, further assessment is not a neutral default.</li>
+<li>Inter-hospital handovers should carry the active problems and the contingency plan in writing.</li>
+</ol>
+<p>Reflection prompts:</p>
+<ol>
+<li>Does your ERAS protocol include a ketamine infusion, and what is it for?</li>
+<li>When did your unit last audit its transfer documentation against what the receiving team needed?</li>
+</ol>
+<p><strong>Unchecked this week:</strong> publisher full texts (Lancet, Chest, Wiley, Elsevier), the Lancet ROCKet Comment, MHRA FSN documents, ICM, AJRCCM, RCoA, FICM and NICE pages.</p>
+]]></description>
+    </item>
     <item>
       <title>30 November 2026: FISSH and PITSTOP, three neutral sepsis trials; testing for brain-stem death without consent (UCLH v KD)</title>
       <guid isPermaLink="false">od-digest-2026-11-30</guid>
