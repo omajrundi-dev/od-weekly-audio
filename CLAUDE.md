@@ -3,7 +3,7 @@
 These override the generic steps in the scheduled prompt where they differ.
 
 ## Research
-- Network access was opened on 7 Oct 2026. Fetch with curl and a browser User-Agent. criticalcarereviews.com and 39essex.com still return 403 (site bot protection), so use Gmail for CCR and WebSearch for 39 Essex.
+- Network access was opened on 7 Oct 2026. Fetch with curl and a browser User-Agent. criticalcarereviews.com and 39essex.com still return 403 (site bot protection), so read both from Gmail. Omar subscribed on 7 Dec 2026 to the 39 Essex Mental Capacity Report by email and to CCR's "Paper of the Day" emails. Search Gmail for `"Mental Capacity Report"` and `from:criticalcarereviews.com "Paper of the Day"` (sender addresses not yet confirmed: record them here once seen). Use any CCR critique text in those emails as the CCR critique. Fall back to WebSearch for 39 Essex only if no email has arrived.
 - Read these feeds every week (verified 7 Oct 2026) and keep items first published in the window:
   - Journals: Anaesthesia https://associationofanaesthetists-publications.onlinelibrary.wiley.com/feed/13652044/most-recent · BJA https://www.bjanaesthesia.org/current.rss · JAMA https://jamanetwork.com/rss/site_3/67.xml · NEJM https://www.nejm.org/action/showFeed?jc=nejm&type=etoc&feed=rss · Lancet Respir Med https://www.thelancet.com/rssfeed/lanres_online.xml
   - Safety: MHRA alerts https://www.gov.uk/drug-device-alerts.atom · Drug Safety Update https://www.gov.uk/drug-safety-update.atom
@@ -17,12 +17,11 @@ These override the generic steps in the scheduled prompt where they differ.
 
 ## Getting full texts (Omar, 7 Dec 2026)
 Publisher sites (Lancet, JAMA, Elsevier, Wiley, LWW) return 403 to the sandbox, and the sandbox can't use Omar's NHS login. Before treating a paper as abstract-only, try these routes in order:
-- Google Drive: look in the folder "Digest papers" if it exists. Omar may save PDFs there from his NHS library access. Read them with the Drive connector.
 - PubMed Central: open-access full text through E-utilities (`efetch.fcgi?db=pmc`), found via the PMCID in the PubMed record.
 - ClinicalTrials.gov: protocol and statistical analysis plan PDFs (`cdn.clinicaltrials.gov/large-docs/...`) and the API (`clinicaltrials.gov/api/v2/studies/NCT...`). This gives power calculations, outcome changes and design details. It worked well for FISSH on 30 Nov 2026.
 - The web-fetch agent, which sometimes gets through where curl is blocked.
 - Author repositories and preprints. Label any preprint as a preprint.
-- FICM, RCoA, criticalcarereviews.com and 39essex.com block automated fetches. Use Gmail (newsletters) or Drive for these.
+- FICM, RCoA, criticalcarereviews.com and 39essex.com block automated fetches. Use Gmail (newsletters and Paper of the Day) for these. Omar declined saving PDFs to Drive (7 Dec 2026), so don't ask him to.
 
 ## On air: no talk about access (Omar, 7 Dec 2026)
 - Omar doesn't want to hear that the hosts couldn't read things. Never say on air that a paper, editorial or page was paywalled, blocked, couldn't be opened or wasn't read. This overrides the scheduled prompt's "report blocked sources as unchecked" for the audio. That rule now applies only to the show notes.
