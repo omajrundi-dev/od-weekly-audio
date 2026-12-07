@@ -10,10 +10,32 @@ These override the generic steps in the scheduled prompt where they differ.
   - Medicolegal: PFD reports https://www.judiciary.uk/feed/?post_type=pfd · EWCOP https://caselaw.nationalarchives.gov.uk/atom.xml?court=ewcop · MCLP https://www.mentalcapacitylawandpolicy.org.uk/feed/
   - Discourse: The Bottom Line https://www.thebottomline.org.uk/feed/ · St Emlyn's https://www.stemlynsblog.org/feed/
   - No working feed found yet for ICM (Springer), Critical Care (BMC), AJRCCM, HSSIB, RCoA or PulmCCM. Use their journal pages or PubMed (now reachable), and update this list when a feed URL is confirmed.
-- Read the newest Critical Care Reviews subscriber newsletter from Omar's Gmail first (`from:rob@criticalcarereviews.com subject:Newsletter`). It arrives on Saturday or Sunday night and is the lead source. Its "Quick Takes" give CCR's own numbers. Say on air that figures come from CCR's summary if the paper itself couldn't be opened.
+- Read the newest Critical Care Reviews subscriber newsletter from Omar's Gmail first (`from:rob@criticalcarereviews.com subject:Newsletter`). It arrives on Saturday or Sunday night and is the lead source. Its "Quick Takes" give CCR's own numbers. When a figure comes from CCR's summary rather than the paper, attribute it naturally on air ("CCR's critique reports…"), as you would any source.
 - Use WebSearch to corroborate details such as DOIs, trial design and court case pages. Never use an unconfirmed number.
 - Also search Gmail for the past 8 days for journal alerts, MHRA/Drug Safety Update, Mental Capacity Report, PFD, The Bottom Line and FOAMed newsletters. Omar may subscribe to more over time.
 - Open primary sources (papers, judgments, PFD reports) directly and quote from them rather than from summaries.
+
+## Getting full texts (Omar, 7 Dec 2026)
+Publisher sites (Lancet, JAMA, Elsevier, Wiley, LWW) return 403 to the sandbox, and the sandbox can't use Omar's NHS login. Before treating a paper as abstract-only, try these routes in order:
+- Google Drive: look in the folder "Digest papers" if it exists. Omar may save PDFs there from his NHS library access. Read them with the Drive connector.
+- PubMed Central: open-access full text through E-utilities (`efetch.fcgi?db=pmc`), found via the PMCID in the PubMed record.
+- ClinicalTrials.gov: protocol and statistical analysis plan PDFs (`cdn.clinicaltrials.gov/large-docs/...`) and the API (`clinicaltrials.gov/api/v2/studies/NCT...`). This gives power calculations, outcome changes and design details. It worked well for FISSH on 30 Nov 2026.
+- The web-fetch agent, which sometimes gets through where curl is blocked.
+- Author repositories and preprints. Label any preprint as a preprint.
+- FICM, RCoA, criticalcarereviews.com and 39essex.com block automated fetches. Use Gmail (newsletters) or Drive for these.
+
+## On air: no talk about access (Omar, 7 Dec 2026)
+- Omar doesn't want to hear that the hosts couldn't read things. Never say on air that a paper, editorial or page was paywalled, blocked, couldn't be opened or wasn't read. This overrides the scheduled prompt's "report blocked sources as unchecked" for the audio. That rule now applies only to the show notes.
+- Discuss only what was actually verified, and attribute it to its source in the ordinary way ("the paper reports…", "the editorial argues…", "CCR's critique notes…"). If you couldn't read something, leave it out of the script entirely: don't mention an editorial you haven't read. Don't imply you read more than you did.
+- If an item can only be covered thinly, give it less airtime or drop it. Never fill gaps with hedging or guesses.
+- Keep the "Unchecked this week" line at the end of the show notes, as one short line.
+
+## Core knowledge and CPD (Omar, 7 Dec 2026)
+- Omar wants the podcast to build general ICU knowledge as well as keep him current. The deep-dive strand follows the ICM curriculum. See `curriculum/SYLLABUS.md` for the key capabilities, what's already published, the gaps, and the queue.
+- Each week, after the weekly episode is published, make two deep dives from the top of that queue, following `drafts/BRIEF.md`. Publish each as its own feed item titled "Deep dive: <topic>". Then update `curriculum/SYLLABUS.md`. Omar's own topic requests come first. If the run is short of time or Gemini quota, one deep dive is fine; say so in the email.
+- Linking news to the core material: when a weekly news item touches a published deep dive, say so on air in a sentence ("this sits on top of what we said in the fluids deep dive…"). Say whether it changes that deep dive's message. If it does, add "Update: <topic>" near the top of the syllabus queue.
+- Don't add a recall or quiz slot (Omar declined it, 7 Dec 2026).
+- CPD: end every episode's and every deep dive's show notes with a short CPD block: listening time, three learning points, and two reflection prompts.
 
 ## Discourse around each item
 - For each major item, look for what clinicians are saying, not just what the paper found. Check the journal's own editorial and correspondence, CCR's critique, The Bottom Line, St Emlyn's, EMCrit, PulmCCM, REBEL EM, ICM-focused podcasts, and public posts by named clinicians and triallists (use WebSearch with site: filters where fetch is blocked).
