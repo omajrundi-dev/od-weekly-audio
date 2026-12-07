@@ -7,9 +7,9 @@ import datetime, email.utils, html, json, os, re, shutil, subprocess, sys
 import xml.etree.ElementTree as ET
 
 REPO = "/home/user/od-weekly-audio"
-DATE = "2026-10-07"
-CAP = 40
-MARKER = "<!-- EPISODES: newest first, max 40. New <item> elements are inserted directly below this line. -->"
+DATE = datetime.date.today().isoformat()
+CAP = None  # no feed cap (Omar, 12 Oct 2026): never remove items or MP3s
+MARKER = "<!-- EPISODES: newest first, no cap. New <item> elements are inserted directly below this line. -->"
 
 
 def duration(path):
@@ -41,7 +41,7 @@ def render(slug):
     print(f"{slug}: {words} words; {len(problems)} script problems")
     for p in problems:
         print("  ", p)
-    subprocess.run(["python3", "tools/render.py", f"{d}/script.txt", f"{d}/raw.mp3", "7 October 2026"],
+    subprocess.run(["python3", "tools/render.py", f"{d}/script.txt", f"{d}/raw.mp3", datetime.date.today().strftime("%-d %B %Y")],
                    cwd=REPO, check=True)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{d}/raw.mp3", "-c", "copy", "-id3v2_version", "3",
                     "-metadata", f"title=Deep dive: {n['title_topic']}",
@@ -73,7 +73,11 @@ def publish(slugs):
                 + "</ul>\n<p><strong>Key sources</strong></p>\n<ul>\n"
                 + "".join(f'<li><a href="{e(s["url"])}">{e(s["label"])}</a></li>\n' for s in n["sources"])
                 + "</ul>\n<p><em>AI-generated summary of the sources listed; check the primary sources before "
-                  "changing practice.</em></p>")
+                  "changing practice.</em></p>"
+                + f"\n<p><strong>CPD.</strong> Listening time: about {round(duration(f'{d}/final.mp3') / 60)} minutes. "
+                  "Learning points:</p>\n<ol>\n" + "".join(f"<li>{e(t)}</li>\n" for t in n["takeaways"][:3])
+                + "</ol>\n<p>Reflection prompts:</p>\n<ol>\n"
+                + "".join(f"<li>{e(t)}</li>\n" for t in n.get("reflections", [])[:2]) + "</ol>")
         assert "]]>" not in desc
         items = f"""
     <item>
@@ -89,9 +93,9 @@ def publish(slugs):
     f = f.replace(MARKER, MARKER + items)
     f = re.sub(r"<lastBuildDate>.*?</lastBuildDate>",
                f"<lastBuildDate>{email.utils.format_datetime(now + datetime.timedelta(seconds=len(slugs)))}</lastBuildDate>", f)
-    # Enforce the cap: drop the oldest items (at the bottom) and their MP3s.
+    # No cap: never remove items. (Kept for reference if a cap is ever reinstated.)
     blocks = re.findall(r"\n    <item>.*?</item>", f, flags=re.S)
-    for old in blocks[CAP:]:
+    for old in (blocks[CAP:] if CAP else []):
         url = re.search(r'enclosure url="[^"]*/episodes/([^"]+)"', old).group(1)
         f = f.replace(old, "")
         if os.path.exists(f"episodes/{url}"):
