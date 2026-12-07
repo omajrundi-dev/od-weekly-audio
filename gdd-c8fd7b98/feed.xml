@@ -10,7 +10,7 @@
     <description>Private audio explainers. Not for public listing.</description>
     <language>en-gb</language>
     <copyright>Personal use only</copyright>
-    <lastBuildDate>Wed, 04 Nov 2026 13:28:34 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 21:02:58 +0000</lastBuildDate>
     <image>
       <url>https://omajrundi-dev.github.io/od-weekly-audio/gdd-c8fd7b98/cover.png</url>
       <title>General Deep Dives</title>
@@ -24,6 +24,49 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <!-- EPISODES: newest first, no cap. New <item> elements are inserted directly below this line. -->
+    <item>
+      <title>Everything an anaesthetic TPD needs to know</title>
+      <guid isPermaLink="false">od-gdd-2026-12-07-anaesthetic-tpd-essentials</guid>
+      <pubDate>Mon, 07 Dec 2026 21:02:58 +0000</pubDate>
+      <enclosure url="https://omajrundi-dev.github.io/od-weekly-audio/gdd-c8fd7b98/episodes/2026-12-07-anaesthetic-tpd-essentials.mp3" length="6353112" type="audio/mpeg"/>
+      <itunes:duration>1059</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <description><![CDATA[<p>Kate and Tom cover what a newly appointed anaesthetic Training Programme Director needs to know. They pick up from the earlier Gold Guide episode and look at it from the TPD's side: the TPD's duties under the Gold Guide (11th edition), the 2021 RCoA curriculum and its four critical progression points, the TPD's own decisions on Stage 2 and 3 flexibility, what the national ARCP checklist asks for, the move to curriculum version 1.5 (live since 17 August 2026), rotations and the RCoA's rotational training report, the 10 Point Plan, recruitment bottlenecks and the Medical Training (Prioritisation) Act 2026, supporting trainees in difficulty, and what the Medical Training Review may change.</p>
+<p><b>Take-home points</b></p>
+<ul>
+<li>The TPD links the Postgraduate Dean's rules (Gold Guide, para 2.57 lists the TPD's duties) and the College's curriculum and ARCP guidance. Know which one a question belongs to.</li>
+<li>The four critical progression points: the IAC (EPAs 1 and 2, first 3 to 6 months); end of Stage 1 (IAC, IACOA with EPAs 3 and 4, all Stage 1 HALOs, full Primary FRCA); end of Stage 2 (full Final FRCA, all Stage 2 HALOs); and end of training (all Stage 3 HALOs plus 12 months of special interest areas).</li>
+<li>The TPD decides, in advance and only in exceptional cases, on flexibility between Stage 2 and 3 (the last 6 months of ST5 and the first 6 of ST6). The Final must still be passed by the end of ST5. Anything deferred must be recorded at the next ARCP.</li>
+<li>Curriculum version 1.5 went live on 17 August 2026. Practical procedures are now written into the domains. HALOs already signed off stand. Deleting an in-progress HALO cannot be undone. Deadlines are 17 August 2028 (Stage 2 or 3 started) and 17 August 2029 (Stage 1 started). A TPD may allow work towards v1.4 in exceptional cases, recorded in the HALO and on the ARCP outcome form.</li>
+<li>The biggest levers are placement planning and early support. Give early notice of rotations (the RCoA suggests all of Stage 1 before CT1 and two years ahead of ST4 and ST6), make early referrals to the professional support and wellbeing service, and make sure no ARCP outcome comes as a surprise.</li>
+</ul>
+<p><b>Key sources</b></p>
+<ul>
+<li><a href="https://www.copmed.org.uk/publications/gold-guide/gold-guide-11th-edition">COPMeD: Gold Guide 11th edition (5 August 2026, corrected 15 September 2026)</a></li>
+<li><a href="https://www.fph.org.uk/media/mz2hvwji/gold-guide-11th-edition-august-2026.pdf">Gold Guide 11th edition PDF (TPD duties 2.57; educational supervisor 2.58 to 2.64)</a></li>
+<li><a href="https://rcoa.ac.uk/documents/2021-curriculum-cct-anaesthetics/training-programme">RCoA 2021 curriculum: the training programme</a></li>
+<li><a href="https://rcoa.ac.uk/documents/2021-curriculum-cct-anaesthetics/critical-progression-points">RCoA 2021 curriculum: critical progression points and Stage 2/3 flexibility</a></li>
+<li><a href="https://rcoa.ac.uk/media/39411">RCoA: 2021 anaesthetics training programme overview (stages, certificates, SIAs)</a></li>
+<li><a href="https://rcoa.ac.uk/media/21746">RCoA 2021 curriculum assessment guidance (domains, EPAs, MSF, MTR)</a></li>
+<li><a href="https://london.hee.nhs.uk/sites/default/files/national_anaesthetic_arcp_checklist_2021_curriculum_v1.0.pdf">National Anaesthetic ARCP Checklist (2021 curriculum)</a></li>
+<li><a href="https://rcoa.ac.uk/media/54966">RCoA: guidance for transition to curriculum v1.5 (July 2026)</a></li>
+<li><a href="https://rcoa.ac.uk/training-careers/training-hub/2021-anaesthetics-curriculum/2021-curriculum-v15-guidance-resources">RCoA: curriculum v1.5 guidance and resources</a></li>
+<li><a href="https://rcoa.ac.uk/media/43321">RCoA: Minimising the impact of rotational training (August 2024)</a></li>
+<li><a href="https://www.england.nhs.uk/long-read/10-point-plan-to-improve-resident-doctors-working-lives/">NHS England: 10 Point Plan to improve resident doctors' working lives</a></li>
+<li><a href="https://www.england.nhs.uk/long-read/spring-update-progress-10-point-plan-to-improve-resident-doctors-working-lives/">NHS England: 10 Point Plan spring update (2 April 2026)</a></li>
+<li><a href="https://www.parliament.scot/-/media/files/committees/health-social-care-and-sport-committee/correspondence/2026/royal-college-of-anaesthetists.pdf">RCoA evidence to the Scottish Parliament (2025 CT1 competition ratio)</a></li>
+<li><a href="https://rcoa.ac.uk/sites/default/files/documents/2026-06/State-Nation2026.pdf">RCoA: The Anaesthetic Workforce 2026, UK State of the Nation</a></li>
+<li><a href="https://rcoa.ac.uk/bulletin/spring-2024/updates-training-committee">RCoA Bulletin: Training Committee update (extra ST4 posts)</a></li>
+<li><a href="https://www.legislation.gov.uk/ukpga/2026/7">Medical Training (Prioritisation) Act 2026</a></li>
+<li><a href="https://www.england.nhs.uk/2026/06/im">NHS England: impact of the Prioritisation Act on specialty recruitment</a></li>
+<li><a href="https://rcoa.ac.uk/bulletin/spring-2026/postgraduate-specialty-training-changing">RCoA Bulletin: Postgraduate specialty training is changing (spring 2026)</a></li>
+<li><a href="https://assets.publishing.service.gov.uk/media/69c6a40bcdfd19de13d0f7f3/offer-to-bma-uk-resident-doctors-committee.pdf">DHSC: offer to the BMA resident doctors committee (exam fees)</a></li>
+<li><a href="https://heeoe.hee.nhs.uk/sites/default/files/trainees_in_difficulty_0.pdf">NHS England East of England: trainees in difficulty and the PSW service</a></li>
+<li><a href="https://www.gmc-uk.org/education/how-we-quality-assure/medical-schools/recognition-and-approval-of-trainers">GMC: recognition and approval of trainers</a></li>
+</ul>
+<p><b>CPD</b>: listening time about 18 minutes. Learning points: the four critical progression points; the TPD's own decisions on Stage 2/3 flexibility and on keeping trainees on v1.4; the v1.5 transition deadlines. Reflection: which of your trainees' HALOs are on which curriculum version? How much notice of rotations does your programme currently give?</p>
+<p>AI-generated summary of the sources listed; check the primary sources before relying on it.</p>]]></description>
+    </item>
     <item>
       <title>The Gold Guide: the rulebook for medical training</title>
       <guid isPermaLink="false">od-gdd-2026-11-04-gold-guide-medical-training</guid>
