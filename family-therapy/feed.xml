@@ -10,7 +10,7 @@
     <description>A private weekly audio digest on family therapy and systemic practice. Not for public listing.</description>
     <language>en-gb</language>
     <copyright>Personal use only</copyright>
-    <lastBuildDate>Sun, 15 Nov 2026 20:15:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 15:00:00 +0000</lastBuildDate>
     <image>
       <url>https://omajrundi-dev.github.io/od-weekly-audio/family-therapy/cover.png</url>
       <title>Family Therapy Digest</title>
@@ -26,6 +26,29 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <!-- EPISODES: newest first, max 12. New <item> elements are inserted directly below this line. -->
+    <item>
+      <title>13 December 2026: Social media at sixteen, a new duty to share information, and Milan hypothesising</title>
+      <guid isPermaLink="false">ft-digest-2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 +0000</pubDate>
+      <enclosure url="https://omajrundi-dev.github.io/od-weekly-audio/family-therapy/episodes/2026-12-13.mp3" length="14418099" type="audio/mpeg"/>
+      <itunes:duration>2403</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <description><![CDATA[<p>Covers 16 November to 13 December 2026, the four weeks since the last episode.</p>
+<p><strong>Items</strong></p>
+<ul>
+<li>Policy (government press release, 8 Dec): social media account age rises to 16 from 26 May 2027, with age checks on platforms including YouTube, TikTok, Instagram, Snapchat, Discord and Pinterest; messaging, education, health and music apps stay open. The Children's Commissioner says most of the million children in her Big Future survey don't want a ban but do want protection from harmful content, strangers and addictive algorithms. <a href="https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027">gov.uk</a>, <a href="https://www.childrenscommissioner.gov.uk/statement/statement-from-the-childrens-commissioner-on-the-new-social-media-restrictions-for-under-16s/">Children's Commissioner</a></li>
+<li>Safeguarding guidance (professional body briefing, 16 Nov): BACP on the new information sharing duty for children in England (in force from 30 September), which widens sharing beyond significant harm to welfare and emerging needs in statutory and statutory-commissioned services. Takeaway: revisit how you explain confidentiality to families. <a href="https://www.bacp.co.uk/news/news-from-bacp/2026/16-november-new-government-guidance-on-sharing-information-to-protect-children/">BACP</a>, <a href="https://assets.publishing.service.gov.uk/media/6aa2a5b1c5796a7a179c665a/Information_sharing_duty_statutory_guidance.pdf">statutory guidance</a></li>
+<li>Commentary (essay): Jay Lebow, Theory in Family Therapy: Emerging Consensus and Enduring Pluralism. Hold theories lightly; the alliance is central but not sufficient; evidence "can inform but cannot algorithmically determine practice". <a href="https://doi.org/10.1111/1467-6427.70040">Journal of Family Therapy, online 23 Nov</a></li>
+<li>Multilevel meta-analysis (99 articles, 969,728 participants, 2000 to March 2023): children of divorced parents score lower on psychosocial functioning, overall d = -0.30, a small average difference; the design can't say why. <a href="https://doi.org/10.1111/famp.70229">Family Process, online 10 Dec</a></li>
+<li>Randomised trial (84 adolescents who self-harm and their families, Miami, mostly Latino): computer-assisted CIFFTA versus community treatment as usual. Strong retention (92.8%); depression improved in both arms; the self-harm advantage rests on within-group tests, not a treatment-by-time interaction. Declared conflict of interest. <a href="https://doi.org/10.1111/sltb.70144">Suicide and Life-Threatening Behavior, online 8 Dec</a></li>
+<li>Round-up: children looked after statistics, 82,910 children, kinship foster placements a quarter of fostering (<a href="https://explore-education-statistics.service.gov.uk/find-statistics/children-looked-after-in-england-including-adoptions/2026">DfE, 19 Nov</a>); children in need at 408,200, the highest in the series, with parental mental health and domestic abuse the commonest recorded factors (<a href="https://explore-education-statistics.service.gov.uk/find-statistics/children-in-need/2026">DfE, 3 Dec</a>); government accepts all seven recommendations of the children's homes workforce review (<a href="https://www.gov.uk/government/news/government-to-reform-childrens-homes-to-improve-standards">DfE, 9 Dec</a>); UKCP survey, 89% trust therapists but only 29% know they aren't regulated by law (<a href="https://www.psychotherapy.org.uk/news/ukcp-survey-finds-that-public-awareness-of-psychotherapy-regulation-is-low/">UKCP, 24 Nov</a>); Context 208 on couples and intimate relationships (<a href="https://www.theafsp.org/publications-and-resources/context-magazine/">AFSP</a>); in-person and online multifamily therapy after first-episode psychosis, users' feedback (<a href="https://doi.org/10.1111/1467-6427.70052">Journal of Family Therapy, online 29 Nov</a>).</li>
+<li>Diary: 15 Dec, Barbara McKay on supervision and CMM (<a href="https://www.theafsp.org/events/finding-our-way-through-multiple-levels-of-context-a-focus-on-supervision/">AFSP</a>); 15-16 Jan, Systemic Research Forum, Malta (<a href="https://www.theafsp.org/events/systemic-research-forum/">AFSP listing</a>); 23 Feb, Tavistock sample lecture on working systemically with children, young people and families (<a href="https://tavistockeducation.ac.uk/events/sample-lecture-working-systemically-with-children-young-people-and-families/">Tavistock</a>); 24 Feb, EFTA Research Café on risks and negative experiences in systemic therapy (<a href="https://europeanfamilytherapy.eu/events/efta-research-cafe-the-dark-side-of-the-moon-risks-side-effects-and-negative-experiences-in-systemic-therapy/">EFTA</a>); 11-13 Mar, IFTA World Family Therapy Congress, Adelaide (<a href="https://ifta-congress.org/">IFTA</a>).</li>
+</ul>
+<p><strong>Concept corner: Milan hypothesising.</strong> Further reading: Selvini Palazzoli, Boscolo, Cecchin and Prata (1980), Hypothesizing, circularity, neutrality: three guidelines for the conductor of the session, Family Process 19; Cecchin (1987), Hypothesizing, circularity, and neutrality revisited: an invitation to curiosity, Family Process 26.</p>
+<p><strong>From the training room:</strong> breaks and endings over Christmas.</p>
+<p><strong>Unchecked this week:</strong> full texts of the Lebow, Pomini and Wiley papers (abstracts only; divorce and CIFFTA papers read in full via PMC); Context 208 (contents only); Lancet Psychiatry ODDESSI letters (30 Nov); JMFT and Journal of Family Psychology (no in-window items found); Community Care, Cafcass, Nuffield FJO, NICE, Scottish and Welsh government news; IFT/Family Action, KCC, Pink Practice, Taos; Therapy Today, The Psychologist, Psychotherapy Networker.</p>
+<p>AI-generated summary; check the sources before relying on them in practice.</p>]]></description>
+    </item>
     <item>
       <title>15 November 2026 (usual voices): The commission report on regulating therapy, Child Focused Courts, and the coordinated management of meaning</title>
       <guid isPermaLink="false">ft-digest-2026-11-15-2</guid>
