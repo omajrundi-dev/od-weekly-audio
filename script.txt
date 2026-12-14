@@ -1,226 +1,259 @@
-Kate: Hello, and welcome to the I C M and Anaesthesia Digest for the seventh of December. I'm Kate.
-Tom: And I'm Tom. First week of December, and it's a slightly odd one. Quiet for big intensive care trials, but a very large anaesthesia trial, and a heavy week in the courts.
-Kate: The anaesthesia trial is ROCKet. Nearly five thousand patients, ketamine to prevent chronic pain after major surgery, in the Lancet.
-Tom: Then a trial of what to put on people's faces after extubation, a small meta-trial of nebulised heparin, and a handful of anaesthesia papers including an induction trial in the over-eighties.
-Kate: And then the legal half. A new P doc judgment on withdrawing clinically assisted nutrition and hydration, the next chapter of the brain-stem death case we covered last week, and a planned caesarean under general anaesthetic authorised by the Court of Protection.
-Tom: Plus some coroners' reports, one of which is squarely about inter-hospital transfer. But safety first, because there's one thing you might actually need to do tomorrow.
+Kate: Hello, and welcome to the I C M and Anaesthesia Digest for the fourteenth of December. I'm Kate.
+Tom: And I'm Tom. This one's a bit of a mixed bag. There's a tube recall you need to check, a trauma trial where the drug made things worse, and a cluster of papers on how we put critically ill people to sleep and ventilate them.
+Kate: Plus two stroke trials that disagree with each other, three anaesthesia papers, and a Court of Protection judgment that reads like a template for writing ceilings of care.
+Tom: And some coroners' reports, one of which has a lesson about phones.
+Kate: Phones?
+Tom: Bear with me. Safety first.
+Kate: Go on, then.
+Tom: The M H R A's weekly field safety notice roundup, published on the eighth of December, lists a notice from I C U Medical about Portex endotracheal tubes, dated the fourth.
+Kate: And this is the neonatal one?
+Tom: It is. The U S F D A put out an early alert on the twenty-fifth of November. It says certain lots were made with a resin that has variable amounts of plasticiser, so the tube can be softer than expected.
+Kate: Which in a three millimetre tube matters.
+Tom: Exactly. The F D A says that in neonates and young infants it can delay intubation, through kinking, resistance to ventilation and difficulty passing a floppy tube. If it isn't spotted, you get inadequate ventilation and an unplanned tube change. As of the sixteenth of November the company had reported one death.
+Kate: Which tubes?
+Tom: Small uncuffed tubes, including some of the Portex Polar preformed tubes. New Zealand's regulator lists the three and the three point five millimetre uncuffed Polar oral tubes, with specific lot numbers, and the action is to destroy the product.
+Kate: So for us that's theatres, the neonatal unit, the paediatric emergency trolley and the difficult airway trolley.
+Tom: And any adult I C U that keeps a paediatric airway box for the odd child who turns up. The company's advice was to check inventory, stop using affected lots straight away, and destroy or quarantine them.
+Kate: Monday job, then. Ask whoever handles field safety notices whether it's been actioned and whether your stock lots were checked.
+Tom: Yes. Two others on the same roundup, which I'll just name. A Sheffmed H M E filter, the Phoniq DigiClose, and the Arrow A C three Optimus intra-aortic balloon pump. If you use either, make sure the notice has reached the right people.
+Kate: Anything else from the M H R A?
+Tom: A device safety notice on the eighth about insulin pumps and hybrid closed-loop systems. The M H R A has had reports of serious harm from over- and under-infusion linked to priming, blockages and leaks. And the bit that matters is that, quote, "In certain circumstances, alerts may not be triggered."
+Kate: So the pump can be quietly not delivering.
+Tom: Yes. It says under-infusion should be suspected with persistent hyperglycaemia despite the system showing insulin delivery, or when glucose doesn't respond to manual boluses. And partial occlusions may not reach the alarm threshold.
+Kate: Which is exactly the patient who rolls into resus in D K A with a pump on.
+Tom: Or the perioperative patient whose pump has been left running. So, if the sugars don't fit the story, look at the set, the tubing and the site, and don't trust the pump's display.
+Kate: And there's a theophylline recall today.
+Tom: Two batches of Uniphyllin two hundred milligram prolonged-release tablets. Stability testing showed faster than expected release, with a risk of toxicity up to arrhythmia and seizures. No harm reported so far. It's mostly a pharmacy action, but worth keeping in mind for the patient on theophylline who arrives with a tachyarrhythmia.
+Kate: Right. Let's stay with children for a minute, because N C E P O D published its report on stabilising critically ill children on the tenth.
+Tom: This sits right on top of the deep dive we did last week on stabilising the critically ill child before retrieval.
+Kate: It does. Children up to sixteen, a sample period up to March twenty twenty-five, five hundred and seventy-one sets of case notes reviewed, and organisational data from a hundred and sixty-eight hospitals.
+Tom: And the headline numbers?
+Kate: A few stood out. Nearly every hospital, a hundred and sixty-three of a hundred and sixty-eight, said it had an early warning score in place. But a score was documented in only about fifty-seven percent of case notes.
+Tom: So the policy exists and the chart doesn't.
+Kate: Yes. Only nineteen hospitals, about one in nine, had paediatric critical care outreach. Of hospitals with level three adult critical care, fewer than three in ten accepted under-sixteens. And one in five of the clinicians surveyed said that in the past year they hadn't felt confident caring for a critically ill child.
+Tom: I'm surprised it's only one in five.
+Kate: Mm. And this one hit me. About forty-two percent of clinicians said they'd been adversely affected by caring for these children. Psychology support for families was available in only about a third of hospitals.
+Tom: What does it ask of us, specifically? Because we're the people who get called.
+Kate: The recommendation on escalation is quite direct. Quote: "Critical care outreach, adult critical care, general paediatricians, anaesthetists and paediatric critical care retrieval teams should be responsible for the care of critically ill children while the escalation plan is being actioned."
+Tom: So adult critical care and anaesthesia are named as responsible, not just helpful.
+Kate: Exactly. Which is what the deep dive argued: the retrieval team is on the phone, but the child is ours until they arrive.
+Tom: Does it change anything we said in that deep dive?
+Kate: No, it reinforces it. If anything it adds the human-factors bit. Train for it, check your kit, and look after the staff afterwards.
+Tom: And check you haven't got the wrong tubes on the paediatric trolley.
+Kate: Ha. Quite. Right, the trauma trial.
+Tom: This is the TAP trial. Published online on the ninth of December in the Journal of Trauma and Acute Care Surgery. Jansen, Holcomb and colleagues, the TAP Study Group.
+Kate: Prothrombin complex concentrate.
+Tom: Yes, four-factor P C C, Beriplex or Kcentra. Early and empiric, in trauma patients predicted to need a large-volume transfusion. Double-blind, placebo-controlled, run as a large simple trial. Industry-sponsored by C S L Behring, and the registry lists sites in the U S, the U K and Australia.
+Kate: Dose?
+Tom: Fixed. Two thousand units under seventy-five kilos, three thousand units at or above. Against placebo. The primary outcome was death at six hours.
+Kate: Six hours is a very haemorrhage-specific outcome.
+Tom: That's the logic. If you're going to save a bleeding patient with a coagulation product, you'll see it early. They planned up to eight thousand patients, with interim analyses.
+Kate: And they didn't get there.
+Tom: No. It was stopped early, because overall mortality was lower than expected and enrolment was slower than expected. Eight hundred and sixty-eight patients analysed. Median age thirty-six, median injury severity score twenty-nine.
+Kate: And the result?
+Tom: Death within six hours was seven point two percent with P C C against four point one percent with placebo.
+Kate: The wrong way.
+Tom: The wrong way. Under their prespecified Bayesian model the difference was about two point eight percentage points against P C C. The posterior probability of any mortality benefit from P C C was about three percent at six hours and at twenty-four hours, and one point four percent at thirty days.
+Kate: So the trial wasn't neutral. It's quite confident P C C didn't help.
+Tom: And it may have harmed. Kidney injury needing renal replacement was more common with P C C, relative risk one point eight two. No difference in thromboembolic events, A R D S or multi-organ failure.
+Kate: Let me push on it, though. Stopped early, under a thousand patients, and only about forty-nine deaths in total at six hours.
+Tom: All fair. An early-stopped trial with few events can exaggerate an effect in either direction. I wouldn't hang my hat on three percentage points of extra death. But it's the direction that matters.
+Kate: And it isn't alone. PROCOAG in JAMA in twenty twenty-three. French, twelve trauma centres, three hundred and twenty-four patients.
+Tom: That was the one where they gave P C C on top of ratio-based transfusion?
+Kate: Yes. No difference in twenty-four-hour blood product use, twelve units against eleven. But more thromboembolic events, thirty-five percent against twenty-four.
+Tom: So two placebo-controlled trials now. One shows no benefit and more clots, the other no benefit and possibly more deaths.
+Kate: Which connects to our major haemorrhage deep dive in October. We said empirical early products, cryo in CRYOSTAT two, prehospital whole blood, hadn't been shown to beat standard care.
+Tom: And P C C now joins that list, with a harm signal attached.
+Kate: I'd say it strengthens the deep dive's message rather than overturning it. But we didn't mention P C C at all in that episode, so I think it's worth a short update.
+Tom: Agreed. And for Monday: this isn't about P C C for warfarin reversal in a bleeding patient on a vitamin K antagonist. That's a different indication. It's about reaching for it blind in a massive transfusion.
+Kate: Don't.
+Tom: Don't. Stick to tranexamic acid early, balanced products and haemorrhage control.
+Kate: Right. Induction. Because there's a secondary analysis of the R S I trial in the Blue Journal this week.
+Tom: Remind people of R S I.
+Kate: N E J M, first online last December. Fourteen U S emergency departments and I C Us, about two thousand three hundred and sixty-five critically ill adults randomised to ketamine or etomidate. Death in hospital by day twenty-eight, twenty-eight point one percent against twenty-nine point one. No difference.
+Tom: But cardiovascular collapse went the other way.
+Kate: Twenty-two percent with ketamine against seventeen with etomidate. And that was the result that annoyed a lot of people, because ketamine is meant to be the haemodynamically kind one.
+Tom: And this week's paper?
+Kate: Zehr, Casey, Semler and the Pragmatic Critical Care Research Group, published online on the eleventh. It analyses at the level of the intubation, about two thousand five hundred and thirty-five intubations, and it asks three questions.
+Tom: Go on.
+Kate: First, was the collapse result just people giving more vasopressor? Second, does it vary with how sick the patient is? Third, does a smaller ketamine dose fix it?
+Tom: And?
+Kate: First, it's real hypotension, not just pressors. Systolic below eighty, fourteen point six percent with ketamine against ten point one with etomidate. A fall in systolic of more than thirty, twenty-four percent against about fifteen. And the difference in collapse persisted after adjusting for vasopressor use.
+Tom: Second?
+Kate: The gap was numerically bigger in sicker patients, with higher heart rates and higher shock indexes. Which is the opposite of the old teaching.
+Tom: The idea being that the shocked, catecholamine-depleted patient loses ketamine's sympathetic boost and just gets the direct myocardial depression.
+Kate: That's the usual explanation, and it fits. But the paper shows an association, not the mechanism.
+Tom: And dose?
+Kate: Consistent across induction doses. So the lower dose didn't make the difference go away. And the effect estimates favoured etomidate in every subgroup.
+Tom: Hold on, though. Etomidate's whole problem is adrenal suppression. Does any of this change mortality?
+Kate: No, and that's the point. The parent trial found no mortality difference. So this is a haemodynamic story, not a survival story. But collapse at intubation isn't trivial, and it's the thing we can see and control.
+Tom: This links to our airway deep dive, where the take-home was, roughly, ketamine isn't the haemodynamically safe choice we thought. Choose your dose and have a pressor ready.
+Kate: The first half stands, and this paper makes it firmer. The "choose your dose" bit is weaker now. In this analysis, turning the ketamine dose down didn't remove the difference.
+Tom: So I'd tweak that deep dive. Have the pressor drawn up before you push, whichever drug you use, and don't assume a small ketamine dose protects you.
+Kate: Agreed. I'll flag it as an update.
+Tom: What about U K practice? Hardly anyone uses etomidate.
+Kate: Mm. And that's the honest limitation. These are U S emergency departments and I C Us, where etomidate is everyday. In the U K, most of us are choosing between ketamine, propofol and increasingly rocuronium-heavy, low-sedative techniques. R S I doesn't tell you about propofol.
+Tom: Which is where the octogenarian trial comes in.
+Kate: Yes. Strictly this went online on the sixth, a day before our window, but it belongs here. An R C T in Anaesthesia, single centre in China, two hundred and nine patients aged eighty or over having non-cardiac surgery. Propofol, remimazolam or etomidate for induction.
+Tom: Primary outcome?
+Kate: Post-induction hypotension, a mean arterial pressure below sixty-five for at least a minute between induction and incision. Thirty-nine percent with propofol, thirteen percent with remimazolam, nineteen percent with etomidate.
+Tom: So propofol's the outlier.
+Kate: Yes. Remimazolam and etomidate weren't significantly different from each other. Vasopressor use was about sixty percent with propofol, against about a third with remimazolam and about two in five with etomidate. Postoperative complications didn't differ.
+Tom: Small, single centre, and a physiological outcome.
+Kate: All true. It doesn't tell you anyone did better because of it. But it fits a growing pile of remimazolam data in the elderly, and it's a reminder that in the frail eighty-five-year-old, propofol is the drug most likely to drop the pressure.
+Tom: Monday for me: in the shocked I C U patient, plan for the collapse, whatever you induce with. In the frail theatre patient, think about whether full-dose propofol is the right default.
+Kate: Fair. Ventilation next, because there's an A R D S trial in the same issue of the Blue Journal.
+Tom: The PET trial.
+Kate: Electrical impedance tomography to set PEEP. He, Zhang and colleagues, published online on the eleventh. Seventeen I C Us in China, six hundred and seventy-six patients with mild to severe A R D S, randomised to E I T-guided PEEP titration or the low PEEP F I O two table.
+Tom: Primary outcome?
+Kate: Twenty-eight day mortality. Thirty point four percent with E I T against thirty point nought with the table. An absolute difference of nought, with a confidence interval of minus seven to plus seven percentage points. Adjusted hazard ratio one point nought one.
+Tom: That's as neutral as it gets.
+Kate: And no difference in ventilator-free days, I C U stay or early S O F A change.
+Tom: But here's the thing I wanted to ask. Did the E I T group actually get different PEEP?
+Kate: That's the key line in the abstract. Group-level PEEP was broadly similar from day nought to day seven. And at one hour, the E I T group had higher plateau and driving pressures and lower compliance.
+Tom: So if you take the average across the group, the clever device and the table ended up in the same place.
+Kate: More or less. And the authors are careful. They say the result applies to their specific E I T strategy, and shouldn't be generalised to every use of E I T.
+Tom: Fair enough. It's an imaging tool, not a treatment. The question is always what you do with the picture.
+Kate: And there's a companion paper. Individual patient data from six higher versus lower PEEP trials, three thousand six hundred and twenty-two patients. Smit, Jonkman and colleagues.
+Tom: The heterogeneity hunt.
+Kate: Exactly. They looked for anyone who benefits from high PEEP, by titration method, recruitment manoeuvres, baseline characteristics, inflammatory subphenotypes, oxygenation response.
+Tom: And found?
+Kate: No consistent heterogeneity by titration technique or recruitment manoeuvre. Their pre-registered prediction models didn't replicate in external validation. The previously proposed benefit in patients whose oxygenation improves with PEEP, or in the hyperinflammatory phenotype, wasn't confirmed.
+Tom: What about the old finding that people with a P F ratio under two hundred do better with high PEEP?
+Kate: That's the interesting bit. They only confirmed it when the P F ratio was measured at a PEEP of eight or less. So the subgroup might partly reflect the PEEP the baseline P F was measured at.
+Tom: That's a nice point. It means half the oxygenation subgroup analyses in the literature are comparing patients measured at five with patients measured at fifteen.
+Kate: That's how I read it. It's hypothesis-generating, and they say so.
+Tom: And this sits on top of our deep dive on lung-protective ventilation, PEEP and proning from last week.
+Kate: It does, and it doesn't change that message. Protect the lung with tidal volume and driving pressure, prone the severe patients, and don't expect any particular PEEP titration method to save lives.
+Tom: So, Monday: use the table, or your own method if you're happy with it, but don't buy an E I T machine expecting it to cut mortality.
+Kate: Mm. Right. Stroke. Two trials of the same idea in JAMA, both published on the eleventh, with opposite results.
+Tom: Intra-arterial cooling during thrombectomy.
+Kate: Yes. The idea is selective brain cooling. Run cold saline up the catheter into the ischaemic territory around reperfusion, to protect the brain without the problems of systemic hypothermia.
+Tom: First one?
+Kate: Chill Art. Huang and colleagues. Twenty-six Chinese stroke centres, two hundred and sixty-two adults with internal carotid or M one occlusion, within twenty-four hours, N I H S S six or more. Open-label, with blinded outcome assessment.
+Tom: And the comparison?
+Kate: That's the clever and slightly awkward bit. Three hundred and fifty mils of intra-arterial saline at four degrees, fifty before and three hundred after thrombectomy, against the same volume at room temperature, given the same way.
+Tom: So the control arm also got intra-arterial saline.
+Kate: Yes. Primary outcome was functional independence at ninety days, modified Rankin nought to two. Fifty-four point seven percent with cooled saline against thirty-nine point eight percent. An absolute difference of almost fifteen percentage points, adjusted risk ratio one point three six, with a confidence interval of one point nought five to one point seven six.
+Tom: That's a big effect for a neuroprotectant.
+Kate: Huge. Neuroprotection has a long history of failing. Mortality was thirteen percent against eighteen, and symptomatic haemorrhage seven against nine. Pneumonia was slightly higher with cooling, about forty-three percent against thirty-eight.
+Tom: And the second one?
+Kate: FOCUS. Che and colleagues. Twelve Chinese comprehensive stroke centres, two hundred and fifty-eight patients, a similar population.
+Tom: Same intervention?
+Kate: Not quite. Four hundred and ninety mils of four degree saline in three phases, against thrombectomy alone, no saline. Primary outcome was the shift across the whole modified Rankin scale at ninety days.
+Tom: And?
+Kate: Neutral. Median Rankin two against three, adjusted common odds ratio one point one six, confidence interval nought point seven five to one point seven nine. P of nought point five one.
+Tom: So one shows a fifteen-point benefit and one shows nothing.
+Kate: Well, careful. C C R's critique gives FOCUS's functional independence as fifty point eight against forty-six point nine percent. So the direction is the same, the effect is just much smaller and not significant.
+Tom: And harms?
+Kate: Any intracranial haemorrhage was less common with cooling in FOCUS, twenty-seven against forty-five percent. Symptomatic bleeding three against six percent. But procedural complications were a bit higher, eight and a half against nearly five percent. And C C R's critique notes successful reperfusion was ninety-two percent with cooling against ninety-eight in the control arm.
+Tom: That's worth a pause. If you're putting more catheter time and more fluid into the procedure, and reperfusion falls, that could cancel out the benefit.
+Kate: It could. C C R's bottom line was that the two trials shouldn't be treated as interchangeable tests of one intervention. Different volumes, different timing, different comparators, different primary outcomes.
+Tom: And there was a pilot before both.
+Kate: ISOLATION, in PLOS Medicine last year. A hundred patients. Favourable outcome fifty-eight against forty percent, which just missed significance. And, again, more chest infections in the cooled arm.
+Tom: So three small Chinese trials, a consistent numerical lean in favour, one positive, and a pneumonia signal that keeps turning up.
+Kate: That's a fair summary. Chill Art's own authors say independent confirmation is needed before adoption, and they want a multinational trial.
+Tom: For the I C U consultant, this is the post-thrombectomy patient we look after. Nothing to change on Monday.
+Kate: No. But if it does come in, we'll be the ones managing the pneumonia, so it's worth watching.
+Tom: Anaesthesia. Three papers, and I'll start with sugammadex, because this one's quite provocative.
+Kate: Snap.
+Tom: Snap. The main trial was in the Lancet Respiratory Medicine in September. Forty-four hospitals in Australia, New Zealand and Hong Kong, three and a half thousand adults aged forty or over having major abdominal or thoracic surgery, sugammadex versus neostigmine.
+Kate: And that was positive.
+Tom: Just. Postoperative pulmonary complications or death, nineteen percent against twenty-one and a half. Risk ratio nought point eight eight, upper confidence limit one point nought nought, P of nought point nought four nine. Mostly driven by atelectasis.
+Kate: And the new paper is about sick bags.
+Tom: It's a pre-planned secondary analysis in the B J A, published on the tenth, on nausea and vomiting. And it matters because the consensus P O N V guidelines recommend sugammadex over neostigmine partly to reduce P O N V.
+Kate: Result?
+Tom: Thirty-nine and a half percent with sugammadex against thirty-nine point one with neostigmine. Risk ratio one point nought one, confidence interval nought point nine three to one point one. No dose effect for either drug, and no subgroup where sugammadex helped or harmed.
+Kate: Three and a half thousand patients is a lot of P O N V data.
+Tom: It is, and that's its strength. It's the largest randomised comparison we've got. The authors' conclusion is blunt. Quote: "Recommendations to use sugammadex to prevent PONV should be reconsidered."
+Kate: Limitations?
+Tom: It's a secondary outcome. It's major surgery in people over forty, so not your day-case laparoscopic cholecystectomy in a young woman with motion sickness, the classic high-risk P O N V patient. And neostigmine was given with whatever anticholinergic the anaesthetist chose.
+Kate: So, Monday?
+Tom: Use sugammadex if you want, for depth of block or the small pulmonary signal. But don't count it as one of your P O N V prophylaxis measures.
+Kate: Mm. That's useful for anyone writing a local P O N V guideline. Next.
+Tom: Children's recovery position. JAMA Pediatrics, published on the seventh. Feng and colleagues, fourteen Chinese hospitals, twelve hundred and sixty-four children aged one to twelve, A S A one or two, elective day surgery.
+Kate: Intubated in recovery?
+Tom: Yes, that's the model. They arrive in recovery still intubated and are extubated awake there. Randomised on arrival to a supported lateral position or flat supine, until discharge.
+Kate: And the outcome?
+Tom: Hypoxaemia, a saturation of ninety or less for at least five seconds. Four point one percent lateral against thirteen point two percent supine. Adjusted risk ratio nought point three one. Number needed to treat eleven.
+Kate: That's a big effect for repositioning a child.
+Tom: Severe desaturation, eighty-five or less, about two percent against nine. Airway rescue manoeuvres three against twelve percent. No difference in time to extubation, and a couple of minutes less in recovery.
+Kate: Any catches?
+Tom: C C R's critique flags several. Unblinded, obviously, so the people deciding on jaw thrust knew the position. Follow-up stopped at recovery discharge. And C C R says the published allocation totals by centre warrant clarification.
+Kate: And the comparator was flat supine. C C R's point is that it doesn't show lateral beats a head-up supine position.
+Tom: Right. And these were A S A one and two day cases, not sick children.
+Kate: So, Monday?
+Tom: If your recovery unit lies small children flat, there's now quite a good case for turning them on their side. It costs nothing. It's the old "tonsillar position" teaching with some numbers behind it.
+Kate: And the third one is about us.
+Tom: It is. Driving home after nights. Anaesthesia, published on the tenth, and the Association put out a press release about it on the eleventh.
+Kate: Australian trainees.
+Tom: Twenty-four anaesthesia trainees on a three-month night rotation, wearing wrist actigraphy. Molloy and Doane. Their alertness at the end of the shift was estimated with a fatigue model, with thresholds taken as equivalent to blood alcohol levels.
+Kate: So modelled, not measured on the road.
+Tom: Important caveat, yes. Nobody was put in a driving simulator. But at eight in the morning, alertness was below the threshold equivalent to a blood alcohol of nought point nought five percent on about thirty-one percent of shifts, and below the nought point nought eight equivalent on about eight percent.
+Kate: And for listeners, nought point nought eight is the drink-drive limit in England, and nought point nought five is Scotland's.
+Tom: Right. Sleep on shift mattered. Average sleep was about four hours, and each extra hour of sleep raised the alertness score by about three units. Shifts with an hour's sleep or less scored about fifteen units lower.
+Kate: So the obvious practical point is rest facilities and protected naps.
+Tom: And taxis, or a bed, after a bad night. I think every department knows this and still watches people drive home. It's small and modelled, but it gives the people arguing for rest rooms something to put in front of management.
+Kate: Mm. Quick one before the legal half. Thiamine in D K A. A single-centre, double-blind trial in Critical Care, a hundred patients. Two hundred milligrams I V twice a day for two days.
+Tom: And?
+Kate: The primary outcome, the rise in bicarbonate over twenty-four hours, was negative. I C U stay was a few hours shorter, but that's a secondary outcome in a negative trial. Nothing to change.
+Tom: Noted. Right, the legal half.
+Kate: The big one is Nottingham University Hospitals versus E R, twenty twenty-six E W C O P seventy-two. Mr Justice Ewins, handed down on the seventh of December.
+Tom: Not an I C U case, strictly.
+Kate: No, but it's the clearest worked example I've seen of how a judge wants a ceiling-of-care plan written. So it matters for anyone who writes treatment escalation plans.
+Tom: Facts, in outline?
+Kate: A woman in her nineties with vascular dementia, chronic kidney disease, aortic stenosis and chronic lung disease, with late acute ischaemia of a leg that the vascular team said was unsalvageable. She was in a palliative care unit on a syringe driver. Her sons hold a health and welfare lasting power of attorney, and they disagreed with the plan not to operate.
+Tom: What did they want?
+Kate: Imaging, because she'd never had an angiogram. An independent expert. Or a time-limited trial of treatment. They pointed out that an early "hours to live" prognosis had turned out to be wrong, and that she'd seemed to improve.
+Tom: That's a very familiar argument. You told us she'd die, and she didn't.
+Kate: Exactly, and the judge deals with it head on. Quote: "Diagnosis is different from prognosis." The wrong prognosis, he says, "justifies caution about precise estimates and requires prognosis to be expressed as uncertain." It doesn't undermine the diagnosis.
+Tom: That's worth writing on the wall in the relatives' room.
+Kate: Ha. And he refused further imaging and an independent expert. Revascularisation was "not an available beneficial treatment", and amputation wasn't in her best interests.
+Tom: And the time-limited trial?
+Kate: He said it wasn't clinically coherent here, because, quote, "reperfusion is not readily reversible once toxins enter the circulation". So a time-limited trial isn't automatically the compromise. It has to make clinical sense.
+Tom: What about the power of attorney? I'd have thought that made the sons decision-makers.
+Kate: That's one of the useful bits. The copy of the L P A didn't contain the express wording that section eleven, subsection eight requires for life-sustaining treatment. So the attorneys couldn't consent to or refuse it on her behalf. But their views still carried weight as people consulted under section four.
+Tom: So check the wording on the L P A, don't just accept "they've got power of attorney".
+Kate: Yes. Now, the bit for intensivists. He approved the care plan item by item, not as a blanket. Analgesia, yes. Antibiotics, fluids and transfusion left as individual clinical decisions with no absolute ceiling. Ceilings on artificial nutrition, N I V, dialysis and C P R, each justified on its own.
+Tom: And he says something about D N A C P R?
+Kate: He does. Quote: "Approval of ceilings of treatment is not a general authorisation to withhold care. Each ceiling must be justified by the likely benefits and burdens of the intervention for ER, and the plan must remain responsive to a new reversible condition. DNACPR concerns CPR only."
+Tom: That last sentence is the one coroners keep writing about.
+Kate: And near the end: "Approval of the plan is not a licence for therapeutic inattention."
+Tom: I like that.
+Kate: And the framing of the question. Quote: "The question is not whether ER's life is worth living. It plainly is. Nor is it whether dependence or disability makes survival futile. It is whether a specific intervention offers ER a realistic benefit which justifies its burdens."
+Tom: How does it handle Townsend? Because that's been the live issue all year.
+Kate: It reads Townsend alongside the Supreme Court's decision in N v A C C G. The court can decide whether not providing a treatment is in P's best interests, while recognising that it can't make a clinician do an operation they think is clinically inappropriate. And it notes that the appeal in Townsend is still pending.
+Tom: And it ties to our ceilings of care deep dive.
+Kate: It does, and it backs it up rather than changing it. Individual ceilings, each with its reason, reviewable, and D N A C P R isn't a ceiling for everything else.
+Tom: There was also a communication point, wasn't there?
+Kate: Yes. The family said they'd been promised a scan. The judge said that if that assurance was given, it "understandably raised an expectation and its non-fulfilment contributed to mistrust." Which is the lesson about what we say at the bedside on a busy shift.
+Tom: Mm. And the brain-stem death case from the last two weeks?
+Kate: U C L H versus K D. The Court of Appeal gave permission on one ground, about whether the Court of Protection had jurisdiction if the patient had in fact already died. The appeal was due to be heard on the eighth of December. No judgment yet, so we'll come back to it.
+Tom: Coroners. And here's the phone.
 Kate: Go on.
-Tom: The M H R A put out a device safety alert on the third of December about Steriflush prefilled syringes. Saline flushes and sterile water syringes, made by Sterisets in Portugal, and recalled at the direction of the Portuguese regulator after concerns at an inspection.
-Kate: And the catch is they're not sitting on a shelf labelled Steriflush.
-Tom: Exactly. They come inside procedure packs. Unisurge packs and N H S Supply Chain packs, so cannulation packs, catheter packs. The alert lists the affected pack codes in an appendix.
-Kate: So what does it actually ask us to do?
-Tom: Identify whether your organisation uses any of the listed packs, and, quote, "immediately stop using and supplying any identified product(s) and quarantine all remaining stock." Return them as the field safety notices describe, and report any suspected adverse incidents through Yellow Card.
-Kate: Has anyone been harmed?
-Tom: The alert says the manufacturer has had no complaints reported to date. So this is a quality and sterility assurance problem, not a cluster of infections. But it's a stop-and-quarantine alert, so ask your materials management team whether your packs are on the list.
-Kate: And the weekly field safety notice list?
-Tom: The roundup for the twenty-third to the twenty-seventh of November went up on the second. A few in our world. Intersurgical, sterile and non-sterile breathing systems. Baxter's PrisMax, the C R R T machine. A B D Connecta stopcock with extension tube. And the Datascope Cardiosave balloon pump.
-Kate: The breathing systems one is the one I'd chase.
-Tom: Agreed. Breathing circuits are on every anaesthetic machine and every ventilator. Get your E B M E or procurement lead to check your stock against the manufacturer's notice this week.
-Kate: Right. Ketamine.
-Tom: ROCKet. Published online in the Lancet on the third of December. Peyton and colleagues, run through the A N Z C A Clinical Trials Network. Thirty-six hospitals across Australia, New Zealand and Hong Kong.
-Kate: And it's been going a long time.
-Tom: Recruitment started in December twenty seventeen and finished in March twenty twenty-five. Which tells you something about how hard it is to recruit nearly five thousand surgical patients to a seventy-two-hour infusion.
-Kate: Who went in?
-Tom: Adults eighteen to eighty-five having major surgery under general anaesthesia. Specifically the operations most likely to leave people in chronic pain. Abdominal surgery with an incision of at least eight centimetres, thoracic surgery, hip, knee or shoulder replacement, and spinal surgery.
-Kate: And the dose?
-Tom: Nought point five milligrams per kilo of ketamine before incision, then nought point one two five milligrams per kilo per hour during surgery and for seventy-two hours afterwards, or until discharge if that came first. Against an identical saline infusion. Double blind.
-Kate: So a properly committed low-dose regimen. Not a single bolus at induction.
-Tom: No, which is what makes it interesting. Four thousand eight hundred and eighty-four randomised, and four thousand six hundred and ninety-two with complete primary outcome data.
-Kate: Primary outcome?
-Tom: Chronic post-surgical pain or death at three months. Twenty-two point six percent with ketamine against twenty-four point six percent with placebo. Risk ratio nought point nine one, ninety-five point one percent confidence interval nought point eight three to one point nought one. P of nought point nought seven four.
-Kate: Ninety-five point one, because they spent a little alpha on an interim analysis.
-Tom: Exactly that.
-Kate: So, a two-point absolute difference with an interval that just crosses one. That's the kind of result that will get described as "trend towards benefit" by people who wanted it to work.
-Tom: And as a clean negative by people who didn't. I think the honest reading is somewhere in between, and the design history matters here.
-Kate: Go on, because I gather the primary outcome moved.
-Tom: It did, and it's all in the published protocol paper in Trials, which is open access. The trial was originally sized for chronic pain at twelve months. They expected twelve percent in the control arm, falling to nine with ketamine. That's a relative risk of nought point seven five, at ninety percent power, which is where the four thousand eight hundred and eighty-four comes from.
-Kate: And then?
-Tom: In twenty twenty-two the blinded steering committee moved the primary endpoint to three months, to match the I C D eleven definition of chronic post-surgical pain. The sample size didn't change. Blinded pooled data showed the three-month incidence was much higher, about twenty-four percent, so the protocol then stated at least eighty percent power to detect a relative risk of nought point eight five.
-Kate: And they got nought point nine one.
-Tom: Right. So the trial was powered for something bigger than what it found. And the abstract itself says a twenty-five percent relative reduction would be clinically significant. Nought point nine one is nowhere near that, even at the bottom of the confidence interval.
-Kate: That's the bit I'd want people to take away. Even if you believe the point estimate, the plausible benefit is small.
-Tom: Mm. And the endpoint change was done blind, and properly documented, so I don't think it's a scandal. It's just that they changed the question to one with more events and still didn't clear the bar.
-Kate: What about moderate to severe chronic pain, which is arguably the bit patients care about?
-Tom: Fourteen point nine percent against sixteen point four. Risk ratio nought point nine one again, interval nought point eight to one point nought three. Same story.
-Kate: And then the harms.
-Tom: That's where it gets clinically real. Psychomimetic effects, so hallucinations, disturbing dreams, in twenty-eight percent with ketamine against thirteen percent with placebo. Risk ratio two point one five. And clinicians stopped the infusion early in seventeen percent of the ketamine group against about seven and a half percent of the placebo group.
-Kate: So more than one in six had it stopped.
-Tom: Yes. No clinically significant differences in major complications, readmission, reoperation or wound problems, so it's not dangerous in that sense. But it's unpleasant for a lot of patients and a nuisance for the wards.
-Kate: Let me push on that, though. If one in six stopped early, doesn't that dilute the effect? The people who got the full seventy-two hours might have benefited.
-Tom: It might. But that's a per-protocol argument, and the patients who tolerate the drug aren't a random subset. And in the real world you'd get the same stopping rate. So for the decision "should I start this infusion?", the result as analysed is the relevant one.
-Kate: Fair. And the primary outcome includes death, which is a bit unusual.
-Tom: It's there so that dying doesn't count as "free of chronic pain", which is sensible. But deaths at three months after elective major surgery are few, so it's essentially a pain outcome.
-Kate: Any other caveats?
-Tom: Unblinding. If more than a quarter of the ketamine group are having vivid dreams, some patients and staff will have guessed. That would, if anything, favour ketamine on a subjective outcome. And the twelve-month results aren't in this paper.
-Kate: One disclosure worth a mention as well. One of the authors declares consultancy fees, until August twenty twenty-five, from a company making a sublingual ketamine wafer.
-Tom: Which, to be fair, would make you want a positive result, and they've reported a negative one straight.
-Kate: And what did Critical Care Reviews make of it?
-Tom: CCR's critique bottom line is that the results, quote, "do not support routine ketamine solely to prevent chronic pain after surgery. A modest benefit remains possible, but adverse effects were common."
-Kate: Which is about where I land. So, Monday?
-Tom: If your enhanced recovery pathway has a routine seventy-two-hour ketamine infusion purely to prevent chronic pain, this is a good reason to take it out.
-Kate: But not a reason to stop ketamine for acute pain.
-Tom: No. That's a different question. The opioid-tolerant patient, the patient whose pain is out of control in recovery: this trial didn't test that, and I'd still use it. My own view, not the trial's.
-Kate: And it's a nice reminder of something we see a lot. A pile of small positive trials, then the big one comes in at a fraction of the effect.
-Tom: That's the pattern, isn't it. Right, back to the unit.
-Kate: So. Post-extubation support in trauma patients. In Chest, online on the fourth of December. Strandvik and colleagues. A single-centre, pragmatic, three-arm randomised trial.
-Tom: Three arms being?
-Kate: Conventional facemask oxygen, C P A P, or high-flow nasal oxygen, started immediately after extubation. Adults in a trauma I C U who'd passed a spontaneous breathing trial. Four hundred and fifty-three patients, about a hundred and fifty in each arm.
-Tom: And a fair chunk of them head-injured, I'd guess.
-Kate: Two hundred and fifty-five with traumatic brain injury, so more than half.
-Tom: Primary outcome reintubation?
-Kate: Within seventy-two hours. Six point seven percent with facemask oxygen, six point five with C P A P, and nine point nine with high-flow. P of nought point four six.
-Tom: So high-flow came out numerically worst.
-Kate: Numerically. Against facemask, C P A P was minus nought point two percentage points, with an interval from minus five point eight to plus five point four. High-flow was plus three point two, interval minus three to plus nine and a half.
-Tom: Which is an interval you could drive a bus through.
-Kate: Thirty-five reintubations in the whole trial. The authors say themselves they can't exclude clinically important benefit or harm with either strategy.
-Tom: And the head-injury subgroup?
-Kate: Reintubation around ten percent in all three arms, and no convincing interaction. So nothing there either.
-Tom: Where does this sit? Because we did a deep dive on weaning and extubation, and another on non-invasive support.
-Kate: It sits underneath both and doesn't move them. The trials that drive practice are the larger multicentre ones in medical and mixed I C U populations. High-flow for lower-risk patients, and non-invasive ventilation alternating with high-flow for higher-risk patients. Those are mostly not trauma patients, and this trial is the trauma question.
-Tom: But it's too small to answer it.
-Kate: Too small and single centre. The baseline reintubation rate was low, around seven percent, so you'd need thousands of patients to show a difference.
-Tom: So the message from those deep dives stands. Risk-stratify your extubations, and use high-flow or N I V according to risk.
-Kate: Yes. And for the routine trauma patient who's sailed through a breathing trial, a facemask is probably fine. That's my reading, not a conclusion the trial can carry.
-Tom: Next, a COVID trial. Which feels a bit retro.
-Kate: CHARTER M T. Critical Care, online on the third. Nebulised unfractionated heparin in intubated COVID-nineteen patients.
-Tom: I remember the rationale. Fibrin deposition in the alveoli, so put the anticoagulant where the clot is, without systemic bleeding.
-Kate: That was the idea. It's a prospective meta-trial, so several randomised studies with a shared core protocol, set up in advance and analysed together. Ten hospitals in four countries, a hundred and three patients, recruited between twenty twenty and twenty twenty-two.
-Tom: A hundred and three, over two and a half years, in four countries.
-Kate: Which tells you how hard recruiting got after the first waves. Heparin plus standard care, against standard care alone. Primary outcome ventilator-free days to day twenty-eight. Fourteen point seven against thirteen point four, a mean difference of one point one days, with a confidence interval from minus three point one to plus five point three.
-Tom: So nothing.
-Kate: Nothing on the primary. But day twenty-eight mortality, a secondary outcome, was twenty point eight percent against thirty-four percent. Hazard ratio nought point five two.
-Tom: Ah. The secondary outcome that's better than the primary.
-Kate: And then, after a post hoc adjustment for baseline steroid and anticoagulant use, the hazard ratio became nought point seven four, with an interval crossing one.
-Tom: So the mortality difference is at least partly about who got steroids. Which, in a trial spanning the RECOVERY dexamethasone result, isn't surprising.
-Kate: Exactly. And one more thing. The trial registry entry lists a planned enrolment of fifty-seven, and its primary outcome field is worded differently from the paper, as an "alive and ventilator-free" score. The constituent trials may be registered separately, so that may have an innocent explanation, but it's worth knowing.
-Tom: CCR's line?
-Kate: That the mortality finding "warrants further study before it guides practice."
-Tom: Which is polite. Monday: no nebulised heparin outside a trial.
-Kate: Agreed. Two quick footnotes that link to earlier deep dives.
-Tom: Go on.
-Kate: First, a secondary analysis of CLOVERS, the restrictive versus liberal fluids trial in sepsis, in Critical Care on the sixth. Post hoc. Fifteen hundred and forty patients. They looked hard for heterogeneity of treatment effect and found none. A randomisation test p of nought point six four.
-Tom: So no hidden subgroup that does better with more fluid or less.
-Kate: Not one they could find. They also did a mediation analysis, which suggested a tiny indirect benefit through faster early improvement in creatinine with the liberal strategy, but the authors are clear that it's associational.
-Tom: Which fits what we said in the fluids deep dive. Within the range those trials tested, the volume strategy doesn't drive mortality, so individualise it.
-Kate: It doesn't change that message. The second is a systematic review in the Journal of Clinical Anesthesia on stopping steroids in septic shock, abrupt versus gradual.
-Tom: That one comes up on every ward round.
-Kate: It does. But it's four retrospective cohorts, nine hundred and twenty-five patients, no randomised trials, and all at serious risk of bias. Abrupt withdrawal was associated with less vasopressor restarting and shorter stays. Mortality not different.
-Tom: Which is the opposite of what I'd have guessed.
-Kate: Me too, but with that evidence base it's hypothesis-generating at best. It doesn't change the steroids deep dive either. Taper or stop as your unit protocol says.
-Tom: And one cardiac arrest paper.
-Kate: Holmberg, Granfeldt and Andersen in Resuscitation, on the fourth. The American Get With The Guidelines registry, over three hundred thousand in-hospital arrests from twenty oh nine to twenty twenty-four.
-Tom: The question being whether hospitals that resuscitate for longer get better survival.
-Kate: Right. The exposure is the hospital's typical resuscitation duration, not the individual patient's. Overall, each extra five minutes of hospital-level duration was associated with a risk ratio for survival of one point nought two, with an interval from nought point nine nine to one point nought five. So no clear association.
-Tom: But?
-Kate: But there was effect modification by rhythm. For non-shockable rhythms, which were eighty-four percent of arrests, hospitals that went on longer had higher survival.
-Tom: Observational, American, and hospital-level, so you can't turn that into "go on for ten more minutes" for the patient in front of you.
-Kate: No. It's a reminder that a reflexive stop at twenty minutes in a P E A arrest isn't evidence-based either. And in the queue for the new year, CCR flags that the DANOHCA trials report in February. Steroids, olanzapine, backrest angle and wake-up timing after out-of-hospital arrest.
-Tom: Right. Anaesthesia.
-Kate: Your turn.
-Tom: Three papers in Anaesthesia and the B J A. First, induction in the very old. Jin and colleagues, Anaesthesia, on the sixth. Single centre in China, patients and assessors blinded. Adults aged eighty and over having non-cardiac surgery, randomised to propofol, remimazolam or etomidate. Two hundred and nine analysed.
-Kate: Primary outcome?
-Tom: Post-induction hypotension, defined as a mean arterial pressure under sixty-five for at least a minute between induction and incision. Thirty-nine percent with propofol, thirteen percent with remimazolam and nineteen percent with etomidate.
-Kate: That's a big difference.
-Tom: Remimazolam against propofol, a risk ratio of nought point three three. Etomidate against propofol, nought point four nine. No significant difference between remimazolam and etomidate. Vasopressor use was sixty-one percent with propofol, against thirty-four with remimazolam and forty-two with etomidate.
-Kate: But no difference in complications.
-Tom: None, and it wasn't powered for them. It's a surrogate outcome in a small single-centre trial. The abstract doesn't tell you how the doses were matched, which matters enormously when you compare induction agents. And a big propofol bolus in a ninety-year-old is a straw man for many of us anyway.
-Kate: True. Most of us would give a fraction of the textbook dose and slowly.
-Tom: So, Monday: if you have remimazolam, this adds to the case for it in the frail elderly, but it's about blood pressure numbers, not outcomes. It doesn't tell you to change agent.
-Kate: Second?
-Tom: EURO-relax, Anaesthesia, on the third. Deep against standard neuromuscular block for complex laparoscopic and robotic abdominal surgery, at standard insufflation pressures. Multicentre, across four European countries, seven hundred and twenty-three patients.
-Kate: The surgeons will have opinions.
-Tom: They will. Primary outcome was significant intraoperative adverse events. Fourteen point nine percent with deep block, eighteen point three with standard. Absolute difference minus three point four percent, interval minus eight point seven to plus two point one. Not significant.
-Kate: And the secondaries?
-Tom: That's the striking bit. Suboptimal surgical conditions in six point six percent with deep block against forty-three and a half percent with standard. And surgery had to be interrupted because the patient moved in none of the deep-block patients, against four point two percent with standard. Postoperative outcomes were similar.
-Kate: So no proven safety benefit, but the surgeons get a much better field.
-Tom: Exactly. In the era of sugammadex, where reversing deep block is straightforward, that's a reasonable argument for deep block in robotic cases. Just don't claim it's been shown to make the operation safer.
-Kate: And the third one's a U K one.
-Tom: From the Perioperative Quality Improvement Programme data, in the B J A on the thirtieth. Thirty thousand six hundred patients in a hundred and fifty-one hospitals. A quarter had a complication.
-Kate: And this is failure to rescue.
-Tom: Failure to rescue, so death after a complication. The traditional measure, usually measured at thirty days, was three point one percent. They propose an extended measure with a four-month horizon. That was four point six percent, and it captured about seventy-one percent of all deaths within four months.
-Kate: So a lot of the deaths after complications happen after the usual audit window.
-Tom: That's the point. If your hospital benchmarks rescue at thirty days, you're missing a chunk. It's a secondary analysis and a methods paper, not a trial, but it's U K data, and it matters for anyone who runs the post-op care unit.
-Kate: And quickly, there's a meta-analysis in Anesthesia and Analgesia on benzodiazepine premedication.
-Tom: Forty trials. A small improvement in binary satisfaction, but huge heterogeneity, very low certainty and small-study effects. No difference in continuous satisfaction scores. More amnesia, and recovery longer by about two minutes. The authors conclude that routine use isn't supported.
-Kate: Which matches what most departments already do. Right. The courts.
-Tom: Where do you want to start?
-Kate: With the P doc case, because it's the one most relevant to anyone who sits in on best-interests meetings. N H S Kent and Medway I C B versus D E, twenty twenty-six E W C O P sixty-eight. Mrs Justice Henke, judgment given on the second of December.
-Tom: The facts, briefly.
-Kate: A man in his twenties with a severe traumatic brain injury from five years ago. In a specialist neurodisability unit since late twenty twenty-two. Fully dependent, with clinically assisted nutrition and hydration. The agreed clinical view was minimally conscious state plus. One expert, Professor Wade, said he didn't find that kind of categorisation helpful, but accepted it was roughly where he'd place him.
-Tom: And the family was split.
-Kate: His father opposed withdrawal. His mother and sister supported it. The Official Solicitor represented him.
-Tom: What was the clinical dispute?
-Kate: The father commissioned a SMART assessment, which reported more consistent command-following than the clinical team had seen. So the unit did a further personalised assessment over three weeks in September, specifically targeting the behaviours the SMART assessment had picked up.
-Tom: Which is the right thing to do.
-Kate: It is. And it didn't replicate them. The judgment records very inconsistent responses, no reliable yes or no, and no trajectory of improvement over three years. The judge accepted Professor Wade's evidence, which Dr Pinder agreed with, that he is "very far from approaching emergence".
-Tom: And the holding?
-Kate: That continuing C A N H is not in his best interests, and that withdrawal with palliative care is lawful.
-Tom: What's the reasoning you'd want to quote?
-Kate: Two passages. On the father's request for more assessment, the judge says, quote, "Further assessments would not be neutral. DE would not benefit from further active rehabilitation: it would be done to him, rather than with his participation."
-Tom: That's an important line. Because "let's just do one more assessment" is often presented as the safe, neutral option.
-Kate: And the judge comes back to it later: "A further period of assessment is not a neutral position. It comes with real burdens for DE."
-Tom: And on his wishes?
-Kate: That's the second passage. On what he would have wanted, she says, "His voice came over loud and clear in the hearing before me. He would not choose to continue in his current circumstances. On Briggs principles, that carries great weight."
-Tom: Briggs being the twenty sixteen case that puts the patient's own likely wishes at the centre.
-Kate: Right. And the father had tried to turn Briggs the other way, arguing that his son's responses showed preferences. The judge didn't accept that, and she rejected the comparison with locked-in syndrome.
-Tom: Anything else for us?
-Kate: Two things. The judge gave weight to future burdens, including likely surgery under general anaesthetic for his contractures. And she accepted Professor Wade's evidence that, in his words, pain is "evolutionarily much more important" than pleasure. So when behaviours are inconsistent, you can't assume the good moments outweigh the bad.
-Tom: And the other?
-Kate: The process. The unit's best-interests meetings in mid-twenty twenty-five had no family present, no P doc expert and no consensus. The unit asked the I C B to refer in July twenty twenty-five, and the application wasn't made until July twenty twenty-six. A year. The judgment records that without comment.
-Tom: But we can comment. A year's delay in a P doc case is a year of treatment that may not be in the person's interests.
-Kate: It is. And the I C U angle is that he'd been admitted to intensive care with respiratory failure in January twenty twenty-five, and only after that was it agreed he wouldn't be transferred to acute care or resuscitated.
-Tom: Which is often how it goes. The ceiling-of-care conversation happens after the I C U admission rather than before.
-Kate: This sits on top of what we said in the P doc deep dives, and it doesn't change their message. If anything it reinforces two points: be careful with competing assessments, and don't let process drift.
-Tom: Next, the brain-stem death case.
-Kate: Last week we covered U C L H versus K D, where Mr Justice McKendrick held that testing for death by neurological criteria needed no consent, no family agreement and no Court of Protection order, because the patient was more likely than not already dead.
-Tom: And the family appealed.
-Kate: They did. On the twenty-seventh of November, Lord Justice Baker gave permission to appeal on one ground, the Court of Protection jurisdiction point, and refused the other two. The appeal is listed for tomorrow, the eighth of December.
-Tom: But meanwhile the testing went ahead.
-Kate: It did, under the Academy of Medical Royal Colleges twenty twenty-five Code. Death was recorded at fourteen nineteen on the thirtieth of November. And on the second of December the same judge heard the trust's claim for a declaration of death. That's a new judgment in the High Court, twenty twenty-six E W H C thirty-one ninety-seven, Family Division.
-Tom: The family opposed it?
-Kate: They asked for a further expert, and for the decision to wait until the Court of Appeal hearing. The judge refused both. His reasoning was that the Court of Appeal isn't dealing with the question of whether she is dead. He said, quote, "the twenty twenty-five Code sets out a clear and rigorous test. It is aiming to achieve clinical certainty."
-Tom: And the date of death?
-Kate: That's interesting. The evidence was that she had probably died on the eighteenth of October, more than six weeks before the tests. The judge didn't resolve that. He declared that she died "no later than" fourteen nineteen on the thirtieth of November.
-Tom: Which matters for the death certificate, and it may come up on appeal.
-Kate: The bit that'll resonate with any I C U is the evidence from a neuro-intensivist who gave evidence for the trust. She described the consequences for the unit of continuing to ventilate the body as "morally and ethically huge". Nurses showed clear signs of moral distress, and some had needed time off work.
-Tom: That doesn't get said in court very often. It should.
-Kate: And she told the court that, had the family not objected, testing would have been done on the twenty-third of October. Permission to appeal the declaration was refused. During a short stay, the judge declared it lawful not to give C P R.
-Tom: So, Monday?
-Kate: The Court of Appeal may reshape the jurisdiction point this week, so watch for that. But the practical message from the brain-stem death deep dive stands. If you think someone has died by neurological criteria, test according to the twenty twenty-five Code, and if the family objects, get your trust's lawyers involved early rather than letting weeks pass.
-Tom: And the third case is for the anaesthetists.
-Kate: Newcastle hospitals and the local mental health trust versus B E, twenty twenty-six E W C O P seventy. Mrs Justice Ewins. Heard on the twenty-seventh of November, written judgment on the fourth of December.
-Tom: The facts?
-Kate: A woman with bipolar disorder, detained under section three of the Mental Health Act, more than thirty-eight weeks pregnant, who lacked capacity to decide on the mode of delivery. The court authorised a planned caesarean section.
-Tom: Under general anaesthetic.
-Kate: Under general, not spinal. That's the anaesthetic point. The judge said, quote, "General rather than spinal anaesthesia is also in BE's best interests. It accords with one of her clearest and most consistent wishes."
-Tom: That's a good example of the wishes and feelings part of section four actually changing the technique. Most of us would default to a spinal for an elective section.
-Kate: And the order is very specific about restraint. There's a hierarchy: oral promethazine, then intramuscular lorazepam, then intramuscular ketamine, then anaesthetic sedation. Prone and supine floor restraint are prohibited.
-Tom: And what's the limit?
-Kate: Two lines I'd pin up in any obstetric theatre. First, "Authority to perform the operation is not a general authority to use force." And second, restraint isn't authorised "merely to complete observations, blood tests, clothing changes, catheterisation or other preparatory tasks which can safely be omitted or deferred until BE is sedated or anaesthetised."
-Tom: So don't wrestle someone for a cannula you could put in after induction.
-Kate: Exactly. Do the minimum while she's awake and the rest once she's asleep. Restraint for thromboprophylaxis was authorised, but only for the first seven to ten days.
-Tom: And deprivation of liberty?
-Kate: Authorised to the extent it arose. Which ties in with the commentary on last week's Sheffield case. On Mental Capacity Law and Policy, Alex Ruck Keene writes that deprivation of liberty in the acute hospital is now "largely the exception rather than the rule". The exceptions he lists include patients who are subject to the Mental Health Act.
-Tom: Which is exactly this case.
-Kate: Exactly this case. And the December Mental Capacity Report from thirty-nine Essex Chambers is out, featuring that same hospital deprivation of liberty ruling.
-Tom: Right. Coroners.
-Kate: Three Prevention of Future Deaths reports. I'll keep them brief, with no names.
-Tom: Go on.
-Kate: First, Gloucestershire, published on the fourth. An older trauma patient transferred between hospitals after a recent Staph aureus bacteraemia. The handover documents didn't mention the infection or the sending team's plan to repeat blood cultures if he showed signs of infection. There was a verbal handover, but neither trust recorded it.
-Tom: And who's the report to?
-Kate: Two reports. One to N H S England, saying, quote, "There does not appear to be any national guidance to support safe transfer between hospital settings." And one to the receiving trust about its escalation audit, which only looked at NEWS scores of five or more, when this patient's scores had been one to three.
-Tom: And the coroner's line on that?
-Kate: "By the time a patient has a NEWS score of five, they are already quite obviously unwell."
-Tom: That's a good line, and it's the Martha's rule argument in a sentence. For us, the lesson is that a transfer letter should carry the active problems and the contingency plan, in writing. And document the verbal handover.
-Kate: Second, Birmingham, published today. Sepsis from Staph aureus bacteraemia after an infected peripheral cannula. The coroner notes it's the third such death at the trust. The safety actions after the first two hadn't prevented it, and the proposed new ones, in the coroner's words, "appear to follow a similar path" to the earlier ones.
-Tom: Peripheral cannulas are the forgotten line. We obsess about central line bundles, and the peripheral line sits there for days without a visual infusion phlebitis score.
-Kate: And the third, Cambridgeshire, also published today, is about shared records. A patient whose dilated ascending aorta had been seen on a scan at another hospital, and the assessing clinicians couldn't access the report. She waited in an ambulance and then a corridor, and the working diagnoses went through heart attack and pulmonary embolism before a C T showed a dissection. The coroner found that anticoagulation complicated the surgery and contributed to clotting problems, and that the intubation, which the coroner called unavoidable, caused a spike in blood pressure that likely triggered the rupture. The report goes to the Secretary of State and N H S England, about access to imaging and results across trusts.
-Tom: Grim for the anaesthetist in that room, and the coroner was clear the intubation itself was unavoidable. The fixable part is upstream: ask what imaging exists elsewhere, and chase it.
-Kate: So, wrap up. What's worth acting on?
-Tom: One. The Steriflush syringe recall. They're hidden inside procedure packs, so check the listed pack codes and quarantine. And chase the Intersurgical breathing system notice with your E B M E team.
-Kate: Two. ROCKet. A routine seventy-two-hour ketamine infusion to prevent chronic post-surgical pain has a small benefit at best and doubles psychomimetic side effects. It's reasonable to drop it from protocols, but keep ketamine for acute pain where it earns its place.
-Tom: And for the medicolegal side?
-Kate: From D E: more assessment is not a neutral option, and best-interests processes shouldn't drift for a year. And from the Gloucestershire coroner: write down the active problems and the contingency plan in every transfer handover.
-Tom: And watch for the Court of Appeal in the K D case this week.
-Kate: That's it from us. Thanks for listening.
-Tom: See you next week. Bye.
+Tom: A Northamptonshire report, reference twenty twenty-six oh four eight two, to Northampton General and Oxford University Hospitals. A man in his fifties with a saddle P E who was thrombolysed despite a recent head injury. The coroner found the circumstances of the head injury weren't fully discussed between the on-call registrar and the on-call consultant cardiologist.
+Kate: And then he bled.
+Tom: An acute subdural, a G C S of three, peri-arrest, intubated and transferred for a craniectomy. But the part I wanted to flag was before that. The team spent hours trying to reach the consultant. Quote: "Critical hours were wasted in trying to make contact seemingly without the ability to notify the consultant that his expertise was required. He explained that he would not know who had tried to call him: he would have 'unknown number' and that was it. No messages were left."
+Kate: Oh, that's painful.
+Tom: Isn't it. There was also a haematology practice of requiring consultant-to-consultant discussion, and the coroner was concerned that "steps had not been taken to make clear that such a practice was to be deprecated particularly in circumstances where a patient's condition is critical."
+Kate: So two lessons. Answer the unknown number when you're on call, or have a system that tells you who's calling. And don't make a registrar's critically ill patient wait for a consultant-to-consultant call.
+Tom: And thrombolysis after head injury needs a proper conversation about the risk. The trust's response is published. It says mobile signal boosting in critical care was finished in twenty twenty-four, and points to paging and trust devices.
+Kate: Second one?
+Tom: Cambridgeshire and Peterborough, reference oh four seven six, to the Health Secretary and N H S England. A woman with a known dilated ascending aorta on a C T done at another trust. She presented with chest pain and collapse, waited in an ambulance and then a corridor, and the outside imaging couldn't be seen. P E and M I were pursued, she was given dalteparin, and the dissection was found about twenty hours after arrival.
+Kate: And there's an anaesthetic moment in it.
+Tom: There is. After transfer to Papworth for surgery, as the laryngoscope went in, she had a sharp spike in blood pressure and then crashed, and the aorta was thought to have ruptured. The conclusion calls it an unavoidable intubation. But for anyone inducing a dissection, it's a reminder of how much the pressor response to laryngoscopy matters.
+Kate: Deep, smooth induction, short-acting opioid, arterial line in first.
+Tom: Exactly. The coroner's concern, though, was the records. Quote: "the lack of a single database for patient records, results and scans, accessible by all parts of the NHS, could give rise in future cases to more deaths where conditions are un- or mis-diagnosed". N H S England's response notes that, quote, "A complete patient record is not generally shared as a single dataset."
+Kate: Which anyone who's tried to get a scan from the next trust at three in the morning will recognise. And the third?
+Tom: Birmingham and Solihull, reference oh four eight oh, to University Hospitals Birmingham. An elderly inpatient who died of staph aureus sepsis from an infected peripheral cannula, with delays in replacing it and starting antibiotics. The coroner notes it's the third such death at the trust, and says the safety recommendations "appear to be reactive, rather than proactive in nature."
+Kate: That's the Patient Safety Incident Response Framework getting looked at by coroners. Actions without deadlines, repeated.
+Tom: And cannulas. The unglamorous source of sepsis.
+Kate: Right. Recap.
+Tom: One. Check your stock against the Portex endotracheal tube field safety notice. Small uncuffed tubes, neonates and infants. Theatres, neonatal unit, emergency department and any paediatric box.
+Kate: Two. TAP. Early, empiric P C C in massive trauma transfusion didn't help and may have harmed. Don't reach for it blind.
+Tom: Three. Whatever you induce with in the shocked patient, plan for the collapse. A lower ketamine dose didn't remove the difference in R S I.
+Kate: Four. Sugammadex doesn't prevent P O N V, so don't count it as prophylaxis. And lay small children on their side in recovery.
+Tom: Five. When you write a ceiling of care, justify each treatment separately, and remember that D N A C P R concerns C P R only.
+Kate: And answer your phone.
+Tom: Ha. And answer your phone. That's it from us. Thanks for listening.
+Kate: See you next week. Bye.
