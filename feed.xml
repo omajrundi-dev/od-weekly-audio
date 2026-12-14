@@ -10,7 +10,7 @@
     <description>A private weekly audio briefing on new intensive care medicine and anaesthesia research. Not for public listing.</description>
     <language>en-gb</language>
     <copyright>Personal use only</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 18:31:12 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 18:35:13 +0000</lastBuildDate>
     <image>
       <url>https://omajrundi-dev.github.io/od-weekly-audio/cover.png</url>
       <title>ICM &amp; Anaesthesia Digest</title>
@@ -26,6 +26,65 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <!-- EPISODES: newest first, no cap. New <item> elements are inserted directly below this line. -->
+    <item>
+      <title>14 December 2026: Portex neonatal tube recall; TAP finds early PCC in trauma harmful; ketamine vs etomidate haemodynamics; ceilings of care in NUH v ER</title>
+      <guid isPermaLink="false">od-digest-2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 18:35:13 +0000</pubDate>
+      <enclosure url="https://omajrundi-dev.github.io/od-weekly-audio/episodes/2026-12-14.mp3" length="13930352" type="audio/mpeg"/>
+      <itunes:duration>2322</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <description><![CDATA[<p><strong>Covering 7 to 14 December 2026.</strong> Kate and Tom on a neonatal tube recall, a trauma trial where PCC made things worse, induction haemodynamics, two neutral PEEP papers, two stroke cooling trials that disagree, three anaesthesia papers, a Court of Protection judgment on writing ceilings of care, and three coroners' reports.</p>
+<p><strong>Safety</strong></p>
+<ul>
+<li><a href="https://www.gov.uk/drug-device-alerts/field-safety-notices-30-november-to-4-december-2026">MHRA field safety notices, 30 Nov to 4 Dec (published 8 Dec)</a>: ICU Medical Portex endotracheal tubes (notice dated 4 Dec). The <a href="https://content.govdelivery.com/accounts/USFDA/bulletins/43402ba">FDA early alert</a> says some lots of small uncuffed tubes for neonates and infants are softer than expected (variable plasticiser), with kinking and delayed intubation; one death reported. <em>Action: check theatre, neonatal, ED and paediatric airway stock and confirm the notice has been actioned.</em> Same roundup: Sheffmed Phoniq DigiClose HME filter and the Arrow AC3 Optimus IABP.</li>
+<li><a href="https://www.gov.uk/drug-device-alerts/safe-use-of-insulin-pumps-important-steps-to-prevent-over-and-under-infusion-of-insulin-dsi-slash-2026-slash-016">MHRA insulin pump safety notice (8 Dec)</a>: alerts may not fire. Suspect under-infusion if hyperglycaemia persists or glucose doesn't respond to boluses.</li>
+<li><a href="https://www.gov.uk/drug-device-alerts/class-2-medicines-recall-ennogen-ip-ltd-dot-uniphyllin-200mg-prolonged-release-tablets-el-26-a-slash-54">Uniphyllin 200 mg recall (14 Dec)</a>: faster than expected theophylline release in two batches.</li>
+</ul>
+<p><strong>UK report</strong></p>
+<ul>
+<li><a href="https://www.ncepod.org.uk/2026stabilisation.html">NCEPOD: Stabilisation of critically ill children (10 Dec)</a>: an early warning score was documented in 57% of case notes even though 97% of hospitals said they used one; 11% of hospitals have paediatric critical care outreach. Names adult critical care and anaesthetists as responsible while the escalation plan is actioned. This reinforces last week's deep dive on stabilising the critically ill child.</li>
+</ul>
+<p><strong>Intensive care</strong></p>
+<ul>
+<li><a href="https://doi.org/10.1097/TA.0000000000005259">TAP trial, J Trauma Acute Care Surg (9 Dec)</a>: early empiric 4F-PCC in predicted massive transfusion. 6-hour mortality was 7.2% vs 4.1% with placebo, and RRT-requiring AKI was more common (RR 1.82). The trial stopped early with 868 analysed. Context: <a href="https://doi.org/10.1001/jama.2023.4080">PROCOAG (JAMA 2023)</a>. <em>Don't give empiric PCC in trauma haemorrhage.</em> This adds to the major haemorrhage deep dive.</li>
+<li><a href="https://doi.org/10.1093/ajrccm/aamag666">Zehr et al., AJRCCM (11 Dec)</a>, a secondary analysis of <a href="https://doi.org/10.1056/NEJMoa2511420">RSI</a>: ketamine caused more hypotension and more cardiovascular collapse than etomidate, the gap was largest in sicker patients, and it held across doses. It refines the airway deep dive: a lower ketamine dose doesn't protect. Also <a href="https://doi.org/10.1111/anae.70470">Jin et al., Anaesthesia (online 6 Dec)</a>: in patients aged 80+, post-induction hypotension was 39% with propofol, 13% with remimazolam and 19% with etomidate.</li>
+<li><a href="https://doi.org/10.1093/ajrccm/aamag668">PET trial, AJRCCM (11 Dec)</a>: EIT-guided PEEP vs the low PEEP/FiO2 table in 676 ARDS patients; 28-day mortality 30.4% vs 30.0%. Companion <a href="https://doi.org/10.1093/ajrccm/aamag664">IPD analysis of 6 higher-PEEP trials</a> (secondary analysis): no reproducible subgroup benefit. No change to the lung-protective ventilation deep dive.</li>
+<li><a href="https://doi.org/10.1001/jama.2026.23982">CHILL-ART, JAMA (11 Dec)</a>: intra-arterial 4 °C vs room-temperature saline during thrombectomy; functional independence 54.7% vs 39.8%. <a href="https://doi.org/10.1001/jama.2026.23967">FOCUS, JAMA (11 Dec)</a>: cooling vs thrombectomy alone, neutral (common OR 1.16, 0.75 to 1.79). Context: the <a href="https://doi.org/10.1371/journal.pmed.1004668">ISOLATION pilot</a>. Promising but unconfirmed, with a pneumonia signal.</li>
+<li><a href="https://doi.org/10.1186/s13054-026-05952-8">DKAT, Critical Care (10 Dec)</a>: IV thiamine in DKA, negative on its primary outcome.</li>
+</ul>
+<p><strong>Anaesthesia</strong></p>
+<ul>
+<li><a href="https://doi.org/10.1016/j.bja.2026.10.028">SNaPP PONV analysis, BJA (10 Dec)</a> (pre-planned secondary analysis): PONV 39.5% with sugammadex vs 39.1% with neostigmine. Don't count sugammadex as PONV prophylaxis. Main trial: <a href="https://doi.org/10.1016/S2213-2600(26)00158-X">Lancet Respir Med 2026</a>.</li>
+<li><a href="https://doi.org/10.1001/jamapediatrics.2026.5869">Feng et al., JAMA Pediatrics (7 Dec)</a>: lateral vs flat supine recovery in 1,264 children; hypoxaemia 4.1% vs 13.2%, NNT 11. Open-label.</li>
+<li><a href="https://doi.org/10.1111/anae.70472">Molloy and Doane, Anaesthesia (10 Dec)</a>: modelled (not measured) post-night-shift alertness in 24 trainees. Below the 0.05% blood-alcohol equivalent on 31% of shifts. Covered in an <a href="https://anaesthetists.org/News-and-advocacy/News/Australian-study-shows-up-to-a-third-of-overnight-trainee-doctor-shifts-results-in-impaired-awareness-for-driving-home-similar-to-that-caused-by-unsafe-blood-alcohol-levels">Association press release</a>.</li>
+</ul>
+<p><strong>Medicolegal</strong></p>
+<ul>
+<li><a href="https://caselaw.nationalarchives.gov.uk/ewcop/t3/2026/72">Nottingham University Hospitals NHS Trust v ER [2026] EWCOP 72</a> (Ewins J, 7 Dec): ceilings approved item by item, the LPA lacked the s.11(8)(a) wording, and "DNACPR concerns CPR only". It backs up the ceilings-of-care deep dive.</li>
+<li>UCLH v KD (brain-stem death): the Court of Appeal was due to hear the appeal on 8 Dec. Judgment awaited.</li>
+<li><a href="https://www.judiciary.uk/prevention-of-future-death-reports/">PFD reports</a>:
+  <ul>
+    <li>2026-0482 (Northamptonshire): thrombolysis after head injury; hours lost trying to reach an on-call consultant; consultant-to-consultant gatekeeping.</li>
+    <li>2026-0476 (Cambridgeshire and Peterborough): missed aortic dissection because outside imaging couldn't be seen; pressor spike at laryngoscopy.</li>
+    <li>2026-0480 (Birmingham and Solihull): third cannula-site sepsis death; safety actions "reactive, rather than proactive".</li>
+  </ul>
+</li>
+</ul>
+<p><em>AI-generated summary of the sources listed; check the primary sources before changing practice.</em></p>
+<p><strong>Unchecked this week:</strong> full texts of the BJA, Anaesthesia, AJRCCM and JAMA papers (abstracts only), the JAMA cooling editorial, the UK Portex/HME/IABP field safety notice documents, the 39 Essex Mental Capacity Report, RCoA and FICM sites, and the 7 to 11 Dec FSN roundup (not yet out).</p>
+<p><strong>CPD.</strong> Listening time: about 39 minutes. Learning points:</p>
+<ol>
+<li>Early empiric PCC in trauma haemorrhage didn't help and may increase early mortality and AKI (TAP, alongside PROCOAG).</li>
+<li>In the RSI trial, ketamine caused more peri-intubation hypotension than etomidate, most in the sickest patients and regardless of dose.</li>
+<li>Ceilings of care should be justified treatment by treatment; DNACPR concerns CPR only (NUH v ER [2026] EWCOP 72).</li>
+</ol>
+<p>Reflection prompts:</p>
+<ol>
+<li>How does your department find out about and action field safety notices for airway equipment stored outside theatres, such as the paediatric box in ED or ICU?</li>
+<li>Pick the last treatment escalation plan you wrote. Would each ceiling on it stand up to the item-by-item scrutiny in ER?</li>
+</ol>
+]]></description>
+    </item>
     <item>
       <title>Deep dive: Stabilising the critically ill child before PICU retrieval</title>
       <guid isPermaLink="false">od-deepdive-2026-12-07-stabilising-critically-ill-child</guid>
