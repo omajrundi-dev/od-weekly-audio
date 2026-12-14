@@ -10,7 +10,7 @@
     <description>A private weekly audio briefing on new intensive care medicine and anaesthesia research. Not for public listing.</description>
     <language>en-gb</language>
     <copyright>Personal use only</copyright>
-    <lastBuildDate>Mon, 14 Dec 2026 18:35:13 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 18:37:23 +0000</lastBuildDate>
     <image>
       <url>https://omajrundi-dev.github.io/od-weekly-audio/cover.png</url>
       <title>ICM &amp; Anaesthesia Digest</title>
@@ -26,6 +26,112 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <!-- EPISODES: newest first, no cap. New <item> elements are inserted directly below this line. -->
+    <item>
+      <title>Deep dive: Outreach, NEWS2 and Martha&#x27;s rule</title>
+      <guid isPermaLink="false">od-deepdive-2026-12-14-outreach-news2-marthas-rule</guid>
+      <pubDate>Mon, 14 Dec 2026 18:37:22 +0000</pubDate>
+      <enclosure url="https://omajrundi-dev.github.io/od-weekly-audio/episodes/deep-dive-2026-12-14-outreach-news2-marthas-rule.mp3" length="3302755" type="audio/mpeg"/>
+      <itunes:duration>550</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <description><![CDATA[<p>A consultant-level look at detecting and responding to the deteriorating ward patient. NEWS2 (RCP 2017) builds on NEWS, which discriminated death within 24 hours with an AUROC of 0.89 (Smith 2013). But SpO2 Scale 2 did not improve discrimination in type 2 respiratory failure (Pimentel 2019), occult hypoxaemia is about three times as common in Black patients (Sjoding 2020), and there has been no RCP revision since 2017. A 2026 systematic review finds only low-certainty evidence that using NEWS/NEWS2 improves outcomes. On the response arm, MERIT (2005) was negative. Priestley&#x27;s ward-randomised UK outreach study and the meta-analyses (Chan 2010, Maharaj 2015) show fewer ward arrests and an inconsistent, confounded mortality signal. Harris&#x27;s instrumental-variable analysis of the SPOTlight cohort suggests that delayed admission harms patients recommended for critical care. Martha&#x27;s rule came from Martha Mills&#x27; death (coroner&#x27;s PFD report, Feb 2022). NHS England began it in April 2024 at 143 sites and extended it to all acute hospitals by September 2025. It has three components, and the 2026/27 Standard Contract requires them by 31 March 2027. NHS England&#x27;s management data for Sept 2024 to May 2026 show 16,160 calls, of which 4,986 (31%) related to acute deterioration; about 13% of deterioration calls led to a transfer of care (April 2026 report). There is no control group, and the national summative evaluation has only just begun. TEPs and ceilings are touched on briefly.</p>
+<p><strong>Take-home points</strong></p>
+<ul>
+<li>NEWS2 predicts deterioration well, but evidence that using it improves outcomes is low certainty; clinical concern should trump the number.</li>
+<li>SpO2 Scale 2 is only for documented hypercapnic respiratory failure, and a reassuring oximeter reading in a darker-skinned patient may be falsely high: get a gas.</li>
+<li>Rapid response and outreach systems consistently reduce ward cardiac arrests; a mortality benefit is unproven, but delayed admission of patients recommended for critical care looks harmful.</li>
+<li>About three in ten Martha&#x27;s rule calls concern acute deterioration, and roughly one in eight of those has led to a transfer of care (NHS England management data); with no control group, that is activity, not proof of benefit.</li>
+<li>A Martha&#x27;s rule call on a patient with a ceiling of care is a prompt to revisit the treatment escalation plan, not to override it.</li>
+</ul>
+<p><strong>Key sources</strong></p>
+<ul>
+<li><a href="https://www.rcp.ac.uk/media/ctulqqbn/news2-executive-summary_0.pdf">RCP. National Early Warning Score (NEWS) 2, executive summary (2017)</a></li>
+<li><a href="https://doi.org/10.1016/j.resuscitation.2012.12.016">Smith GB et al. The ability of NEWS to discriminate patients at risk of early cardiac arrest, unanticipated ICU admission, and death. Resuscitation 2013</a></li>
+<li><a href="https://doi.org/10.1016/j.resuscitation.2018.09.026">Pimentel MAF et al. A comparison of NEWS and NEWS2 to identify patients at risk of in-hospital mortality. Resuscitation 2019</a></li>
+<li><a href="https://doi.org/10.1056/NEJMc2029240">Sjoding MW et al. Racial bias in pulse oximetry measurement. NEJM 2020 (letter)</a></li>
+<li><a href="https://doi.org/10.1186/s13643-026-03088-y">Scott LJ et al. Does the use of NEWS or NEWS2 improve patient outcomes: a systematic review. Syst Rev 2026</a></li>
+<li><a href="https://www.nice.org.uk/guidance/ng253">NICE NG253. Suspected sepsis in people aged 16 or over (Nov 2025)</a></li>
+<li><a href="https://doi.org/10.1016/S0140-6736(05)66733-5">Hillman K et al (MERIT). Introduction of the medical emergency team system: a cluster-randomised controlled trial. Lancet 2005</a></li>
+<li><a href="https://doi.org/10.1007/s00134-004-2268-7">Priestley G et al. Introducing Critical Care Outreach: a ward-randomised trial of phased introduction in a general hospital. Intensive Care Med 2004</a></li>
+<li><a href="https://doi.org/10.1001/archinternmed.2009.424">Chan PS et al. Rapid response teams: a systematic review and meta-analysis. Arch Intern Med 2010</a></li>
+<li><a href="https://doi.org/10.1186/s13054-015-0973-y">Maharaj R et al. Rapid response systems: a systematic review and meta-analysis. Crit Care 2015</a></li>
+<li><a href="https://ics.ac.uk/resource/guidelines-for-the-provision-of-intensive-care-services-gpics-3rd-edition-now-published.html">ICS/FICM. Guidelines for the Provision of Intensive Care Services, 3rd edition (Jan 2026)</a></li>
+<li><a href="https://doi.org/10.1007/s00134-018-5148-2">Harris S et al. Impact on mortality of prompt admission to critical care for deteriorating ward patients: an instrumental variable analysis (SPOTlight). Intensive Care Med 2018</a></li>
+<li><a href="https://www.judiciary.uk/wp-content/uploads/2022/03/Martha-Mills-Prevention-of-future-deaths-report-2022-0063_Published.pdf">Regulation 28 Prevention of Future Deaths report: Martha Mills (Senior Coroner ME Hassell, 28 Feb 2022)</a></li>
+<li><a href="https://www.england.nhs.uk/patient-safety/marthas-rule/">NHS England. Martha&#x27;s Rule</a></li>
+<li><a href="https://www.england.nhs.uk/2024/05/nhs-announces-143-hospitals-to-roll-out-marthas-rule/">NHS England. NHS announces 143 hospitals to roll out Martha&#x27;s Rule (May 2024)</a></li>
+<li><a href="https://www.england.nhs.uk/2025/09/marthas-rule-rolled-out-to-all-acute-hospitals/">NHS England. Martha&#x27;s Rule rolled out to all acute hospitals (Sept 2025)</a></li>
+<li><a href="https://www.england.nhs.uk/statistics/statistical-work-areas/marthas-rule/statistical-work-areas-marthas-rule-marthas-rule-2026-27/statistical-work-areas-marthas-rule-statistical-work-areas-marthas-rule-marthas-rule-2026-27-marthas-rule-programme-may2026/">NHS England. Martha&#x27;s Rule Programme, May 2026 (management information, Sept 2024 to May 2026)</a></li>
+<li><a href="https://www.england.nhs.uk/long-read/marthas-rule-core-standards/">NHS England. Martha&#x27;s Rule: core standards (incl. Standard Contract 2026/27 SC33 requirement)</a></li>
+<li><a href="https://www.qso.ac.uk/2026/05/01/marthas-rule-in-action-an-independent-evaluation/">NIHR Policy Research Unit in Quality, Safety and Outcomes. Martha&#x27;s Rule in action: an independent evaluation (interim, 2026)</a></li>
+<li><a href="https://psrc-network.nihr.ac.uk/?p=3155">NIHR PSRC Network. National Martha&#x27;s Rule summative evaluation</a></li>
+</ul>
+<p><em>AI-generated summary of the sources listed; check the primary sources before changing practice.</em></p>
+<p><strong>CPD.</strong> Listening time: about 9 minutes. Learning points:</p>
+<ol>
+<li>NEWS2 predicts deterioration well, but evidence that using it improves outcomes is low certainty; clinical concern should trump the number.</li>
+<li>SpO2 Scale 2 is only for documented hypercapnic respiratory failure, and a reassuring oximeter reading in a darker-skinned patient may be falsely high: get a gas.</li>
+<li>Rapid response and outreach systems consistently reduce ward cardiac arrests; a mortality benefit is unproven, but delayed admission of patients recommended for critical care looks harmful.</li>
+</ol>
+<p>Reflection prompts:</p>
+<ol>
+<li>Think of the last ward referral you declined or deferred. Was the patient recommended for critical care, how long did they wait, and what does the SPOTlight evidence on delay suggest you should change?</li>
+<li>How does your unit respond to a Martha&#x27;s rule call from a family: who attends, how is the review documented and fed back, and how do you handle a call about a patient with an agreed ceiling of care?</li>
+</ol>]]></description>
+    </item>
+    <item>
+      <title>Deep dive: Prescribing renal replacement therapy: dose, modality and anticoagulation</title>
+      <guid isPermaLink="false">od-deepdive-2026-12-14-rrt-prescribing</guid>
+      <pubDate>Mon, 14 Dec 2026 18:37:21 +0000</pubDate>
+      <enclosure url="https://omajrundi-dev.github.io/od-weekly-audio/episodes/deep-dive-2026-12-14-rrt-prescribing.mp3" length="3491347" type="audio/mpeg"/>
+      <itunes:duration>582</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <description><![CDATA[<p>A consultant-level guide to the RRT prescription once the decision to start has been made (timing has its own deep dive). Dose: ATN (NEJM 2008, 1,124 patients; 35 vs 20 mL/kg/h CVVHDF or IHD 6 vs 3 times weekly; 60-day mortality 53.6% vs 51.5%) and RENAL (NEJM 2009, 1,508 patients; 40 vs 25 mL/kg/h post-dilution CVVHDF; 90-day mortality 44.7% in both, more hypophosphataemia with the higher dose) support a delivered effluent dose of 20-25 mL/kg/h; RENAL delivered about 33 and 22 mL/kg/h, so prescriptions need headroom (the 2026 German-Austrian guideline suggests prescribing 25-30). The KDIGO 2026 AKI/AKD draft (public review closed May 2026; final not yet published) keeps 20-25 mL/kg/h (1B) and allows ideal or adjusted weight when BMI is 30 or more. LIMIT (12 vs 25 mL/kg/h, target 400 patients) has published its protocol. Modality: Hemodiafe (Lancet 2006, 360 patients) found no survival difference between IHD and CVVHDF, and a single-centre SLED vs CVVH trial (232 patients) found no mortality difference; the KDIGO draft suggests CRRT in haemodynamic instability (2C), accepts prolonged intermittent RRT, and prefers CRRT in acute brain injury or raised ICP (practice point). Anticoagulation: Gattas (CCM 2015, 212 patients) and RICH (JAMA 2020, 596 analysed, stopped early) showed longer filter life with citrate (RICH median 47 vs 26 h) and less bleeding (5.1% vs 16.9%), no significant mortality difference (51.2% vs 53.6%), and more new infections with citrate (68.0% vs 55.4%). The UK RRAM study (HTA 2022, 69,001 patients) found no mortality step change when units moved to citrate, and citrate was very unlikely to be cost-effective. KDIGO keeps citrate first line (1B); the German-Austrian guideline says citrate and heparin can be used equally; the 2020 RA/BRS/ICS guideline leaves the choice to individual risk, expertise and availability. A 2026 Critical Care paper argues the tCa/iCa ratio of 2.5 is sensitive but non-specific, and that citrate accumulation should be diagnosed from a pattern. Drugs: antibiotic exposure on CRRT is highly variable; SMARRT (ICM 2025, 300 patients) found meropenem and piperacillin-tazobactam needs depend on urine output and RRT intensity and duration, favouring extended infusions and TDM. Fluid removal: a RENAL secondary analysis linked net ultrafiltration above 1.75 mL/kg/h with lower survival, whereas a Pittsburgh cohort with fluid overload linked higher daily removal with lower mortality; the RELIEVE-AKI feasibility trial (Crit Care 2026, 97 patients) achieved little separation. Stopping: the KDIGO draft cites urine output above 450 mL/day without diuretics (or above 2,300 mL/day with them); furosemide does not speed recovery; LIBERATE-D (JAMA 2026, 221 stable IHD patients) found more recovery with a conservative dialysis strategy only in the unadjusted analysis.</p>
+<p><strong>Take-home points</strong></p>
+<ul>
+<li>Prescribe so that you deliver 20 to 25 mL/kg/h, allowing for downtime, and check the delivered dose.</li>
+<li>Use continuous therapy for haemodynamically unstable and brain-injured patients; otherwise modality matters less than doing it well.</li>
+<li>Citrate gives longer filter life and less bleeding but no proven survival benefit; read the total-to-ionised calcium ratio alongside lactate, systemic ionised calcium and trends.</li>
+<li>For antibiotics on RRT, give full loading doses, use extended infusions for beta-lactams, and use TDM where available.</li>
+<li>Set a daily net ultrafiltration target, be wary of sustained high rates, and let urine output without diuretics guide weaning.</li>
+</ul>
+<p><strong>Key sources</strong></p>
+<ul>
+<li><a href="https://doi.org/10.1056/NEJMoa0802639">ATN trial (VA/NIH Acute Renal Failure Trial Network), NEJM 2008</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa0902413">RENAL trial, NEJM 2009</a></li>
+<li><a href="https://www.thebottomline.org.uk/summaries/icm/renal-trial/">The Bottom Line summary of RENAL (delivered dose 33.4 vs 22 mL/kg/h)</a></li>
+<li><a href="https://doi.org/10.1016/j.ccrj.2026.100223">LIMIT trial protocol and statistical analysis plan, Crit Care Resusc 2026</a></li>
+<li><a href="https://doi.org/10.1016/S0140-6736(06)69111-3">Hemodiafe trial, Vinsonneau et al., Lancet 2006</a></li>
+<li><a href="https://doi.org/10.1186/cc11445">SLED vs CVVH RCT, Schwenger et al., Crit Care 2012</a></li>
+<li><a href="https://doi.org/10.1002/14651858.CD013330.pub2">Cochrane review: non-pharmacological interventions to prevent CRRT circuit clotting, 2021</a></li>
+<li><a href="https://doi.org/10.1097/CCM.0000000000001004">Regional citrate vs regional heparin RCT, Gattas et al., Crit Care Med 2015</a></li>
+<li><a href="https://doi.org/10.1001/jama.2020.18618">RICH trial, Zarbock et al., JAMA 2020</a></li>
+<li><a href="https://doi.org/10.3310/ZXHI9396">RRAM study, Gould et al., Health Technol Assess 2022</a></li>
+<li><a href="https://doi.org/10.1186/s13054-026-06347-5">Harmonizing the diagnosis of citrate accumulation, Teh et al., Crit Care 2026</a></li>
+<li><a href="https://doi.org/10.1097/CCM.0b013e318241e553">Antibiotic concentrations on CRRT (RENAL PK substudy), Roberts et al., Crit Care Med 2012</a></li>
+<li><a href="https://doi.org/10.1007/s00134-025-08067-w">SMARRT: meropenem and piperacillin-tazobactam dosing on RRT, Roberts et al., Intensive Care Med 2025</a></li>
+<li><a href="https://doi.org/10.1001/jamanetworkopen.2019.5418">Net ultrafiltration rate and mortality, RENAL secondary analysis, Murugan et al., JAMA Netw Open 2019</a></li>
+<li><a href="https://doi.org/10.1186/s13054-018-2163-1">Net ultrafiltration intensity and mortality in fluid overload, Murugan et al., Crit Care 2018</a></li>
+<li><a href="https://doi.org/10.1186/s13054-026-06040-7">RELIEVE-AKI feasibility RCT, Crit Care 2026</a></li>
+<li><a href="https://doi.org/10.1097/CCM.0b013e318195424d">Furosemide after CVVH RCT, van der Voort et al., Crit Care Med 2009</a></li>
+<li><a href="https://doi.org/10.1001/jama.2025.21530">LIBERATE-D trial, Liu et al., JAMA 2026</a></li>
+<li><a href="https://kdigo.org/wp-content/uploads/2026/03/KDIGO-2026-AKI-AKD-Guideline-Public-Review-Draft-March-2026.pdf">KDIGO 2026 AKI/AKD guideline, public review draft (March 2026)</a></li>
+<li><a href="https://kdigo.org/guidelines/acute-kidney-injury/">KDIGO 2012 AKI guideline</a></li>
+<li><a href="https://doi.org/10.1186/s13054-025-05817-6">German-Austrian multidisciplinary guidelines on RRT in intensive care, Meersch-Dini et al., Crit Care 2026</a></li>
+<li><a href="https://ics.ac.uk/resource/rrt-for-critically-unwell.html">Renal Association/BRS/ICS guideline: RRT for critically unwell adults, best practice and service resilience during COVID-19 (Oct 2020)</a></li>
+</ul>
+<p><em>AI-generated summary of the sources listed; check the primary sources before changing practice.</em></p>
+<p><strong>CPD.</strong> Listening time: about 10 minutes. Learning points:</p>
+<ol>
+<li>Prescribe so that you deliver 20 to 25 mL/kg/h, allowing for downtime, and check the delivered dose.</li>
+<li>Use continuous therapy for haemodynamically unstable and brain-injured patients; otherwise modality matters less than doing it well.</li>
+<li>Citrate gives longer filter life and less bleeding but no proven survival benefit; read the total-to-ionised calcium ratio alongside lactate, systemic ionised calcium and trends.</li>
+</ol>
+<p>Reflection prompts:</p>
+<ol>
+<li>Audit your unit&#x27;s last ten CRRT patients: how did the delivered effluent dose and filter life compare with what was prescribed, and what caused the downtime?</li>
+<li>Given that KDIGO, the German-Austrian guideline and UK guidance disagree on citrate versus heparin, what does your unit&#x27;s anticoagulation protocol assume, and how would you justify it to a trainee or a finance manager?</li>
+</ol>]]></description>
+    </item>
     <item>
       <title>14 December 2026: Portex neonatal tube recall; TAP finds early PCC in trauma harmful; ketamine vs etomidate haemodynamics; ceilings of care in NUH v ER</title>
       <guid isPermaLink="false">od-digest-2026-12-14</guid>

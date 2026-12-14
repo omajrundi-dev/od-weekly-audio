@@ -9,8 +9,8 @@
 - Gaps: ICU referral and admission decisions (triage, levels of care, time-limited trials)
 
 ## B. Performs safely and effectively the clinical invasive procedures required to maintain respiratory, cardiovascular and renal support
-- Published: Airway management in the critically ill; Weaning, extubation and tracheostomy; ECMO in adult critical care: VV and VA
-- Gaps: Prescribing renal replacement therapy (dose, modality, citrate and heparin anticoagulation); Vascular access and its complications; Chest drains and pleural procedures on ICU; Bronchoscopy on ICU
+- Published: Airway management in the critically ill; Weaning, extubation and tracheostomy; ECMO in adult critical care: VV and VA; Prescribing renal replacement therapy: dose, modality and anticoagulation (14 Dec 2026)
+- Gaps: Vascular access and its complications; Chest drains and pleural procedures on ICU; Bronchoscopy on ICU
 
 ## C. Recognises, assesses, and initiates management for acutely ill adults across the spectrum of single or multiple organ failure
 - Published: about 50 organ-system topics already, including lung-protective ventilation, PEEP and proning (7 Dec 2026), cardiogenic shock, ARDS phenotypes, AKI and RRT timing, acute liver failure, status epilepticus, TBI, SAH, GBS and myasthenia, pancreatitis and the ward-round round-ups
@@ -45,12 +45,12 @@
 - Gaps: Physiological support of the brainstem-dead donor
 
 ## K. Supports clinical staff outside the ICU to enable the early detection of the deteriorating patient
-- Published: none dedicated
-- Gaps: Outreach, NEWS2 and Martha's rule; In-hospital cardiac arrest and post-arrest care on the ward
+- Published: Outreach, NEWS2 and Martha's rule (14 Dec 2026)
+- Gaps: In-hospital cardiac arrest and post-arrest care on the ward
 
 ## Queue (top first)
-1. Prescribing renal replacement therapy: dose, modality and anticoagulation (B)
-2. Outreach, NEWS2 and Martha's rule (K)
+1. Update: Airway management in the critically ill. The RSI secondary analysis (Zehr, AJRCCM, Dec 2026) found that a lower ketamine dose did not remove the excess hypotension compared with etomidate, so revise the "choose your dose" take-home (B)
+2. Update: Major haemorrhage in trauma. Add empiric 4F-PCC: TAP (J Trauma Acute Care Surg, Dec 2026) showed higher 6-hour mortality and more AKI, and PROCOAG (JAMA 2023) showed no benefit and more thromboembolism (C/G)
 3. Point-of-care ultrasound on ICU (F)
 4. Withdrawing life-sustaining treatment in practice (I)
 5. Physiological support of the brainstem-dead donor (J)
