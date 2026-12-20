@@ -10,7 +10,7 @@
     <description>A private weekly audio digest on family therapy and systemic practice. Not for public listing.</description>
     <language>en-gb</language>
     <copyright>Personal use only</copyright>
-    <lastBuildDate>Sun, 13 Dec 2026 15:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 15:00:00 +0000</lastBuildDate>
     <image>
       <url>https://omajrundi-dev.github.io/od-weekly-audio/family-therapy/cover.png</url>
       <title>Family Therapy Digest</title>
@@ -26,6 +26,30 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <!-- EPISODES: newest first, max 12. New <item> elements are inserted directly below this line. -->
+    <item>
+      <title>20 December 2026: Jade's Law, narrative therapy with autistic young people, and safe uncertainty</title>
+      <guid isPermaLink="false">ft-digest-2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 15:00:00 +0000</pubDate>
+      <enclosure url="https://omajrundi-dev.github.io/od-weekly-audio/family-therapy/episodes/2026-12-20.mp3" length="12694487" type="audio/mpeg"/>
+      <itunes:duration>2116</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <description><![CDATA[<p>Covers 14 to 20 December 2026, with a few items from early December not covered before.</p>
+<p><strong>Items</strong></p>
+<ul>
+<li>Policy (MoJ press release, 17 Dec; in force 18 Dec): Jade's Law. A parent with parental responsibility who is convicted of murdering, or in qualifying cases killing by manslaughter, the child's other parent has that responsibility automatically restricted at sentencing, with review by a family court judge. There is an exception where a domestic abuse victim killed their abuser. It applies to offences in England and Wales from 18 December 2026. Takeaway: always be clear who holds parental responsibility and consent, especially in kinship care. <a href="https://www.gov.uk/government/news/jades-law-introduced-to-protect-children-from-killer-parents-control">gov.uk</a></li>
+<li>Policy (DfE/DWP press release, 17 Dec; plan not read in full): the 10-year Plan for Britain. A £500m down payment; Best Start centres modelled on Sure Start evidence; a consultation on guidance that children of primary school age or younger shouldn't have smartphones, citing "conflict within families"; 75,000 extra courses of talking therapy for young people not in education, employment or training. Reactions: the <a href="https://www.childrenscommissioner.gov.uk/news-and-blogs/statement-from-the-childrens-commissioner-on-the-governments-10-year-plan/">Children's Commissioner</a> supports it; <a href="https://www.annafreud.org/news/we-respond-to-the-prime-ministers-10-year-plan-for-the-country/">Anna Freud</a> calls the focus on 16+ a missed opportunity; the <a href="https://www.domesticabusecommissioner.uk/domestic-abuse-commissioner-responds-to-the-governments-ten-year-plan/">Domestic Abuse Commissioner</a> calls for long-term funding. <a href="https://www.gov.uk/government/news/reclaiming-childhood-young-people-at-heart-of-governments-plan-for-britain">gov.uk</a></li>
+<li>Policy (statutory guidance, 15 Dec): a revamped National Protocol on reducing the criminalisation of children in care and care leavers, with a planned legal duty for services to work together. <a href="https://www.gov.uk/government/news/new-measures-will-help-stop-vulnerable-children-being-drawn-into-crime">gov.uk</a></li>
+<li>Systematic review and meta-ethnography (9 qualitative and case-based studies): narrative therapy with young autistic people and their families. Four processes were found, including autism-friendly externalisation and a neuroaffirmative perspective. Change was mainly relational and identity-based; the evidence is small and descriptive. Baqai, <a href="https://doi.org/10.1111/1467-6427.70050">Journal of Family Therapy, online 18 Dec</a></li>
+<li>Secondary analysis of a cluster randomised trial (247 younger and 249 older siblings, rural Rwanda): the Sugira Muryango parenting programme. Younger siblings had better parenting and better scores on one developmental measure, but not on another; older siblings had more engagement and less harsh discipline, but no developmental difference. Jensen and colleagues, <a href="https://doi.org/10.1111/jcpp.70280">JCPP, online 14 Dec</a>. Paired with a qualitative study of four families and FASD, which found that sibling relationships are complex and unique (<a href="https://doi.org/10.1002/anzf.70107">ANZJFT, online 8 Dec</a>).</li>
+<li>Scoping review (54 papers): nutrition within family-oriented treatment for child and adolescent anorexia. Dietetic involvement is endorsed, but there is little evidence on specific nutritional interventions. O'Regan, Brennan, Baudinet and Bhakta, <a href="https://doi.org/10.1002/erv.70204">European Eating Disorders Review, online 9 Dec</a></li>
+<li>Profession news: BACP Mindometer survey (16 Dec): 43% of therapists report a rise in family issues, and 76% see more young people too complex for early help but below the CAMHS threshold (<a href="https://www.bacp.co.uk/about-us/about-bacp/bacp-mindometer/">BACP</a>). Context #209 (February 2027) is on sibling relationships and welcomes trainees (<a href="https://www.theafsp.org/publications-resources/context-magazine/contribute-to-context/">AFSP</a>). Tribute: Ivo Plaňava, Czech marital and family therapist, died 10 December aged 92 (<a href="https://www.novinky.cz/clanek/domaci-zpravy-jihomoravsky-kraj-zemrel-psycholog-ivo-planava-40613947">Novinky/ČTK</a>).</li>
+<li>Diary: 5 Feb, Four Systemic Lifetimes film premiere, Leeds (<a href="https://www.theafsp.org/events/four-systemic-lifetimes/">AFSP</a>); 9 Feb, Paolo Bertrando on the politics of friendship, online (<a href="https://www.theafsp.org/events/politics-of-friendship-working-with-non-family-intimacies/">AFSP</a>); 24-25 Feb, Sabine Vermeire training days, University of Leeds (<a href="https://medicinehealth.leeds.ac.uk/leeds-institute-health-sciences/doc/training-systemic-practice-family-therapy">Leeds</a>); 11 Mar, EFTA conversation with Reenee Singh on intercultural relationships (<a href="https://europeanfamilytherapy.eu/events/efta-conversation-intercultural-relationships-challenges-and-resiliencies/">EFTA</a>).</li>
+</ul>
+<p><strong>Concept corner:</strong> Barry Mason's safe uncertainty. Further reading: Mason (1993), Towards positions of safe uncertainty, Human Systems 4; Mason (2005), Relational risk-taking and the training of supervisors, Journal of Family Therapy 27 (check the reference).</p>
+<p><strong>From the training room:</strong> preparing families, and yourself, for the Christmas break.</p>
+<p><strong>Unchecked this week:</strong> research papers abstract-only (Wiley and Springer blocked); JMFT; Context; Community Care; Nuffield FJO; Family Action; KCC; full Plan for Britain; NICE; NHS England (nothing new).</p>
+<p>AI-generated summary; check the sources before relying on them in practice.</p>]]></description>
+    </item>
     <item>
       <title>13 December 2026: Social media at sixteen, a new duty to share information, and Milan hypothesising</title>
       <guid isPermaLink="false">ft-digest-2026-12-13</guid>
