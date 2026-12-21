@@ -10,7 +10,7 @@
     <description>A private weekly audio briefing on new intensive care medicine and anaesthesia research. Not for public listing.</description>
     <language>en-gb</language>
     <copyright>Personal use only</copyright>
-    <lastBuildDate>Mon, 14 Dec 2026 18:37:23 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 07:06:38 +0000</lastBuildDate>
     <image>
       <url>https://omajrundi-dev.github.io/od-weekly-audio/cover.png</url>
       <title>ICM &amp; Anaesthesia Digest</title>
@@ -26,6 +26,55 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <!-- EPISODES: newest first, no cap. New <item> elements are inserted directly below this line. -->
+    <item>
+      <title>Pathophysiology: Cellular respiration, the Krebs cycle and lactate in critical illness</title>
+      <guid isPermaLink="false">od-deepdive-2026-12-21-patho-cellular-respiration-lactate</guid>
+      <pubDate>Mon, 21 Dec 2026 07:06:37 +0000</pubDate>
+      <enclosure url="https://omajrundi-dev.github.io/od-weekly-audio/episodes/deep-dive-2026-12-21-patho-cellular-respiration-lactate.mp3" length="6657233" type="audio/mpeg"/>
+      <itunes:duration>1109</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <description><![CDATA[<p>A molecule-to-bedside pathophysiology episode. Kate and Tom follow glucose through glycolysis to the fork at pyruvate (PDH into the mitochondrion vs LDH to lactate), the Krebs cycle as an electron loading bay (thiamine-dependent PDH and alpha-ketoglutarate dehydrogenase, anaplerosis and cataplerosis, and why ketosis follows), and the electron transport chain with oxygen as final acceptor. They then unpick lactate: lactic acid vs lactate and where the protons really come from, the Cori cycle and what &#x27;lactate clearance&#x27; actually measures, lactate as a shuttled fuel, type A vs type B, and why lactate rises in sepsis without tissue hypoxia (adrenaline/beta-2-driven aerobic glycolysis fuelling Na/K-ATPase, reduced hepatic clearance, PDH inhibition, and mitochondrial dysfunction or cytopathic hypoxia). Bedside links cover salbutamol and adrenaline, cyanide and hydroxocobalamin, carbon monoxide, metformin, propofol infusion syndrome, beriberi, Wernicke&#x27;s and refeeding, and succinate in reperfusion injury. The evidence section covers lactate-guided resuscitation (Jansen 2010), ANDROMEDA-SHOCK (2019) and ANDROMEDA-SHOCK-2 (2025), the Surviving Sepsis 2021 and 2026 positions, and why metabolic resuscitation failed (VITAMINS, VICTAS, LOVIT; thiamine RCT).</p>
+<p><strong>Take-home points</strong></p>
+<ul>
+<li>Lactate is made in the cytoplasm when pyruvate production outruns PDH and the mitochondria; hypoxia is one cause, not the only one. Lactate is a marker of the acidosis (protons come mainly from ATP hydrolysis), not its direct source.</li>
+<li>In sepsis much of the lactate comes from adrenaline/beta-2-driven aerobic glycolysis fuelling Na/K-ATPase (James 1999; Levy 2005), plus reduced clearance and PDH inhibition; a high lactate in a well-perfused patient is not automatically oxygen debt.</li>
+<li>Think drugs and poisons: salbutamol, adrenaline, metformin, propofol, cyanide (hydroxocobalamin forms renally excreted cyanocobalamin), carbon monoxide, and thiamine deficiency.</li>
+<li>Use capillary refill time alongside lactate: ANDROMEDA-SHOCK (28-day mortality 34.9% vs 43.4%, HR 0.75, 95% CI 0.55 to 1.02) and ANDROMEDA-SHOCK-2 (win ratio 1.16, 1.02 to 1.33, driven by shorter vital support) support perfusion-guided resuscitation; SSC 2026 still suggests measuring lactate.</li>
+<li>Metabolic resuscitation failed: VITAMINS and VICTAS were neutral and LOVIT showed harm (death or persistent organ dysfunction 44.5% vs 38.5%, RR 1.21). Give thiamine for deficiency and at-risk patients, not as a sepsis drug.</li>
+</ul>
+<p><strong>Key sources</strong></p>
+<ul>
+<li><a href="https://doi.org/10.1001/jama.2019.0071">Hernández G et al. ANDROMEDA-SHOCK randomized clinical trial. JAMA 2019</a></li>
+<li><a href="https://doi.org/10.1001/jama.2025.20402">Hernandez G et al. ANDROMEDA-SHOCK-2 randomized clinical trial. JAMA 2025</a></li>
+<li><a href="https://doi.org/10.1164/rccm.200912-1918OC">Jansen TC et al. Early lactate-guided therapy in ICU patients. Am J Respir Crit Care Med 2010</a></li>
+<li><a href="https://doi.org/10.1001/jama.2019.22176">Fujii T et al. VITAMINS randomized clinical trial. JAMA 2020</a></li>
+<li><a href="https://doi.org/10.1001/jama.2020.24505">Sevransky JE et al. VICTAS randomized clinical trial. JAMA 2021</a></li>
+<li><a href="https://doi.org/10.1056/NEJMoa2200644">Lamontagne F et al. Intravenous vitamin C in adults with sepsis in the ICU (LOVIT). N Engl J Med 2022</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/27940189/">Marik PE et al. Hydrocortisone, vitamin C and thiamine for severe sepsis: retrospective before-after study. Chest 2017</a></li>
+<li><a href="https://doi.org/10.1097/CCM.0000000000001572">Donnino MW et al. Randomized, double-blind, placebo-controlled trial of thiamine in septic shock. Crit Care Med 2016</a></li>
+<li><a href="https://doi.org/10.1016/S0140-6736(98)91132-1">James JH et al. Lactate is an unreliable indicator of tissue hypoxia in injury or sepsis (hypothesis). Lancet 1999</a></li>
+<li><a href="https://doi.org/10.1016/S0140-6736(05)71045-X">Levy B et al. Muscle Na/K-ATPase activity and raised lactate in septic shock. Lancet 2005</a></li>
+<li><a href="https://doi.org/10.1016/S0140-6736(02)09459-X">Brealey D et al. Mitochondrial dysfunction and severity and outcome of septic shock. Lancet 2002</a></li>
+<li><a href="https://doi.org/10.1038/nature13909">Chouchani ET et al. Ischaemic accumulation of succinate controls reperfusion injury through mitochondrial ROS. Nature 2014</a></li>
+<li><a href="https://doi.org/10.1152/ajpregu.00114.2004">Robergs RA et al. Biochemistry of exercise-induced metabolic acidosis (review). Am J Physiol Regul Integr Comp Physiol 2004</a></li>
+<li><a href="https://doi.org/10.1056/NEJMra1309483">Kraut JA, Madias NE. Lactic acidosis (review). N Engl J Med 2014</a></li>
+<li><a href="https://doi.org/10.1097/CCM.0000000000005337">Evans L et al. Surviving Sepsis Campaign international guidelines 2021. Crit Care Med 2021</a></li>
+<li><a href="https://doi.org/10.1097/CCM.0000000000007075">Surviving Sepsis Campaign international guidelines 2026. Crit Care Med 2026</a></li>
+<li><a href="https://doi.org/10.1007/s00101-026-01753-4">Schmoch T et al. SSC 2026 and German Sepsis Society 2025 guidelines compared (review, German). Anaesthesiologie 2026</a></li>
+</ul>
+<p><em>AI-generated summary of the sources listed; check the primary sources before changing practice.</em></p>
+<p><strong>CPD.</strong> Listening time: about 18 minutes. Learning points:</p>
+<ol>
+<li>Lactate is made in the cytoplasm when pyruvate production outruns PDH and the mitochondria; hypoxia is one cause, not the only one. Lactate is a marker of the acidosis (protons come mainly from ATP hydrolysis), not its direct source.</li>
+<li>In sepsis much of the lactate comes from adrenaline/beta-2-driven aerobic glycolysis fuelling Na/K-ATPase (James 1999; Levy 2005), plus reduced clearance and PDH inhibition; a high lactate in a well-perfused patient is not automatically oxygen debt.</li>
+<li>Think drugs and poisons: salbutamol, adrenaline, metformin, propofol, cyanide (hydroxocobalamin forms renally excreted cyanocobalamin), carbon monoxide, and thiamine deficiency.</li>
+</ol>
+<p>Reflection prompts:</p>
+<ol>
+<li>Think of a recent patient with a persistently raised lactate despite normal perfusion markers: which of the type B mechanisms discussed might have contributed, and did it change what you did?</li>
+<li>How does your unit currently use lactate versus capillary refill time as a resuscitation target, and does it fit the ANDROMEDA-SHOCK evidence and SSC 2026?</li>
+</ol>]]></description>
+    </item>
     <item>
       <title>Deep dive: Outreach, NEWS2 and Martha&#x27;s rule</title>
       <guid isPermaLink="false">od-deepdive-2026-12-14-outreach-news2-marthas-rule</guid>
