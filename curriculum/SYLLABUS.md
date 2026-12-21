@@ -9,7 +9,7 @@
 - Gaps: ICU referral and admission decisions (triage, levels of care, time-limited trials)
 
 ## B. Performs safely and effectively the clinical invasive procedures required to maintain respiratory, cardiovascular and renal support
-- Published: Airway management in the critically ill; Weaning, extubation and tracheostomy; ECMO in adult critical care: VV and VA; Prescribing renal replacement therapy: dose, modality and anticoagulation (14 Dec 2026)
+- Published: Airway management in the critically ill (updated 21 Dec 2026: ketamine vs etomidate, RSI and Zehr); Weaning, extubation and tracheostomy; ECMO in adult critical care: VV and VA; Prescribing renal replacement therapy: dose, modality and anticoagulation (14 Dec 2026)
 - Gaps: Vascular access and its complications; Chest drains and pleural procedures on ICU; Bronchoscopy on ICU
 
 ## C. Recognises, assesses, and initiates management for acutely ill adults across the spectrum of single or multiple organ failure
@@ -29,7 +29,7 @@
 - Gaps: Point-of-care ultrasound on ICU (heart and lung, FUSIC); CT interpretation for the intensivist
 
 ## G. Manages the medical / surgical needs and organ support of patients during their critical illness, including the holistic care of patients and relatives
-- Published: Nutrition; Delirium and sedation; ICU-acquired weakness; Emergency laparotomy; Red cell transfusion thresholds; Major haemorrhage
+- Published: Nutrition; Delirium and sedation; ICU-acquired weakness; Emergency laparotomy; Red cell transfusion thresholds; Major haemorrhage (trauma; updated 21 Dec 2026: TAP, PROCOAG and FiiRST-2, no empiric PCC)
 - Gaps: Analgesia on ICU, including regional techniques; Routine prophylaxis on ICU (VTE, stress ulcer, glycaemic control)
 
 ## H. Plans and communicates the appropriate discharge of patients from intensive care to health care professionals, patients, and relatives
@@ -49,23 +49,21 @@
 - Gaps: In-hospital cardiac arrest and post-arrest care on the ward
 
 ## Queue (top first)
-1. Update: Airway management in the critically ill. The RSI secondary analysis (Zehr, AJRCCM, Dec 2026) found that a lower ketamine dose did not remove the excess hypotension compared with etomidate, so revise the "choose your dose" take-home (B)
-2. Update: Major haemorrhage in trauma. Add empiric 4F-PCC: TAP (J Trauma Acute Care Surg, Dec 2026) showed higher 6-hour mortality and more AKI, and PROCOAG (JAMA 2023) showed no benefit and more thromboembolism (C/G)
-3. Point-of-care ultrasound on ICU (F)
-4. Withdrawing life-sustaining treatment in practice (I)
-5. Physiological support of the brainstem-dead donor (J)
-6. Haemodynamic monitoring and cardiac output (C)
-7. ICU referral and admission decisions (A)
-8. Multidrug-resistant organisms and infection control on ICU (E)
-9. New-onset atrial fibrillation in the critically ill (C)
-10. Discharge from ICU (H)
-11. Analgesia on ICU, including regional techniques (G)
-12. Communicating with families and handling disagreement (I)
-13. Acute ischaemic stroke and post-thrombectomy care (C)
-14. Vascular access and its complications (B)
-15. Routine prophylaxis on ICU: VTE, stress ulcer, glycaemic control (G)
-16. Meningitis and encephalitis on ICU (C)
-17. In-hospital cardiac arrest and post-arrest care on the ward (K)
-18. Chest drains and pleural procedures on ICU (B)
-19. CT interpretation for the intensivist (F)
-20. Bronchoscopy on ICU (B)
+1. Point-of-care ultrasound on ICU (F)
+2. Withdrawing life-sustaining treatment in practice (I)
+3. Physiological support of the brainstem-dead donor (J)
+4. Haemodynamic monitoring and cardiac output (C)
+5. ICU referral and admission decisions (A)
+6. Multidrug-resistant organisms and infection control on ICU (E)
+7. New-onset atrial fibrillation in the critically ill (C)
+8. Discharge from ICU (H)
+9. Analgesia on ICU, including regional techniques (G)
+10. Communicating with families and handling disagreement (I)
+11. Acute ischaemic stroke and post-thrombectomy care (C)
+12. Vascular access and its complications (B)
+13. Routine prophylaxis on ICU: VTE, stress ulcer, glycaemic control (G)
+14. Meningitis and encephalitis on ICU (C)
+15. In-hospital cardiac arrest and post-arrest care on the ward (K)
+16. Chest drains and pleural procedures on ICU (B)
+17. CT interpretation for the intensivist (F)
+18. Bronchoscopy on ICU (B)
