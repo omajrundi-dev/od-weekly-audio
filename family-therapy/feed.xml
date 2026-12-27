@@ -10,7 +10,7 @@
     <description>A private weekly audio digest on family therapy and systemic practice. Not for public listing.</description>
     <language>en-gb</language>
     <copyright>Personal use only</copyright>
-    <lastBuildDate>Sun, 20 Dec 2026 15:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 14:04:14 +0000</lastBuildDate>
     <image>
       <url>https://omajrundi-dev.github.io/od-weekly-audio/family-therapy/cover.png</url>
       <title>Family Therapy Digest</title>
@@ -26,6 +26,30 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <!-- EPISODES: newest first, max 12. New <item> elements are inserted directly below this line. -->
+    <item>
+      <title>27 December 2026: A mother, a daughter and faith, genograms in child protection plans, and family rituals</title>
+      <guid isPermaLink="false">ft-digest-2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 14:04:14 +0000</pubDate>
+      <enclosure url="https://omajrundi-dev.github.io/od-weekly-audio/family-therapy/episodes/2026-12-27.mp3" length="13853540" type="audio/mpeg"/>
+      <itunes:duration>2309</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <description><![CDATA[<p>Covers 21 to 27 December 2026, with pieces from the past four weeks not covered before.</p>
+<p><strong>Items</strong></p>
+<ul>
+<li>Essay (first person, The Guardian, 13 Dec): Clare Clark on her daughter becoming an evangelical Christian. Takeaway: in a symmetrical escalation, ask what each person is afraid of losing. <a href="https://www.theguardian.com/lifeandstyle/2026/dec/13/clare-clark-feminist-atheist-never-dreamed-daughter-evangelical-christian-lost-for-ever">The Guardian</a></li>
+<li>Policy (Department for Education consultation response, England, 30 Nov): the revised help and child protection framework. Family networks to be mapped and engaged from referral, with genograms named as a tool; all Family Help to come under section 17 (48% agreed, 33% disagreed); kinship care to be recognised as a distinct safeguarding context. Working Together itself is due to be updated in early 2027, so nothing has changed yet. Takeaway: map networks for both protection and risk. <a href="https://www.gov.uk/government/consultations/improving-help-and-child-protection-revised-framework">gov.uk</a></li>
+<li>News feature (The Guardian, 26 Dec): clients' accounts of being groomed by therapists. These are allegations. The article includes abuse, self-harm and a suicide attempt. Takeaway: is this person's world getting bigger or smaller? <a href="https://www.theguardian.com/society/2026/dec/26/she-said-your-eyes-just-took-my-breath-away-the-women-groomed-by-their-female-therapists">The Guardian</a>. Related: the <a href="https://petition.parliament.uk/petitions/780007">petition for protected titles</a>, 2,123 signatures on 27 Dec, closes 18 March 2027.</li>
+<li>Qualitative study (9 families, 22 interviews, Lima, 2018): ambiguous loss and community engagement in families of the disappeared in Peru. All were recruited through one victims' group. Takeaway: who is missing, and does everyone keep their place in the same way? Rivera-Holguín and colleagues, <a href="https://doi.org/10.1111/famp.70215">Family Process, online 29 Nov</a> (open access)</li>
+<li>Profession news: Dr Mary-Elaine McCavert graduates in systemic psychotherapy at Queen's University Belfast. <a href="https://armaghi.com/news/dungannon-news/inspirational-co-tyrone-graduate-hopes-to-inspire-others-to-remove-barriers-for-disabled-people/319493">Armagh i, 8 Dec</a></li>
+<li>Diary: 20 Jan and 10 Mar, 5pm, MSc Systemic Family Therapy online open events (<a href="https://medicinehealth.leeds.ac.uk/leeds-institute-health-sciences/doc/training-systemic-practice-family-therapy">Leeds</a>); 30 Jan, free open day (<a href="https://tavistockeducation.ac.uk/events/tavistock-centre-open-day-2027/">Tavistock</a>); 12-13 and 19-20 Mar, working with severe parental conflict, online (<a href="https://www.theafsp.org/events/working-with-severe-parental-conflict/">AFSP listing</a>).</li>
+<li>Correction: the EFTA Research Café on risks and negative experiences in systemic therapy is on 25 February 2027, not 24 February as we said on 13 December. <a href="https://europeanfamilytherapy.eu/events/efta-research-cafe-the-dark-side-of-the-moon-risks-side-effects-and-negative-experiences-in-systemic-therapy/">EFTA</a></li>
+<li>Not discussed, but worth a look: a single-family case study measuring physiological reactivity in family triangles (<a href="https://doi.org/10.1111/famp.70230">Family Process, online 21 Dec</a>, open access).</li>
+</ul>
+<p><strong>Concept corner: family rituals.</strong> Further reading: Imber-Black (2020), <a href="https://doi.org/10.1111/famp.12581">Rituals in the Time of COVID-19</a>, Family Process 59; Selvini Palazzoli, Boscolo, Cecchin and Prata (1978), <a href="https://doi.org/10.1111/j.1752-0606.1978.tb00520.x">A Ritualized Prescription in Family Therapy: Odd Days and Even Days</a>, Journal of Marital and Family Therapy 4; Fiese and colleagues (2002), <a href="https://pubmed.ncbi.nlm.nih.gov/12561283/">A review of 50 years of research on naturally occurring family routines and rituals</a>, Journal of Family Psychology 16. The classic papers were checked from abstracts. The Hargreaves family is invented.</p>
+<p><strong>From the training room:</strong> boundaries, noticing early drift, and taking it to supervision.</p>
+<p><strong>Unchecked this week:</strong> Community Care; Nuffield Family Justice Observatory; Institute of Family Therapy, KCC and Family Action; Taos and IFTA events; The Psychologist; Psychotherapy Networker; the latest Lancet Psychiatry letters on ODDESSI (titles only); Beat, YoungMinds, NSPCC and Cafcass news.</p>
+<p>AI-generated summary; check the sources before relying on them in practice.</p>]]></description>
+    </item>
     <item>
       <title>20 December 2026: Jade's Law, narrative therapy with autistic young people, and safe uncertainty</title>
       <guid isPermaLink="false">ft-digest-2026-12-20</guid>
