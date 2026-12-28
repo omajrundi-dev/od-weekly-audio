@@ -1,245 +1,298 @@
-Kate: Hello, and welcome to the I C M and Anaesthesia Digest for the twenty-first of December. I'm Kate.
-Tom: And I'm Tom. Last one before Christmas, and it's not a quiet one.
-Kate: No. We've got the oseltamivir trial from REMAP-CAP, finally in the Lancet, and half-dose lysis for pulmonary embolism in PEITHO three.
-Tom: A new American intracerebral haemorrhage guideline, a hyperkalaemia trial, and a big consensus statement saying spinal should be the default for hip fractures.
-Kate: And a properly heavy medicolegal week. The Court of Protection authorising brain-stem testing while the law on it is sitting in the Court of Appeal, two PDOC judgments, and some coroners' reports.
-Tom: But we start with a drug alert, because there's a deadline on it tomorrow.
-Kate: Go on.
-Tom: Last week we mentioned, in passing, a Class two recall of two batches of Uniphyllin, the two hundred milligram prolonged-release theophylline. Stability testing had found faster than expected drug release. At that point the M H R A said there'd been no reports of harm.
-Kate: And that's changed.
-Tom: It has. On the eighteenth the M H R A upgraded it to a National Patient Safety Alert, a Class one medicines recall. The alert says that on the seventeenth they received further safety reports, including two reports of deaths in patients taking theophylline.
-Kate: Caused by the tablets?
-Tom: The alert is careful. It says there's, quote, "insufficient evidence to establish a causal association between the reported fatalities and the medicine or the identified quality defect". But they've escalated anyway. About seventeen thousand packs went out to pharmacies, and the actions have to be completed by the twenty-second of December.
-Kate: Which is tomorrow.
-Tom: Which is tomorrow. Stop supply, quarantine, contact every patient who got those batches, and get them an urgent treatment review and a replacement. And the alert is explicit that patients must not stop theophylline abruptly.
-Kate: So most of that is community pharmacy. Why is it on our list?
-Tom: Because the alert itself is tagged for critical care, anaesthetics and emergency medicine. And this next bit is our inference, not the alert's. Faster release means faster absorption, so over Christmas you might see a C O P D or asthma patient on theophylline who turns up with vomiting, a tachyarrhythmia or a seizure.
-Kate: So ask which brand and which batch, and send a theophylline level.
-Tom: Exactly. Make sure your E D and outreach colleagues know about it.
-Kate: Anything else from the M H R A?
-Tom: Two quick ones. Xeal Pharma's unlicensed oral ketamine solution has a defect notice. It was made up using the stated amount of ketamine hydrochloride, so it contains less ketamine base than the label says. The fifty milligrams in five mils product actually has about forty-three.
-Kate: So when the corrected batches arrive, the same labelled dose is a bigger dose.
-Tom: Roughly fifteen percent more, by our arithmetic. The notice asks prescribers to review doses before patients switch. That matters to the pain and palliative teams more than to us, but some of our long-stay patients go out on it.
-Kate: And devices?
-Tom: The field safety notice roundup for the seventh to the eleventh of December came out on the fifteenth. Nothing on ventilators, anaesthetic machines, pumps, airway kit or feeding tubes. There are notices on some Mölnlycke procedure trays and Unisurge procedure packs, and on the Terumo Spectra Optia apheresis system, which matters if your unit runs plasma exchange. Check they've reached the right people.
-Kate: Right. REMAP-CAP.
-Tom: The big one.
-Kate: So this is the influenza antiviral domain of REMAP-CAP, published online in the Lancet on the sixteenth. Open-label, adaptive, Bayesian platform. Patients aged twelve and over with confirmed influenza who needed organ support, so respiratory or cardiovascular support on I C U. A hundred and thirty-nine sites in eighteen countries, recruiting from March twenty twenty to March this year.
-Tom: And three arms.
-Kate: Five days of oseltamivir, ten days of oseltamivir, or no antiviral at all. No placebo. Four hundred and forty-two patients: a hundred and sixty-two, a hundred and fifty-six and a hundred and twenty-four.
-Tom: And the primary outcome was mortality, not organ support-free days.
-Kate: Ninety-day all-cause mortality, yes. It was twenty percent with five days of oseltamivir, nineteen percent with ten days, and fourteen percent with no antiviral.
-Tom: So the drug arms did worse.
-Kate: They did. The adjusted odds ratio for death was two point one three for five days, with a ninety-five percent credible interval of about one to four and a half, and two point one seven for ten days, with a similar interval. The posterior probability of harm was ninety-eight percent for each.
-Tom: And it stopped because both oseltamivir arms hit the prespecified inferiority trigger.
-Kate: Right. Less than a nought point two percent chance of being the best option in the domain.
-Tom: Now, we covered this as a preprint in the severe pneumonia deep dive in October.
-Kate: We did, and the published numbers are essentially the same. So that deep dive's message, that oseltamivir is no longer automatic on I C U, stands. One nuance to correct: we said there that the investigators now advise against it. The paper itself is more cautious than that. The body advising against routine use in the U K is the Intensive Care Society.
-Tom: OK. So, do we believe it? Because my first reaction is that a cheap, well-tolerated antiviral doubling your odds of death is biologically odd.
-Kate: That's most people's first reaction. So let's go through the problems, and there are real ones.
-Tom: Go on.
-Kate: First, the control arm. About forty-four percent of patients were enrolled at hospitals that wouldn't offer the no-antiviral arm. Clinicians were reluctant to withhold oseltamivir. So a lot of the oseltamivir patients were never eligible to be randomised to no treatment.
-Tom: Which matters, because those sites might be different.
-Kate: And the arms weren't balanced. According to the Lancet's press release, invasive ventilation at baseline was forty-eight percent and fifty-three percent in the two oseltamivir arms, against thirty-nine percent with no antiviral.
-Tom: So the oseltamivir patients were sicker.
-Kate: On that measure, yes, and the model adjusts for it. Which brings us to the fairer comparison, the patients who could have been randomised to any arm. CCR's critique reports the adjusted odds ratio there as two point two one, but the credible interval runs from nought point nine one to five point six one. It crosses one.
-Tom: And how many deaths are we talking about in that comparison?
-Kate: Leon Peto, from the RECOVERY team, gave the raw numbers in his Science Media Centre comment: twenty-four out of a hundred and twenty-four with oseltamivir, against seventeen out of a hundred and twenty-four without.
-Tom: Seventeen deaths in the control group. That's a small number to hang a harm signal on.
-Kate: And that's Peto's point. He said it's too small to tell harm apart from a moderate but clinically important benefit.
-Tom: What else?
-Kate: About one in ten of the no-antiviral group got oseltamivir anyway. One prior dose was allowed before enrolment. It's open-label. And it recruited through the pandemic years, when there was very little influenza around.
-Tom: And timing. Because the whole oseltamivir story has always been about getting it in early.
-Kate: That's the crux. The protocol randomises within forty-eight hours of starting organ support. But U K H S A's guidance describes the drug as given a median of five days after symptom onset.
-Tom: So this isn't a trial of early treatment. It's a trial of starting oseltamivir in people who are already on I C U and already well into the illness.
-Kate: Exactly. The observational data that built the case for oseltamivir, the big Muthuri meta-analysis in Lancet Respiratory Medicine in twenty fourteen, showed the strongest association with early treatment, within two days, and the benefit fell away with each day's delay.
-Tom: And the randomised evidence before this?
-Kate: Thin. The network meta-analysis done for the W H O guideline, Gao and colleagues in the Lancet in twenty twenty-four, found the effect on mortality in hospitalised patients was very low certainty. Possibly a shorter hospital stay, by about a day and a half. So there was no randomised trial in critically ill patients before this one.
-Tom: So it's the only randomised evidence we have for this population, and it points the wrong way.
-Kate: Yes. What's the discourse?
-Tom: The linked Lancet comment is by Ison, Beigel and Uyeki, and its title is "a quandary, not a verdict". The press release quotes it directly. The safest conclusion, they say, is that oseltamivir "cannot be relied on to alter outcomes once critical influenza illness is established in adults", and that efforts should focus on earlier treatment.
-Kate: Which seems right to me.
-Tom: Darren Dahly, the statistician, called it "a credible finding that warrants serious consideration". He also made the point that sites refusing to randomise to control tells you about clinicians' prior beliefs, and that this result might make bigger trials feasible.
-Kate: And Kenneth Man at U C L listed ten cautions, including the early stopping, which tends to exaggerate effects, and the fact that harm wasn't the prespecified hypothesis.
-Tom: And Peter Openshaw raised a mechanism question. He pointed out that the harm trend didn't appear until after the drug had been stopped, and he suspects an artefact of the design.
-Kate: And the investigators themselves are measured. Anthony Gordon, one of the investigators, said the harm finding was unexpected and needs to be understood before anyone draws conclusions about harm.
-Tom: CCR's bottom line puts it neatly. The findings challenge routine initiation of oseltamivir at the stage of critical illness studied. They don't tell you whether earlier treatment, or carrying on a course that's already started, helps or harms.
-Kate: So what does the U K guidance say now?
-Tom: Two bodies, and they're not quite saying the same thing. U K H S A updated its antiviral guidance in October. Oseltamivir stays first line, benefit is most certain within forty-eight hours, and for critically ill adults it suggests considering baloxavir, alone or with oseltamivir, where oseltamivir can't be started promptly.
-Kate: And the Intensive Care Society?
-Tom: Its November statement recommends against routine initiation in critically ill patients with influenza, allows individual decisions, and encourages recruitment to REMAP-CAP and RECOVERY. It was written on the preprint, so expect it to be reviewed.
-Kate: And the trial goes on.
-Tom: It does, with changes. The ten-day arm has gone, every site now has to offer the no-antiviral arm, and on I C U adults are now randomised between no antiviral and baloxavir.
-Kate: So, Monday. Flu season's here.
-Tom: For a patient arriving on I C U with established influenza, a median five days in, don't start oseltamivir reflexively. Talk to microbiology, and put them into REMAP-CAP or RECOVERY if your unit can.
-Kate: And don't let this leak back to the front door. This is not evidence against early treatment in E D or on the ward.
-Tom: Agreed. That's the bit people will get wrong.
-Kate: Right. PEITHO three.
-Tom: This one fills a gap we left open in both of our P E deep dives. Lancet, online on the fourteenth. Sanchez, Meyer, Konstantinides and colleagues.
-Kate: The half-dose lysis trial.
-Tom: Yes. Double-blind, placebo-controlled, academic, at fifty-eight hospitals in ten countries. No U K sites. Seven hundred and ninety-eight patients with intermediate-risk P E: right ventricular dilatation on C T or echo, a raised troponin, and at least one marker of clinical severity, so a systolic under a hundred and ten, a high respiratory rate or hypoxaemia, or chronic heart failure.
-Kate: And the dose?
-Tom: Alteplase nought point six milligrams per kilo, maximum fifty milligrams, over fifteen minutes, against placebo. Everyone was anticoagulated, and rescue reperfusion was allowed.
+Kate: Hello, and welcome to the I C M and Anaesthesia Digest for the twenty-eighth of December. I'm Kate.
+Tom: And I'm Tom. Happy Christmas, if you got one. Commiserations if you were on.
+Kate: I was on.
+Tom: Commiserations, then.
+Kate: It's been a quieter week, as you'd expect. But not an empty one. There's a proper paediatric septic shock trial, and we've got a lot to say about how to read it.
+Tom: There's a new guideline on E C M O in trauma which is a lovely lesson in the word "strong". Some U K data on what our antifungals are doing to Candida. Blood pressure targets again, and catheter lysis for pulmonary embolism, which follows neatly from last week.
+Kate: Then stomachs, shoulders and sewage in the anaesthesia section.
+Tom: Sewage?
+Kate: You'll see. And we finish with a High Court judgment that has a lot to teach anyone who gives expert evidence, plus a coroner's report about a head injury discharge.
+Tom: Safety first, though. Devices.
+Kate: Yes. The M H R A's list of field safety notices for the fourteenth to the eighteenth of December came out on the twenty-second, and two of them are ours. The first is the Hamilton C six ventilator. The notice is dated the sixteenth.
+Tom: What's the problem with it?
+Kate: The M H R A list only names the device. The detail comes from Health Canada, which posted a recall two days before Christmas. It says Hamilton has identified, quote, "alarms/software anomalies that may occur under specific operating conditions", in ventilators running software versions two point nought point nought and two point nought point one.
+Tom: And the fix?
+Kate: Upgrade to version two point nought point two. As of the first of November, Hamilton had received no reports of related harm, serious injury or death. So it's preventive.
+Tom: So nobody needs to pull ventilators out of bed spaces.
+Kate: Nothing in that notice says so. But if you've got C sixes, somebody should be able to tell you this week which software they're running, and when they're being upgraded. Ask your clinical engineering team whether they've had the U K notice.
+Tom: And in the meantime, the old rule. Don't let the ventilator alarm be your only alarm.
+Kate: Exactly. Second one, the Automated Impella Controller, from Abiomed. The U K notice is dated the fifteenth of December.
+Tom: That's the console, rather than the pump.
+Kate: The console, yes. There's been a run of controller problems in the States this year. The F D A has classed the removal of certain controllers as its most serious type of recall. The reason it gives is that various hardware, firmware and software updates exist, but haven't been put on every unit consistently.
+Tom: That's not very reassuring.
+Kate: It isn't. But the F D A also says hospitals can carry on using their stock while they wait for Abiomed to service it, so that care isn't interrupted. The American product codes aren't identical to the U K ones, so don't assume the actions are the same. If you're a cardiac centre, read your own notice.
+Tom: And if you're not a cardiac centre, but you transfer to one, it's worth knowing about.
+Kate: One more from the same list. There's a notice on the Löwenstein LUISA, which is a portable ventilator. If you look after patients on long-term ventilation at home, or one comes in with their own machine, check with your home ventilation service.
+Tom: And the Uniphyllin recall from last week?
+Kate: It's repeated in the M H R A's December round-up. Same two batches. The deadline for actions was the twenty-second. The causal link to the two deaths still isn't established. So keep it in mind if a patient on theophylline comes in with vomiting, an arrhythmia or a seizure.
+Tom: Good. Shall we do the trial?
+Kate: RESPOND. Go on, you've got this one.
+Tom: So, RESPOND was published in JAMA Pediatrics on the twenty-first. It's an open-label randomised trial in fifteen paediatric intensive care units across Australia, New Zealand, India and Brazil. It ran from December twenty twenty-one to April this year.
+Kate: And the question?
+Tom: Does hydrocortisone, or hydrocortisone plus vitamin C, get children off vasopressors faster in septic shock?
+Kate: Now, I know what people are thinking. We're adult intensivists. And vitamin C? Still?
+Tom: Fair on both counts. But plenty of us in district hospitals start the noradrenaline and the hydrocortisone in a septic child while we wait for the retrieval team. We did a whole deep dive on that a few weeks ago. So the steroid arm matters to us. And as for vitamin C, I think this is close to the last word.
+Kate: Go on then. Who was in it?
+Tom: Children from seven days old up to eighteen years, on an inotrope or vasopressor for more than an hour for septic shock. Four hundred and twenty-six were randomised and three hundred and eighty-six analysed. Most of the ones who dropped out did so because it used deferred consent in a lot of cases, and some families declined afterwards.
+Kate: And were they properly sick?
+Tom: Yes. The median paediatric SOFA score was ten. More than two thirds were invasively ventilated. This isn't a trial of slightly septic toddlers.
+Kate: Three arms.
+Tom: Three arms. Vitamin C, a hundred milligrams per kilo every six hours, with hydrocortisone, one milligram per kilo every six hours. Then hydrocortisone alone, at the same dose. And standard care. Treatment ran for up to seventy-two hours.
 Kate: Primary outcome?
-Tom: Death, haemodynamic decompensation or recurrent P E at thirty days. Fourteen out of three hundred and ninety-nine with alteplase, about four percent, against twenty out of three hundred and ninety-nine, five percent, with placebo. Odds ratio nought point six nine, ninety-five percent confidence interval nought point three four to one point three eight. P equals nought point two nine.
-Kate: So not significant. And bleeding?
-Tom: Fatal or severe bleeding in six patients with alteplase and none with placebo. Two of those were intracranial haemorrhages. No fatal bleeds.
-Kate: Six against nought is small numbers too.
-Tom: It is, and the authors say event rates were lower than expected, so it's underpowered. But look at it next to the original PEITHO. Full-dose tenecteplase in twenty fourteen cut decompensation and raised major bleeding and haemorrhagic stroke, with no mortality benefit. The hope was that half a dose would keep the benefit and lose the bleeding.
-Kate: And it didn't deliver the benefit, and it still bled.
-Tom: That's how I read it.
-Kate: Does it change our deep dives?
-Tom: No, it strengthens them. Both said keep systemic lysis for shock or for patients who deteriorate. PEITHO three was the trial we said hadn't reported yet. Now it has, and it doesn't give us a reason to lyse the normotensive patient up front.
-Kate: And catheter therapy? HI-PEITHO was positive on decompensation earlier this year.
-Tom: Different question, different intervention. PEITHO three doesn't touch it.
-Kate: So, Monday.
-Tom: For the patient with a big right ventricle and a troponin who's holding their pressure, anticoagulate, monitor closely, and have the P E R T conversation early. Keep lysis or catheter therapy for rescue.
-Kate: Next, intracerebral haemorrhage. The A H A and the American Stroke Association published a new guideline in Stroke on the seventeenth, replacing their twenty twenty-two one.
-Tom: And this one's interesting for us because the writing group includes U K triallists. Rustam Al-Shahi Salman from Edinburgh is on it, and so is Craig Anderson from INTERACT.
-Kate: The headline is something they're calling Code I C H. Treat it like a stroke code. The A H A press release gives door-based time goals: imaging within twenty-five minutes, and within an hour of arrival the first blood pressure drug, anticoagulant reversal if needed, and a neurosurgical consultation.
-Tom: Which, in fairness, is what Salford's A B C bundle has been doing for years.
-Kate: It is. Anticoagulant reversal, Blood pressure, and Care pathway. We'll come back to that.
-Tom: Blood pressure targets?
-Kate: As CCR's summary puts it, for mild to moderate haemorrhage within six hours with an initial systolic of between a hundred and forty and two hundred and twenty, target a systolic of a hundred and thirty to a hundred and forty within thirty to sixty minutes. Above two hundred and twenty, lower it more cautiously.
-Tom: And NICE?
-Kate: NICE N G one twenty-eight is a bit different. It says consider rapid lowering if the systolic is between a hundred and fifty and two hundred and twenty within six hours, aim for a hundred and forty or lower, and don't drop it by more than sixty millimetres of mercury in the first hour. The U K and Ireland national stroke guideline from twenty twenty-three is closer to the Americans: a hundred and thirty to a hundred and thirty-nine within an hour, held for at least seven days.
-Tom: So in practice our neuro units are already there.
-Kate: Mostly. The bigger gap is surgery. The guideline now puts weight on minimally invasive evacuation for selected patients, particularly lobar haemorrhage. That comes from ENRICH in the New England Journal in twenty twenty-four.
-Tom: Remind me.
-Kate: Three hundred patients, and enrolment was restricted to lobar bleeds partway through. Minimally invasive evacuation improved utility-weighted functional outcome, with a posterior probability of superiority of about ninety-eight percent. Thirty-day mortality was nine percent against eighteen. In anterior basal ganglia bleeds, no benefit.
-Tom: And NICE's surgical advice is from two thousand and eight.
-Kate: Yes, and it still says lobar haemorrhage without hydrocephalus or rapid deterioration rarely needs surgery. So that's now a real transatlantic difference. If you've got a patient with a big lobar clot on your unit who isn't deeply comatose, it's worth asking neurosurgery whether minimally invasive evacuation is on the table.
-Tom: Anticoagulant reversal?
-Kate: The notable thing is that andexanet has gone. It was withdrawn from the U S market a year ago. So for factor ten-a inhibitors it's prothrombin complex concentrate, which in England is what most of us were doing anyway, because NICE only recommended andexanet for G I bleeding.
-Tom: And seizures?
-Kate: No routine prophylaxis in patients without seizures or high-risk E E G findings.
-Tom: There's one more thing I'd add, from the U K evidence rather than the guideline. When the Salford team looked at why their bundle improved survival, a big part of it was mediated by fewer early do-not-resuscitate orders.
-Kate: That's in B M J Open Quality, twenty twenty-one.
-Tom: Yes. An early D N R order was strongly associated with not getting critical care escalation. So the lesson for us is to be wary of the reflex ceiling in the first twenty-four hours, when the patient often looks worse than they'll turn out to be.
-Kate: Fair. Monday?
-Tom: Ask your stroke and neurosurgical colleagues whether you have a Code I C H pathway, with door-to-target times. And don't let an early D N R quietly cap everything else.
-Kate: Quickly, hyperkalaemia. INSAKA, from Montassier and colleagues, in JAMA Internal Medicine on the fourteenth.
-Tom: The salbutamol one.
-Kate: Yes. Thirteen French emergency departments, open-label. Adults with a potassium of five point five or more were randomised to nebulised salbutamol ten milligrams, I V insulin ten units with fifty grams of glucose, or both. Three hundred and ninety-eight analysed, median age seventy-six, median potassium six point two.
-Tom: And at an hour?
-Kate: Potassium fell by nought point eight with salbutamol, one point one with insulin and glucose, and one point three with both. Combination beat insulin alone by nought point two two millimoles per litre, with a confidence interval of nought point nought six to nought point three nine.
-Tom: Which is a fairly small difference.
-Kate: It's slightly below the trial's own prespecified minimum important difference of nought point two five. And as CCR's critique says, the endpoint is biochemical. It doesn't show fewer arrhythmias, less dialysis or lower mortality.
-Tom: And our deep dive said insulin and glucose first, salbutamol as an add-on, never salbutamol alone.
-Kate: Which is exactly what this supports. Salbutamol alone was clearly the weakest. So no change to that deep dive, or to the U K Kidney Association guideline. One wrinkle: they used fifty grams of glucose, double the twenty-five in the U K regimen, and I couldn't get the hypoglycaemia rates by arm.
-Tom: So Monday's the same as before. Insulin and glucose, add salbutamol if it's severe, and check glucose for six hours.
-Kate: One for the E C M O people. Felber and colleagues in A J R C C M on the eighteenth.
-Tom: Ventilator settings at cannulation?
-Kate: Yes. A retrospective single-centre cohort from the Charité, four hundred and eighty-four patients with A R D S put on veno-venous E C M O. They looked at how the ventilator was changed in the six hours either side of starting the circuit.
+Tom: Time alive and free of inotropes or vasopressors at seven days. It was five point two days with the combination, five point three with hydrocortisone alone, and four point nine with standard care. Neither comparison was statistically significant.
+Kate: And mortality?
+Tom: No difference. At twenty-eight days it was twelve and a half percent with the combination, eleven and a half with hydrocortisone, and nine point six with standard care. Small numbers of deaths in each arm, thirteen to sixteen. You can't read anything into that ordering.
+Kate: Harms?
+Tom: High sodium. Nearly nineteen percent of children on vitamin C and hydrocortisone, nine percent on hydrocortisone alone, and under seven percent with standard care.
+Kate: Which could just be the sodium ascorbate.
+Tom: It could, and the authors raise that. But they say they can't separate the formulation from the steroid or anything else.
+Kate: Right. So the headline is a negative trial. But there's a big hole in the middle of it, isn't there?
+Tom: There is. Forty-seven percent of the standard care group got hydrocortisone.
+Kate: Nearly half.
+Tom: Nearly half. The protocol allowed it, at the clinician's discretion. And around four in ten children in every arm had already had steroids for their shock before they were even randomised.
+Kate: So it isn't steroids against no steroids.
+Tom: No. It's routine steroids for everyone, against steroids when the consultant feels like it. That's a much smaller contrast. If hydrocortisone does work, a trial like that is going to struggle to show it.
+Kate: And did it have the power to begin with?
+Tom: This is the bit I'd really like people to take away. They decided in advance that one extra day off vasopressors was the difference that mattered. Now look at the hydrocortisone alone result. The adjusted difference was nought point seven of a day in favour of hydrocortisone. And the confidence interval runs from about nought point two of a day worse, to one point six days better.
+Kate: So the interval includes the one-day benefit they were looking for.
+Tom: It does. For the combination arm too, although only just. So "it didn't show a benefit" is right. "It showed there's no benefit" isn't.
+Kate: Were there any hints elsewhere?
+Tom: One or two. In children aged one to four, hydrocortisone alone gave nearly two extra days free of vasopressors. But that's a subgroup of about eighty children across the two arms, with no correction for multiple testing, and the interaction test wasn't significant. So it's a hypothesis.
+Kate: And how does that sit with the adult evidence?
+Tom: It's consistent, I'd say. In our corticosteroid deep dive we said that hydrocortisone reliably speeds up shock reversal in adults, and that whether it saves lives is much less certain. The RESPOND authors say themselves that their result is at odds with the adult shock reversal data. I think contamination is a perfectly good explanation, but I can't prove that.
+Kate: And vitamin C in adults has gone from miracle to menace.
+Tom: Well, LOVIT did that. New England Journal, twenty twenty-two. Eight hundred and seventy-two adults with sepsis on vasopressors. Death or persistent organ dysfunction was forty-four and a half percent with vitamin C, and thirty-eight and a half with placebo. That's harm. And when it came out, RESPOND was already recruiting.
+Kate: That must have been an uncomfortable steering committee meeting.
+Tom: They added eight extra interim safety looks after it was published. The monitoring board said carry on each time. I think that's a trial being run well, actually.
+Kate: So, is it over for vitamin C?
+Tom: For me, yes. In adults it's no use at best, and harmful at worst. In children, no benefit and more hypernatraemia. I can't see a reason to give it for septic shock outside a trial.
+Kate: And hydrocortisone in children?
+Tom: C C R's bottom line is a good one. They say routine treatment didn't demonstrate benefit, but that this, quote, "does not settle the role of rescue hydrocortisone for persistent shock".
+Kate: Which is how most of us use it.
+Tom: It's exactly how most of us use it. The trial to wait for is SHIPSS, stress hydrocortisone in paediatric septic shock. It's international, and it's blinded, with a placebo, which is what this question needs. The registry lists it as closed to recruitment, with primary completion in September. So it may well report in the coming year.
+Kate: So on Monday?
+Tom: Don't change much. If a child has shock that isn't responding to fluid and a decent dose of vasoactive drug, hydrocortisone is still a reasonable thing to discuss with the retrieval consultant. Don't give it as a reflex the moment the adrenaline goes up. And don't give vitamin C.
+Kate: That leaves our paediatric stabilisation deep dive standing.
+Tom: It does.
+Kate: Staying with shock. Blood pressure targets.
+Tom: Ah. D'Amico and colleagues.
+Kate: Yes. This is recent context rather than brand new. It went online in Anaesthesia Critical Care and Pain Medicine on the tenth of December, and C C R picked it up in this week's newsletter. It's an updated meta-analysis of randomised trials comparing lower with higher blood pressure targets, in critically ill and surgical patients.
+Tom: How many trials?
+Kate: Thirty-eight, with just over twenty-three thousand patients. Thirty-three of them went into the mortality analysis.
+Tom: And lower won.
+Kate: Lower won. Mortality was ten point six percent with lower targets, and eleven point six with higher ones. An odds ratio of nought point eight eight, with a confidence interval from nought point eight to nought point nine seven.
+Tom: One percentage point.
+Kate: One percentage point. And the benefit came from the critically ill patients. In the perioperative trials it was neutral.
+Tom: Hang on, though. This is where I get nervous about meta-analysis. A lower target in one trial can be the higher target in another. You can't take a pooled odds ratio to the bedside and set an alarm with it.
+Kate: I agree. It doesn't give you a number.
+Tom: So what does it give you?
+Kate: It tells you that pushing the pressure up as a matter of routine isn't buying survival, and might be costing some. That's what the individual trials have been saying for a while. The sixty-five trial here in the U K. OPTPRESS, in older patients in Japan, which stopped early because the higher target looked harmful. We went through both in the vasopressor deep dive.
+Tom: And the twenty twenty-six Surviving Sepsis guideline already suggests sixty to sixty-five for patients aged sixty-five and over.
+Kate: It does. So this strengthens that deep dive and doesn't change it.
+Tom: But they claim more than that, don't they? They ran a trial sequential analysis and said the evidence is, what was it, sufficient and robust.
+Kate: That's their phrase, in the abstract. I'd be more careful. A sequential analysis tells you whether you've got enough patients for the average effect. It doesn't tell you whether the average applies to the hypertensive sixty-year-old whose kidneys are failing in front of you.
+Tom: No. And in that patient I'd still try a higher pressure for a few hours.
+Kate: For a few hours, with a reason, and then a decision about whether it helped.
+Tom: And that last bit's the one we forget.
+Kate: It is. We write "M A P above seventy-five" on day one, and it's still on the chart on day four.
+Tom: So the action for Monday is on the ward round. For each patient on noradrenaline, ask what the target is and who chose it.
+Kate: Good. Trauma E C M O.
+Tom: Right. So this is a guideline from the Extracorporeal Life Support Organization and the American Association for the Surgery of Trauma, developed with the European trauma surgeons' society. It was published on the fifteenth of December and it's one of C C R's quick takes this week.
+Kate: What does it say?
+Tom: There are eleven recommendations. The main one for us is that adults with severe A R D S after trauma, who aren't improving with optimal ventilation, or who can't have it because of their injuries, should be considered early for venovenous E C M O. It's a strong recommendation.
+Kate: Based on?
+Tom: Low-certainty evidence.
+Kate: Strong recommendation, low certainty.
+Tom: It's a theme. I counted them. Six of the eleven are strong recommendations. For five of those six, the certainty of evidence is graded very low. The other one is low. Nothing in the whole document gets above low.
+Kate: Now, GRADE does allow that.
+Tom: It does. And they explain it every time. The argument is that untreated refractory respiratory failure carries a very high risk of death, so you act on weak evidence when the alternative is dying.
+Kate: That's fair, as far as it goes. It's the classic life-threatening exception.
+Tom: It's fair for the first bit. But look at where the survival figures come from. There's a meta-analysis from twenty twenty-three, one of their key sources. Thirty-six observational studies, about eighteen hundred patients. Pooled survival was sixty-six percent. Seventy-two percent with venovenous, and thirty-nine with venoarterial.
+Kate: Which sounds impressive.
+Tom: It does, until you ask who got onto E C M O in the first place. They'd survived long enough to be cannulated. Somebody thought they were salvageable. And they were in a centre that could do it.
+Kate: So sixty-six percent survival in selected patients doesn't tell you what E C M O added.
+Tom: It can't. There isn't a randomised trial in trauma. I don't think that makes the guideline wrong. I'd make the same call. I just think "strong" is doing two jobs in that document. It means "we're sure", and it means "we'd want it for our own patient".
+Kate: What about bleeding? That's the thing that always stops people ringing.
+Tom: And this is the most useful part for a referring hospital. The recommendation on anticoagulation is conditional, and it says systemic anticoagulation can be considered once haemorrhage is controlled. In patients at high bleeding risk, low-dose or heparin-sparing strategies are reasonable. The text says it can safely be held in trauma patients with contraindications.
+Kate: So a splenic laceration, or a small intracranial bleed, isn't an automatic no.
+Tom: Not automatically. For traumatic brain injury with refractory hypoxaemia or hypercapnia, they say venovenous E C M O may be considered in selected patients, in experienced centres. Heparin minimised, neuromonitoring, and no abrupt swings in carbon dioxide. They suggest a target of about thirty-five to forty-five millimetres of mercury.
+Kate: That's about four point seven to six.
+Tom: In real units, yes. They're honest that the brain injury evidence is thin. One review they cite found no mortality difference against matched controls, and more ischaemic strokes and unplanned returns to theatre in the E C M O group.
+Kate: And venoarterial? Traumatic arrest?
+Tom: Conditional, very low certainty, and only for a short downtime and a potentially reversible injury. And it mustn't delay thoracotomy or haemorrhage control. They repeat that all the way through. E C M O is an adjunct to damage control, and it never replaces it.
+Kate: So does this change our E C M O deep dive?
+Tom: It adds to it. We said ring the E C M O centre early for severe A R D S, and don't leave it as a last resort. I'd now add, don't talk yourself out of the phone call because the patient's bleeding or has a head injury. That's a conversation for the E C M O consultant.
+Kate: They can say no. They're quite good at it.
+Tom: They are quite good at it.
+Kate: While we're on bleeding, there was another guideline this week. The American College of Chest Physicians, on the twenty-second, on serious bleeding and urgent surgery in patients taking oral anticoagulants.
+Tom: And how many strong recommendations in that one?
+Kate: None.
+Tom: Ha. The other extreme.
+Kate: Seven recommendations, all conditional. And the abstract says so in as many words: "There were no strong recommendations".
+Tom: I find that rather refreshing. What are the key ones?
+Kate: Four worth knowing. For a patient on warfarin with major bleeding, they suggest prothrombin complex concentrate over plasma. For a patient on warfarin who needs urgent surgery, reversal with either P C C or plasma, over no reversal. For major bleeding on a direct oral anticoagulant, they suggest reversal, but only when there's potential to limit or stop further bleeding.
+Tom: That's a useful qualifier. So not a reflex.
+Kate: No. It makes you ask what you're reversing for. And the fourth is to restart the anticoagulant after major bleeding, over not restarting it.
+Tom: Which is the one we're worst at.
+Kate: By a mile. The patient leaves intensive care with the apixaban crossed off, and nobody writes down who's going to decide when it goes back on.
+Tom: And they come back in three months with a stroke.
+Kate: That's the fear. So put a date and a named decision-maker in the discharge summary.
+Tom: What about andexanet?
+Kate: The background is ANNEXA-I, in the New England Journal in twenty twenty-four. Intracranial haemorrhage on a factor ten A inhibitor. Andexanet controlled haematoma expansion better than usual care, which was mostly P C C. Sixty-seven percent against fifty-three. But thrombotic events were ten percent against under six, ischaemic stroke was six and a half percent against one and a half, and there was no difference in disability or in death at thirty days.
+Tom: And it's gone from the American market.
+Kate: It was withdrawn there a year ago. So for most of us, in practice, reversal of apixaban or rivaroxaban means P C C, and being honest that the evidence for it isn't great.
+Tom: And just to connect it up, this is a different question from the trauma P C C story.
+Kate: Completely. We did the update on that last week. Giving P C C blind to a bleeding trauma patient who isn't anticoagulated looks harmful. Reversing warfarin with it is still right.
+Tom: Pulmonary embolism, then. Because last week we had PEITHO three, saying half-dose systemic lysis didn't beat anticoagulation alone.
+Kate: And this week there's a meta-analysis in Chest of catheter-directed lysis in the same sort of patient. Intermediate risk, haemodynamically stable. It went online on the twenty-second.
+Tom: What did they pool?
+Kate: Seven randomised trials, with nearly fifteen hundred patients, and they kept the observational studies separate. Which is the right way to do it.
 Tom: And?
-Kate: The association between the fall in driving pressure and mortality was U-shaped. The lowest mortality was with a cut of about five centimetres of water. Bigger and smaller cuts did worse. And reducing PEEP may have been associated with higher mortality.
-Tom: It's observational, though. The patients who got their PEEP dropped might just be a different sort of patient.
-Kate: Absolutely, and the authors call it hypothesis-generating. But it fits the older pooled data, where driving pressure was the only setting associated with mortality, and it fits the E L S O guidance to keep PEEP at ten or above. It sits comfortably on top of our E C M O and lung-protective ventilation deep dives. No change.
-Tom: So on cannulation, bring the driving pressure down sensibly and leave the PEEP alone.
-Kate: Yes. And one piece of recent context, because it was published on the eleventh, just before our window, and CCR flagged it this week. The W H O has published its first guideline on the clinical management of sepsis.
-Tom: Anything surprising?
-Kate: Mostly it matches U K I C U practice. Against starch, balanced crystalloids over saline, noradrenaline over dopamine, a lower MAP target of sixty to sixty-five for most patients, and against I V vitamin C. The outlier is steroids.
-Tom: Go on.
-Kate: It makes a conditional, low-certainty suggestion of hydrocortisone for adults with suspected or proven sepsis, with or without shock. The Surviving Sepsis Campaign only suggests steroids for shock with an ongoing vasopressor requirement.
-Tom: That's a big widening.
-Kate: It is, and it's designed for resource-limited settings. It doesn't change what we said in our corticosteroids deep dive. And by coincidence, A J R C C M published a summit report this week on corticosteroids in critical illness. It's a consensus on research priorities, not new evidence, but its main point is how unsettled steroid practice still is.
-Tom: Right. Anaesthesia.
-Kate: Your turn.
-Tom: The big one is a consensus statement from the I C A R O S group, the International Consensus on Anaesthesia-Related Outcomes after Surgery, published in Anaesthesia on the fifteenth. Memtsoudis and colleagues, seventy-odd authors, including a good few U K names.
-Kate: On neuraxial versus general for hip fracture.
-Tom: Yes. And to be clear about what it is: a consensus recommendation built on a systematic review and meta-analysis. Not a trial. They found a hundred and thirty-three studies, thirty-eight of them randomised, and the main meta-analysis compared neuraxial alone with general alone.
-Kate: And the randomised data showed?
-Tom: Pooling the trials, about nine and three-quarter thousand patients, neuraxial was associated with lower odds of acute kidney injury, odds ratio nought point five four, pneumonia, nought point five six, and D V T, nought point two six, plus about a hundred mils less blood loss.
-Kate: And mortality? Delirium?
-Tom: That's the thing. The abstract doesn't report a randomised benefit for either. The mortality benefit comes from the observational data, about one point four million patients, with an odds ratio of nought point seven eight for in-hospital death and nought point nine three at thirty days.
-Kate: Observational data in a population where who gets a spinal is anything but random.
-Tom: Exactly. And their conclusion is that neuraxial should be the preferred technique when there's no contraindication and resources allow. The lead institution's press release says ninety-seven percent of the panel agreed.
-Kate: So how does that square with REGAIN and RAGA?
-Tom: REGAIN, the New England Journal in twenty twenty-one, sixteen hundred patients, found no difference in death or inability to walk at sixty days, and no difference in delirium. RAGA in JAMA the year after found the same for delirium. And iHOPE, published in September, was neutral on its composite, though it stopped early with a lot of crossover.
-Kate: So the big pragmatic trials didn't show a difference in the outcomes patients care about most, and the meta-analysis finds the benefit in secondary outcomes and in observational data.
-Tom: That's my reading. And I should say I've worked from the full abstract and the press release. I haven't seen the GRADE ratings for each outcome.
-Kate: What do the U K guidelines say?
-Tom: NICE C G one twenty-four still says offer a choice of spinal or general. And the twenty twenty Association of Anaesthetists hip fracture guideline says any difference is likely to be small, and that careful delivery of the anaesthetic may matter more than which type it is. It also says each hospital should standardise its technique.
-Kate: Which sits well with our frailty deep dive. We said there that regional versus general doesn't change delirium, and nothing here changes that.
-Tom: No. So Monday: a spinal is a perfectly reasonable default for hip fracture, and the kidney, chest and clot findings are real. But don't tell the family a spinal will stop their mother getting delirious or dying. The randomised evidence doesn't say that.
-Kate: Two shorter ones.
-Tom: Yes. An R C T in Anaesthesia today, from a single centre in Guangzhou. Five hundred and six older patients having thoracic surgery got low-dose esketamine or dexmedetomidine, and the question was postoperative delirium by day four.
-Kate: And?
-Tom: Twenty-three point two percent against twenty-two point six. Non-inferior. Slightly less hypotension and bradycardia with esketamine, but the authors call those differences small. Esketamine isn't routinely used in U K theatres, the confidence interval is wide, and there's no placebo arm.
-Kate: So we don't know whether either drug actually prevents delirium.
-Tom: Exactly. Unlikely to change practice here.
-Kate: And the Scottish caesarean paper?
-Tom: Halliday and colleagues, also in Anaesthesia, on the fourteenth. National data on about a hundred and eighty thousand caesarean births in Scotland. General anaesthesia was used in about six percent. Women from the most deprived areas were about sixty percent more likely to have a general anaesthetic than the least deprived, and the gap held for planned and unplanned sections.
-Kate: Observational, so it can't tell you why.
-Tom: No. But it's a fair question for any obstetric unit: do we know our general anaesthetic rate by deprivation, and what's driving it?
+Kate: Fewer patients decompensated. The odds ratio for cardiorespiratory decompensation was nought point three, with a confidence interval from nought point one six to nought point five seven.
+Tom: That's a big effect.
+Kate: It is. But a lot of it is one trial. HI-PEITHO, from the spring. Take HI-PEITHO out and the odds ratio hardly moves, it's nought point three three, but the interval goes from nought point nought five to just over two.
+Tom: So the direction holds and the certainty disappears.
+Kate: Yes. On major bleeding, the randomised data were too imprecise to say. When they looked at higher-risk patients and let the observational studies in, the odds of major bleeding nearly doubled. And there's no established survival benefit.
+Tom: And HI-PEITHO picked its patients carefully.
+Kate: Very carefully. A dilated right ventricle, a raised troponin, and at least two of low-ish blood pressure, tachycardia or tachypnoea. And it was funded by the company that makes the catheter.
+Tom: So where does that leave us, putting the two weeks together?
+Kate: I think it's quite a tidy picture. Systemic lysis at half dose doesn't earn its place as routine treatment in stable patients. A catheter probably stops some of them deteriorating, but we don't know that it stops them dying. And the authors say plainly that their findings don't support routine catheter lysis across intermediate-risk P E.
+Tom: And nobody knows whether it's the catheter, or just the small dose of drug.
+Kate: They make that exact point. The missing trial is catheter lysis against reduced-dose systemic lysis.
+Tom: So the message of our P E deep dives stands. Anticoagulate, watch the sick ones somewhere sensible, and call the P E response team early if there's more than one bad sign.
+Kate: If you've got a P E response team.
+Tom: If you've got one. If not, it's the interventional radiologist's mobile and a strong coffee.
+Kate: Now, a U K study that I really liked. CandiRes.
+Tom: This is the Candida one.
+Kate: Yes. Lancet Microbe, the fifteenth of December, so again slightly before our window, but C C R included it this week, and it's about our own units. Eleven intensive care units in four English hospitals. Adults on intravenous antibiotics, with at least one risk factor for invasive candidiasis.
+Tom: So, most of my unit.
+Kate: Most of anyone's unit. They swabbed mouths and perianal skin twice a week, up to day thirty, and then weekly, and they followed what happened to the Candida when we gave antifungals. Three hundred and six patients were analysed. Eighty-four percent were colonised.
+Tom: Eighty-four?
+Kate: Eighty-four. And forty percent were given a systemic antifungal, usually an echinocandin, for a median of eight days.
+Tom: So what did the drugs do?
+Kate: Azoles reduced detectable colonisation. Echinocandins didn't shift two of the species we worry about, glabrata, which has a new name now, Nakaseomyces glabratus, and parapsilosis. They persisted.
+Tom: I'm not saying Nakaseomyces on a ward round.
+Kate: You'll have to. Then the resistance. In patients given an azole, fluconazole M I Cs went up at least fourfold in eight of forty-five sets of isolates. In patients who weren't exposed, it was none of a hundred and fifty-seven.
+Tom: And the echinocandins?
+Kate: Seven out of a hundred had a fourfold rise in the anidulafungin M I C, against none of a hundred and fifty-seven. And three of sixty actually crossed into intermediate or resistant. The sequencing showed the later isolates were closely related to the earlier ones. So this looks like the patient's own yeast adapting, in the gut, while we treat them.
+Tom: OK, let me push on that. It's observational. The patients who got antifungals were probably the sicker ones. And only a handful of those isolates actually became resistant.
+Kate: All true. On average the M I C shift was tiny. The authors use careful language too. Associated with, and might contribute.
+Tom: But it's a short course doing it. That's what gets me. We tend to think of resistance as something that happens to people on months of fluconazole.
+Kate: And set it beside EMPIRICUS, which we covered in the invasive fungal deep dive. Empirical micafungin in colonised patients with organ failure didn't significantly improve survival free of fungal infection. So if the benefit of the speculative course is doubtful, and now there's a plausible cost to it, the case for a stop date gets stronger.
+Tom: So, practically?
+Kate: Start it when you really think it's invasive disease. Send the cultures, and a beta-D-glucan if you've got it. Then review it at forty-eight to seventy-two hours, the way you would an antibiotic, and stop if nothing supports it. The timing's my view, rather than the paper's.
+Tom: And if the patient's had a course and then gets a candidaemia?
+Kate: Ask for sensitivities on that isolate. Don't assume it's the same bug it was a fortnight ago.
+Tom: Good. Quick one on flu, since we left everyone with the oseltamivir trial just before Christmas.
+Kate: Yes. What's been said since?
+Tom: Quite a lot. St Emlyn's put up a very good post on the twenty-third, called "Should we give Tamiflu to the patient in resus?". It points out something practical that we didn't stress enough. Forty-two percent of the patients in the trial had already had a dose of oseltamivir before they were randomised.
+Kate: So the first dose has often been given by the time we meet them.
+Tom: Exactly. The question for us is usually whether to give the second one. The author uses a made-up case, a man five days into the illness, now intubated, who's had one dose. And the line is, "I'm struggling to think of a good reason to give him any more".
+Kate: And for the patient on the ward, on ordinary oxygen?
+Tom: There the author would still follow the U K H S A guidance and treat promptly, because REMAP-CAP didn't answer that question. I think that's the right split. PulmCCM covered it too, on the twenty-second. They quote one of the trial's authors, Lennie Derde, as saying, "It does not work". But they also warn against reading the abstract uncritically, because some centres never offered the no-treatment arm.
+Kate: And the guidance hasn't lined up yet.
+Tom: No. U K H S A still lists oseltamivir first line, including in critical illness. The Intensive Care Society advises against starting it routinely in critically ill patients. So write down your reasoning either way. And agree a line with microbiology, so it isn't argued out at three in the morning.
+Kate: How bad is the flu, by the way?
+Tom: Easing slightly. In the U K H S A report on Christmas Eve, hospital admissions in England were twelve point six per hundred thousand, down from fourteen point four the week before. I C U and H D U admissions were just under nought point five per hundred thousand. And that's before everyone spent three days in a room with their grandchildren.
+Kate: Cheerful. Anaesthesia.
+Tom: Stomachs first, please.
+Kate: Stomachs. Anaesthesia, the journal, on the twenty-third. A systematic review of gastric ultrasound in fasted patients taking G L P one receptor agonists. Eleven observational studies, seventeen hundred patients.
+Tom: And they're fuller than they should be.
+Kate: They're about three times as likely to have increased residual gastric content after a standard fast. The risk ratio was three point nought, with an interval from one point seven to five point four. For solids specifically it was about two and a half. And the anaesthetic plan was changed about three and a half times as often.
+Tom: That's the bit that would worry me. Solids.
+Kate: Me too. But here's the wrinkle. There was no significant difference in gastric volume, or in clear fluid above one and a half mils per kilo, or in the proportion with a higher Perlas grade.
+Tom: So more of them have something in there, but the volumes aren't different.
+Kate: Right. And ultrasound findings are a surrogate. This review can't tell you how many of these patients aspirate.
+Tom: What do the authors want us to do?
+Kate: They say standardised preoperative gastric ultrasound should be considered for this group.
+Tom: For everyone on a G L P one? Have they seen a Monday morning list?
+Kate: I know. In the U K, the consensus statement from the Association of Anaesthetists, the Royal College and others, published last year, says continue the drug, assess the risk properly, and use techniques that reduce the chance of aspiration. Nothing here contradicts that.
+Tom: So it's an argument for scanning the ones you're worried about.
+Kate: That's how I'd use it. Someone with symptoms, nausea, bloating. Someone who's just gone up a dose. Someone you were planning to put a supraglottic airway in. If you can scan, scan. If you can't, treat it as a full stomach.
+Tom: And for us on the unit, it's a good question to ask before an emergency intubation. A lot of people buy these privately, and it won't be on the G P record.
+Kate: That's a really good point. Ask directly.
+Tom: Shoulders.
+Kate: Shoulders. Anesthesia and Analgesia, on Christmas Day. A Brazilian randomised trial, ninety-two adults having shoulder arthroscopy. Costoclavicular block against interscalene, same volume, twenty mils of ropivacaine.
+Tom: And the question is the phrenic nerve.
+Kate: Yes. Paralysis of the diaphragm on that side, half an hour after the block, was ninety-one percent with interscalene and fifty-seven percent with costoclavicular. Three hours into recovery it was ninety-one against forty-eight. Pain scores and morphine use were low in both groups.
+Tom: So better, but fifty-seven percent is hardly diaphragm-sparing.
+Kate: No, it's roughly a coin toss. If you've got a patient who really can't afford to lose half a diaphragm, neither of these is the answer on its own.
+Tom: And clinically? Did anyone get into trouble?
+Kate: It's a small trial, and the primary outcome was an ultrasound finding. I wouldn't lean on it for respiratory events. But if you do shoulders and you're comfortable with the approach, it's a reasonable option in someone with borderline lungs. Just don't promise them it won't happen.
+Tom: Now. Sewage.
+Kate: Sewage. Out today, in fact, in Anaesthesia. A group in Melbourne went looking for propofol in hospital wastewater.
+Tom: And found it.
+Kate: In every hospital sample. Medians of fourteen to thirty-nine micrograms per litre, across four sites over five weekdays. It was also in the water arriving at the city's treatment plant, at two micrograms per litre.
+Tom: Which site was the worst?
+Kate: The one near the emergency department.
+Tom: Not theatres?
+Kate: Not theatres. Make of that what you will.
+Tom: Does it matter?
+Kate: They don't know, and they say so. It isn't evidence of ecological harm. But we've all been told that T I V A is the green option because it avoids the greenhouse gases, and this is a reminder that the drug has to go somewhere. The simple thing is not to tip the leftovers down the sink.
+Tom: Which is policy already.
+Kate: Which is policy already. And yet.
+Tom: One more from the same journal. The Association of Anaesthetists and the Royal College have endorsed a list of what anaesthetists actually want from artificial intelligence.
+Kate: Go on. What do we want?
+Tom: Help with preoperative planning and decision support, ranked above anything that runs the anaesthetic itself. The workshop themes were perioperative planning, communication and documentation, and then anaesthesia delivery.
+Kate: So we'd like it to do the paperwork and keep its hands off the propofol.
+Tom: That's roughly it. It's a small exercise. A hundred and forty-nine people answered the survey and thirty-one did the ranking. But it's meant as a signal to the people building these things, and it's a sensible one. Start with the problem.
 Kate: Right. Medicolegal.
-Tom: It's a big week.
-Kate: It is. Start with brain-stem testing, because the law here is genuinely in limbo. Barts Health v PL, Mrs Justice Theis, the Vice President of the Court of Protection, on the seventeenth.
-Tom: Remind us where the law stands.
-Kate: We covered KD in November. McKendrick J held that the Court of Protection has no jurisdiction over someone who's probably dead, because a living person is a precondition of the Mental Capacity Act. He also said, obiter, that brain-stem testing isn't a best-interests decision at all, so you don't need the court's or the family's consent.
-Tom: And the Court of Appeal gave permission.
-Kate: It did, and the hearing listed for the eighth of December was adjourned, with directions now on the fifteenth of January. So nobody knows the answer.
-Tom: And PL?
-Kate: A man in his forties who'd had cardiac surgery, came back with a haemothorax, and had a P E A arrest with an emergency resternotomy. Since then: fixed pupils, C T showing diffuse hypoxic injury and tonsillar herniation, a C T angiogram that didn't opacify the distal cortical arteries or the deep veins, absent somatosensory evoked potentials, no sedation for weeks. He'd been on I C U for over eight weeks. His family opposed testing on religious grounds, or asked for it to wait until after Christmas.
-Tom: And the trust's dilemma?
-Kate: Counsel put it very clearly. A judge's consent could be said to give the highest human rights protection, but if the court turns out to have had no jurisdiction, any order is ineffective and the trust may have acted unlawfully.
-Tom: Damned either way.
-Kate: Pretty much. Theis J decided it under best interests anyway. In her words, "in these uncertain legal times", applying the earlier Casey line of authority, and noting that it protects everyone's Convention rights. She authorised testing the next day and refused the delay. Delaying, she said, increases the risk of further deterioration and of the Code's preconditions not being met, with no significant benefit to him.
-Tom: And the Christmas point?
-Kate: She called the timing "another powerful consideration", and still didn't delay.
-Tom: So practically, until the Court of Appeal rules, a contested brain-stem test still has a court route, and the court will treat it as best interests.
-Kate: Yes. And the other lesson is in how the evidence was laid out. The clinicians went through the Academy's twenty twenty-five Code precondition by precondition: the cause, the time elapsed, reversible factors excluded, no uncommon circumstances. That's the template for your own notes.
-Tom: That ties in with our deep dive on death by neurological criteria. And there's a paper this week that fits alongside it.
-Kate: The Canadian one?
-Tom: Kramer and colleagues in the Canadian Journal of Anaesthesia, on the fourteenth. A population cohort from Alberta: two hundred and six patients who had radionuclide perfusion imaging as part of a brain death assessment, mostly because of confounders or because they were too unstable for apnoea testing.
-Kate: And how did it perform?
-Tom: Against the clinical diagnosis, sensitivity about ninety-eight percent and no false positives. Specificity was a hundred percent, but with a confidence interval from fifty-nine to a hundred, because there were very few true negatives. And the striking detail: of the nineteen patients with preserved perfusion, twelve had died from an overdose.
-Kate: Which makes sense. Drug-induced coma is exactly where you can't trust the clinical exam and the brain is still perfused.
-Tom: Retrospective, abstract only, but useful context for when the Code tells you to reach for an ancillary test.
-Kate: Then two PDOC judgments, both on the National Archives on the sixteenth. First, Swansea Bay v BM, Mr Justice Ewins.
-Tom: The basilar stroke.
-Kate: Yes. A man in his fifties with a basilar occlusion, extensive brainstem, thalamic and cerebellar infarction despite thrombectomy, still intubated on I C U nearly three months on. The independent neurocritical care expert scored him four out of twenty-three on the Coma Recovery Scale, consistent with a low-level vegetative state, with no locked-in syndrome.
-Tom: And the family had seen responses.
-Kate: That's the part I'd urge everyone to read. His wife described him blinking on request, moving his arm towards the tube, turning his head, tears. And the judge said, "There is no reason to doubt CM's account of what she has observed. The question is not whether the movements occurred, but what they signify."
-Tom: That's exactly the right framing.
-Kate: And then he took each example in turn. None was temporally consistent, goal-directed or reproducible when the stimulus was repeated. And he was careful to say his conclusion didn't rest on one examination or simply on a lack of reproducibility.
-Tom: So when a family tells you he squeezed my hand, you don't argue about whether it happened. You test what it means, and you write that down.
-Kate: Yes. He also treated the tracheostomy as a separate decision and refused it. And on timing, the family asked for twenty to twenty-five days. He refused that, but kept the tube in until nine o'clock on the fifteenth so that a brother had a fixed chance to travel from Iraq.
-Tom: A time-limited delay can itself be in the patient's best interests.
-Kate: It can. And paragraphs thirty-seven to fifty-nine are a full restatement of the law on life-sustaining treatment. Mental Capacity Law and Policy recommends them as an overview.
-Tom: And the second one?
-Kate: St George's v ZL, Theis J again. A man in his sixties, over two hundred and seventy days on I C U after a big haemorrhage, minimally conscious minus, tracheostomy, couldn't be weaned. Both Lane Fox and the Royal Brompton advised against long-term ventilation. Withdrawal of ventilation and feeding was eventually authorised.
-Tom: But there was an out-of-hours episode.
-Kate: There was, and this is the bit for us. In November he was in septic shock, and the trust, in express compliance with the Court of Appeal's Epsom ruling that there's, quote, "no carve out for clinical decisions", applied out of hours for declarations that it could withhold vasopressors, R R T and so on.
+Tom: This one's the High Court, Family Division. Re C J, twenty twenty-six, E W H C three two nine nought. Mr Justice Hayden. The judgment's dated the fourth of December, so it's recent context, but we haven't covered it and I think we should.
+Kate: It's a hard one, just to warn people. It's about a baby.
+Tom: It is. She was seven months old. She'd had a profound hypoxic-ischaemic brain injury around the time of birth, and she'd been ventilated in neonatal intensive care all her life. The trust said continuing invasive ventilation was no longer in her best interests. Her parents wanted more time, and an evaluation for tracheostomy and long-term ventilation.
+Kate: And the judge agreed with the trust.
+Tom: He did. The treating teams were unanimous, the trust had commissioned three second opinions, and an outside ethics committee had supported them too. She was deteriorating. She had severe dystonia, on nearly daily rescue medication, and three unplanned extubations.
+Kate: So what's in it for an adult intensivist?
+Tom: Three things. The first is how he frames the question. He says it isn't about withdrawal at all. Quote, "What is contemplated is not taking something away from the patient but identifying whether the treatment now truly promotes her welfare needs and respects her fundamental rights."
+Kate: That's Aintree and James, isn't it? The question is whether it's in the patient's best interests to have the treatment.
+Tom: It is, and he cites it as the lodestar. But I think it's a helpful thing to have in your head in a family meeting. "Is this treatment still right for him?" is a different conversation from "we want to stop".
+Kate: And he credited the father with seeing that.
+Tom: He did, generously. The whole judgment is generous to the parents.
+Kate: Second thing?
+Tom: The scan. The parents' expert wanted the case adjourned for another M R I. And the judge went through what that would actually involve. An hour and a half to two hours, seven floors down and back. A new cannula in a child with difficult veins. Sedation and paralysis. A transport ventilator. The risk of losing a tube that had already been hard to replace.
+Kate: So he treated the investigation as an intervention.
+Tom: With burdens of its own. And because the result would add nothing to what they already knew, he held that the scan itself would be contrary to her best interests.
+Kate: That applies directly to us. "Let's just repeat the scan before we decide."
+Tom: Exactly. Sometimes it's right. In post-arrest prognostication, waiting and repeating can be the right thing. But you should be able to say what result would change the plan. If there isn't one, you're buying time, and the patient's paying for it.
+Kate: And the third is the expert.
+Tom: The third is the expert. And it's uncomfortable reading. I won't name him, that's not the point. The judge found his evidence unsatisfactory. He'd been instructed late. He didn't engage with the reasoning of the treating doctors or the second opinions, and he called their views "personal perceptions".
+Kate: Oh dear.
+Tom: And he gave evidence remotely, from the communal kitchen at his hospital, with nurses walking past behind him.
+Kate: No.
+Tom: He was asked if he could move to a private room. He said it was too late to book one. The judge called that unprofessional.
+Kate: In a case with a transparency order protecting the child's identity.
+Tom: Precisely that concern. But the deeper criticism was that he'd identified so strongly with the parents' grief that he lost sight of his duty to the child and the court. Hayden calls the instinct to console "entirely human". And then he says neither the parents nor the child are served if sentiment displaces her best interests.
+Kate: So, for anyone who writes these reports. What's the checklist?
+Tom: He sets it out, from the Family Procedure Rules. Your overriding duty is to the court. Be independent. Answer the questions you were asked. Show your reasoning, step by step, and separate fact from opinion. Engage properly with the views you disagree with. And stay inside your own expertise.
+Kate: And book a room.
+Tom: And book a room.
+Kate: Those are family court rules, though, and most of our listeners will be in the Court of Protection.
+Tom: True. The rules are different, but I'd be surprised if a Court of Protection judge wanted anything less. We did a deep dive on giving evidence there in October, and this fits right on top of it.
+Kate: One paper that sits alongside. Resuscitation, the fifteenth of December, from Pittsburgh. Does withdrawing treatment early in the sickest patients after cardiac arrest explain why they do so badly?
+Tom: The self-fulfilling prophecy.
+Kate: Yes. More than four thousand seven hundred patients from their registry. They grade severity early on, and as you'd expect, the worse the grade, the more often treatment was withdrawn. Then they used a mediation analysis to ask how much of the link between severity and death runs through withdrawal.
 Tom: And?
-Kate: Refused, at about two in the morning, by Ewins J. Imposing ceilings at an urgent hearing risked pre-judging the main decision, and the family and the Official Solicitor hadn't had a chance to gather evidence. He said he wasn't mandating the treatments, but he wasn't taking them off the table either. It stayed a matter for the clinical team.
-Tom: So you can follow Epsom to the letter, go to court at two in the morning, and come away with no order.
-Kate: That's the bind. And Alex Ruck Keene's commentary on the blog notes that the final judgment granted relief on the basis that continued treatment wasn't in his best interests, which sidesteps the fact that the clinicians didn't think it was appropriate anyway.
-Tom: So Monday: if a long-stay patient is heading towards a ceilings question, get the evidence and the application in during working hours, before the crisis. That's the message of our ceilings of care deep dive, and this is a worked example of it.
-Kate: Yes. Coroners. Three prevention of future deaths reports published this week that matter to us.
+Kate: Some of it does. But the effect of the illness itself climbed steeply with severity, while the part that ran through withdrawal stayed about the same. They think it's unlikely that withdrawal explains the association.
+Tom: It's one centre, it's observational, and mediation analysis leans on assumptions you can't check.
+Kate: All of that. And it's an average. It doesn't rule out the individual patient where we stopped too early. So I'd take it as mild reassurance, and no reason to shorten the seventy-two hours.
+Tom: Agreed. The deep dive on that says observe and reassess when things are indeterminate, and nothing here changes it.
+Kate: Last one. A coroner's report.
 Tom: Go on.
-Kate: The first is from Essex. A woman in her sixties had a day-case laparoscopic cholecystectomy, came back the next morning with severe pain and a suspected bile leak, and her NEWS two deteriorated through the evening and overnight without surgical escalation. A score of five in the small hours wasn't escalated until about half past six. She was peri-arrest at about twenty past seven, and the antibiotics went in at about ten past eight.
-Tom: After the peri-arrest.
-Kate: After. She died of septic shock from a bile leak. The coroner's words were that "numerous Trust staff who were involved did not recognise that the essential antibiotics had not been prescribed or administered". And the concern is partly about whether staff are able to question colleagues about how the sepsis protocol is being followed.
-Tom: That's a culture finding, not a knowledge one.
-Kate: It is. The second, also Essex, is a man in his eighties on long-term oxygen for pulmonary fibrosis, who fell on the ward, broke his hip, had surgery, and then had his oxygen disconnected for an unknown length of time. He was found unresponsive with respiratory failure and died. The concerns include monitoring after an unintended interruption of oxygen and the fact that the timing of the emergency team call wasn't clearly documented.
-Tom: And the trust's response said there's no technology that alerts staff when someone's oxygen gets disconnected.
-Kate: Which is true, and a bit sobering. For outreach: if you're called after an oxygen disconnection, write down how long, what the observations were, who you told, and whether it's been reported.
-Tom: And the third?
-Kate: Northamptonshire. An older woman on high-flow nasal oxygen after a peri-arrest, nursed in a side room that couldn't be seen from the nurses' station. The inquest found that, because of a known problem, the monitor in her room didn't talk to the central station, and part of her high-flow tubing was found dislodged. She aspirated food. The formal concern is actually about a speech and language therapy referral that was rejected with a question nobody answered.
-Tom: So the monitoring failure is in the findings rather than the concerns. But it's the bit I'd worry about on my own wards.
-Kate: Same. How many of your side rooms have monitors that genuinely talk to the central station?
-Tom: And one more, briefly, because it's a qualitative paper rather than evidence of effect. JAMA Internal Medicine published focus groups on time-limited trials in critical care: forty-seven older adults and surrogate decision-makers in Wisconsin, watching a video of a time-limited trial conversation.
-Kate: And they liked it?
-Tom: They saw it as preferable to their past experiences. The time frame gave structure and emotional support. Their main worry was not understanding why a particular length of trial had been chosen.
-Kate: So say why you chose seventy-two hours, or five days, or whatever it is.
-Tom: Exactly.
-Kate: Right. Recap. What's worth acting on?
-Tom: One: the Uniphyllin recall is now a Class one patient safety alert, after two reported deaths in patients taking theophylline, with causality not established. Actions are due tomorrow. Think theophylline toxicity in a C O P D patient who turns up vomiting, tachycardic or fitting, and ask about the batch.
-Kate: Two: REMAP-CAP. In established critical influenza, starting oseltamivir didn't help and may have harmed, in a small, open-label, imbalanced trial. Don't start it reflexively on I C U, recruit to trials, and keep early treatment at the front door.
-Tom: Three: PEITHO three. Half-dose alteplase didn't beat anticoagulation alone in intermediate-risk P E, and it bled more. Keep lysis for rescue.
-Kate: And four: the Court of Protection is still hearing contested brain-stem testing as a best-interests question while KD is appealed. And after Epsom, get your ceilings applications in early, in hours, with the evidence ready.
-Tom: Also in the feed today, two updated deep dives. One on airway management in the critically ill, revised after the ketamine and etomidate data, and one on major haemorrhage in trauma, after TAP.
-Kate: Thanks for listening, and to everyone working over Christmas, I hope it's a kind one.
-Tom: Look after yourselves. Bye.
-Kate: Bye.
+Kate: This was published on the twenty-third. It's from Kent and Medway, reference twenty twenty-six, nought five one three. A woman in her seventies fell and hit her head. She had a small intracranial bleed. A specialist centre advised conservative management and observation for up to forty-eight hours. She was admitted for two nights and went home. Twelve days later she was found dead at home, from a subdural haemorrhage.
+Tom: And she had a reason to bleed.
+Kate: She'd had a low platelet count since two thousand and two. The coroner's concern was that this wasn't in the discharge summary. Nor was the possibility of rebleeding, or worsening headache as a red flag. And she'd had headaches at home.
+Tom: And written advice?
+Kate: The trust accepted that head injury leaflets were given out in the emergency department, but not routinely on the wards. That had stopped after Covid.
+Tom: That's such an ordinary gap. I bet it's not the only hospital.
+Kate: That's why it went to N H S England too. And their response is interesting. They agree that advice after a head injury should be written or digital, and not just verbal, wherever the patient's discharged from. They accept that the national patient information doesn't explain the extra risk with a bleeding disorder. And they say their Getting It Right First Time team will work on new information, including for people on anticoagulants.
+Tom: Now, you do these statements. What did you make of the trust's reply?
+Kate: So this is the bit that made me sit up. The coroner recorded that the safety-netting advice wasn't documented anywhere. The trust wrote back to say that the discharge summary did in fact capture it, and that it was unclear to them how she'd reached that conclusion.
+Tom: After the inquest had finished.
+Kate: Months after. Now, I don't know who's right. But if the document that answers the coroner's question exists, the time to put it in front of her is at the inquest. When you write your statement, quote the entry. Give the date and time, and attach the page.
+Tom: Don't assume she'll find it.
+Kate: Never assume. And clinically, it's a job for us as well. We step these patients down. So if there's a bleeding risk, put it in the summary in plain words, say what to look for, and give the family a copy.
+Tom: That's a very good place to stop. Recap?
+Kate: Two or three things to do. If you've got Hamilton C six ventilators, find out which software they're running. If you use Impella, check that the controller notice has reached the right person. And when a head injury leaves you with a bleeding risk, write it down and hand it over on paper.
+Tom: And from the evidence, vitamin C is finished in septic shock, for children as well as adults. Hydrocortisone in children is still a rescue drug, until SHIPSS tells us otherwise. Put a review date on every antifungal. And ring the E C M O centre about the trauma patient, even if they're bleeding.
+Kate: There's no episode without homework, is there? Thanks for listening. Happy New Year, and we'll see you in twenty twenty-seven.
+Tom: Happy New Year. Bye for now.

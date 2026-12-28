@@ -25,8 +25,8 @@
 - Gaps: Multidrug-resistant organisms and infection control on ICU (CPE, isolation, SDD)
 
 ## F. Undertakes and evaluates laboratory and clinical imaging investigations to manage patients while critically ill
-- Published: Clotting tests; Stewart acid-base; revised Starling equation
-- Gaps: Point-of-care ultrasound on ICU (heart and lung, FUSIC); CT interpretation for the intensivist
+- Published: Clotting tests; Stewart acid-base; revised Starling equation; Point-of-care ultrasound on ICU (28 Dec 2026)
+- Gaps: CT interpretation for the intensivist
 
 ## G. Manages the medical / surgical needs and organ support of patients during their critical illness, including the holistic care of patients and relatives
 - Published: Nutrition; Delirium and sedation; ICU-acquired weakness; Emergency laparotomy; Red cell transfusion thresholds; Major haemorrhage (trauma; updated 21 Dec 2026: TAP, PROCOAG and FiiRST-2, no empiric PCC)
@@ -37,8 +37,8 @@
 - Gaps: Discharge from ICU (timing, handover, readmission risk)
 
 ## I. Manages end of life care within the intensive care environment with patients, relatives and the multi-professional team
-- Published: Ceilings of care; PDOC and Court of Protection series; Withdrawing CANH after Re Y
-- Gaps: Withdrawing life-sustaining treatment in practice (symptom control, compassionate extubation); Communicating with families and handling disagreement
+- Published: Ceilings of care; PDOC and Court of Protection series; Withdrawing CANH after Re Y; Withdrawing life-sustaining treatment in practice (28 Dec 2026)
+- Gaps: Communicating with families and handling disagreement
 
 ## J. Liaises with transplant services when appropriate, can perform brain stem death testing and provides the physiological support of the donor
 - Published: Death by neurological criteria; Organ donation after circulatory death
@@ -49,21 +49,19 @@
 - Gaps: In-hospital cardiac arrest and post-arrest care on the ward
 
 ## Queue (top first)
-1. Point-of-care ultrasound on ICU (F)
-2. Withdrawing life-sustaining treatment in practice (I)
-3. Physiological support of the brainstem-dead donor (J)
-4. Haemodynamic monitoring and cardiac output (C)
-5. ICU referral and admission decisions (A)
-6. Multidrug-resistant organisms and infection control on ICU (E)
-7. New-onset atrial fibrillation in the critically ill (C)
-8. Discharge from ICU (H)
-9. Analgesia on ICU, including regional techniques (G)
-10. Communicating with families and handling disagreement (I)
-11. Acute ischaemic stroke and post-thrombectomy care (C)
-12. Vascular access and its complications (B)
-13. Routine prophylaxis on ICU: VTE, stress ulcer, glycaemic control (G)
-14. Meningitis and encephalitis on ICU (C)
-15. In-hospital cardiac arrest and post-arrest care on the ward (K)
-16. Chest drains and pleural procedures on ICU (B)
-17. CT interpretation for the intensivist (F)
-18. Bronchoscopy on ICU (B)
+1. Physiological support of the brainstem-dead donor (J)
+2. Haemodynamic monitoring and cardiac output (C)
+3. ICU referral and admission decisions (A)
+4. Multidrug-resistant organisms and infection control on ICU (E)
+5. New-onset atrial fibrillation in the critically ill (C)
+6. Discharge from ICU (H)
+7. Analgesia on ICU, including regional techniques (G)
+8. Communicating with families and handling disagreement (I)
+9. Acute ischaemic stroke and post-thrombectomy care (C)
+10. Vascular access and its complications (B)
+11. Routine prophylaxis on ICU: VTE, stress ulcer, glycaemic control (G)
+12. Meningitis and encephalitis on ICU (C)
+13. In-hospital cardiac arrest and post-arrest care on the ward (K)
+14. Chest drains and pleural procedures on ICU (B)
+15. CT interpretation for the intensivist (F)
+16. Bronchoscopy on ICU (B)
