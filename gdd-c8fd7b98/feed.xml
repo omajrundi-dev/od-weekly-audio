@@ -10,7 +10,7 @@
     <description>Private audio explainers. Not for public listing.</description>
     <language>en-gb</language>
     <copyright>Personal use only</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 21:02:58 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 08:25:39 +0000</lastBuildDate>
     <image>
       <url>https://omajrundi-dev.github.io/od-weekly-audio/gdd-c8fd7b98/cover.png</url>
       <title>General Deep Dives</title>
@@ -24,6 +24,46 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <!-- EPISODES: newest first, no cap. New <item> elements are inserted directly below this line. -->
+    <item>
+      <title>The history of Madrid</title>
+      <guid isPermaLink="false">od-gdd-2026-12-29-history-of-madrid</guid>
+      <pubDate>Tue, 29 Dec 2026 08:25:39 +0000</pubDate>
+      <enclosure url="https://omajrundi-dev.github.io/od-weekly-audio/gdd-c8fd7b98/episodes/2026-12-29-history-of-madrid.mp3" length="3765244" type="audio/mpeg"/>
+      <itunes:duration>627</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <description><![CDATA[<p>Kate and Tom tell the story of Madrid and point out where to stand as they go: the Muslim fortress of Mayrit, Philip II's decision to put his court there, the Bourbon palace and the Prado, the Second of May, the civil war siege, La Movida and the city today. It ends with a few days' sightseeing built around the history.</p>
+<p><b>Take-home points</b></p>
+<ul>
+<li>Madrid began as a Muslim frontier fortress, Mayrit, in the ninth century. A piece of the wall survives below the cathedral.</li>
+<li>It is the capital because Philip II settled his court there in 1561. He left no written reason; its lack of rival powers is one leading explanation.</li>
+<li>The Royal Palace and the Prado come from the Bourbon kings, after the old Alcázar burned down on Christmas Eve 1734.</li>
+<li>Two dates to carry round: 1808 (the rising against the French, painted by Goya) and 1936 (the start of the civil war siege, which ended on 28 March 1939).</li>
+</ul>
+<p><b>Where to see it</b> (check times before you go)</p>
+<ul>
+<li><b>The hill:</b> emir's wall, Royal Collections Gallery (free Mon to Thu 18:00 to 20:00), Royal Palace, Plaza Mayor.</li>
+<li><b>Museo de San Isidro:</b> Madrid's origins. Free, closed Mondays.</li>
+<li><b>Prado:</b> under-18s free; free for all in the last two hours each day, with queues. Las Meninas and the two Goyas, then the Retiro.</li>
+<li><b>Andén 0, Chamberí ghost station:</b> free but must be booked. Listed hours are Fri 16:00 to 20:00, Sat 10:00 to 14:00 and 16:00 to 20:00, Sun 10:00 to 14:00. Booking reportedly opens at the end of the month before. Tours in Spanish.</li>
+<li><b>Reina Sofía:</b> Guernica.</li>
+<li><b>Museo de Historia, Calle de Fuencarral:</b> the 1830 model of the city. Free, closed Mondays.</li>
+</ul>
+<p><b>Key sources</b></p>
+<ul>
+<li><a href="https://www.aljazeera.com/features/2023/6/15/madrid-celebrates-its-muslim-past-in-spains-new-museum">Madrid's Islamic origins and the Royal Collections Gallery (Al Jazeera, 2023)</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9200313">Why Philip II chose Madrid, and the move to Valladolid (PLOS One, 2022)</a></li>
+<li><a href="https://www.patrimonionacional.es/en/visita/royal-palace-madrid">Royal Palace of Madrid (Patrimonio Nacional)</a></li>
+<li><a href="https://www.museodelprado.es/en/history-and-architecture">History of the Prado (Museo del Prado)</a></li>
+<li><a href="https://www.museodelprado.es/en/visit/opening-times-and-prices">Prado opening times and prices</a></li>
+<li><a href="https://whc.unesco.org/en/decisions/7940">Paseo del Prado and Buen Retiro (UNESCO)</a></li>
+<li><a href="https://www.esmadrid.com/en/tourist-information/plaza-mayor-madrid">Plaza Mayor (esMadrid)</a></li>
+<li><a href="https://warwick.ac.uk/services/library/mrc/explorefurther/digital/scw/simpletimeline2/">Spanish Civil War timeline (University of Warwick)</a></li>
+<li><a href="https://www.madrid.es/UnidadesDescentralizadas/UDCEstadistica/Nuevaweb/Demograf%C3%ADa%20y%20poblaci%C3%B3n/Cifras%20de%20poblaci%C3%B3n/PMH/Avance/Primeros_resultados_2026.pdf">Population register, 1 January 2026 (Madrid City Council)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/History_of_Madrid">History of Madrid overview (Wikipedia; used for some dates and population figures)</a></li>
+<li><a href="https://tickets.patrimonionacional.es/es/tickets/galerias-colecciones-reales">Royal Collections Gallery tickets and hours</a></li>
+</ul>
+<p>AI-generated summary of the sources listed; check the primary sources before relying on it.</p>]]></description>
+    </item>
     <item>
       <title>Everything an anaesthetic TPD needs to know</title>
       <guid isPermaLink="false">od-gdd-2026-12-07-anaesthetic-tpd-essentials</guid>
